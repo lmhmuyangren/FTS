@@ -1,0 +1,30 @@
+appId: com.rtsgame.hero
+productName: RTS Shooter
+# 构建工具下载镜像（nsis / winCodeSign 等），加速并规避 GitHub 直连失败。
+# 由构建脚本通过 ELECTRON_BUILDER_BINARIES_MIRROR 环境变量注入，此处仅占位说明。
+directories:
+  output: dist
+  buildResources: build
+files:
+  - out/**/*
+  - package.json
+  - "!**/*.map"
+asar: true
+compression: maximum
+win:
+  # 不附带代码签名工具（避免在无开发者模式的 Windows 上解压符号链接失败）；
+  # 正式发布时如需 Authenticode 签名，请改为 true 并配置 certificateFile。
+  signAndEditExecutable: false
+  target:
+    - target: nsis
+      arch: [x64]
+    - target: portable
+      arch: [x64]
+  icon: build/icon.ico
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+portable:
+  artifactName: "RTS-Shooter-Portable.exe"

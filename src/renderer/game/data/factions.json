@@ -1,0 +1,4 @@
+[
+  { "id": "alliance", "name": "联盟", "color": 3368441, "description": "均衡的正面作战部队" },
+  { "id": "horde", "name": "部落", "color": 16711680, "description": "高机动快速突击部队" }
+]

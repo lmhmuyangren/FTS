@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "blender": {
+      "_comment": "blender-mcp 现已更名为 mcp-for-blender；此可执行文件为官方兼容包装器，功能一致。",
+      "command": "C:\\dsh-tools\\uv-tools\\blender-mcp\\Scripts\\blender-mcp.exe",
+      "args": [],
+      "env": {
+        "BLENDER_HOST": "localhost",
+        "BLENDER_PORT": "9876",
+        "DISABLE_TELEMETRY": "true"
+      }
+    }
+  }
+}

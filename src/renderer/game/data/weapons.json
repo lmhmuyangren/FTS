@@ -1,0 +1,10 @@
+[
+  {
+    "id": "rifle", "damage": 12, "range": 40, "fireRate": 0.12, "ammo": 30,
+    "reloadTime": 1.8, "attackType": 3, "spread": 0.02, "projectile": false, "projectileSpeed": 0
+  },
+  {
+    "id": "sniper", "damage": 55, "range": 80, "fireRate": 1.0, "ammo": 5,
+    "reloadTime": 2.4, "attackType": 3, "spread": 0.002, "projectile": false, "projectileSpeed": 0
+  }
+]

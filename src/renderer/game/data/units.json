@@ -1,0 +1,31 @@
+[
+  {
+    "id": "worker", "name": "工程兵", "kind": 1,
+    "hp": 60, "armorType": 1, "damage": 5, "range": 6, "cooldown": 1.0,
+    "attackType": 1, "splash": 0, "slow": 0, "projectile": false, "projectileSpeed": 0,
+    "vision": 12, "speed": 5, "size": { "x": 0.8, "y": 1.6, "z": 0.8 },
+    "costCrystal": 50, "costEnergy": 0, "supply": 1, "buildTime": 5, "color": 3368441
+  },
+  {
+    "id": "soldier", "name": "步兵", "kind": 2,
+    "hp": 100, "armorType": 1, "damage": 12, "range": 12, "cooldown": 0.8,
+    "attackType": 1, "splash": 0, "slow": 0, "projectile": true, "projectileSpeed": 40,
+    "vision": 14, "speed": 6, "size": { "x": 0.9, "y": 1.8, "z": 0.9 },
+    "costCrystal": 100, "costEnergy": 0, "supply": 2, "buildTime": 8, "color": 16711680
+  },
+  {
+    "id": "tank", "name": "主战坦克", "kind": 3,
+    "hp": 350, "armorType": 2, "damage": 45, "range": 18, "cooldown": 1.6,
+    "attackType": 2, "splash": 3, "slow": 0, "projectile": true, "projectileSpeed": 30,
+    "vision": 16, "speed": 3.5, "size": { "x": 2.2, "y": 1.4, "z": 3.2 },
+    "costCrystal": 250, "costEnergy": 50, "supply": 4, "buildTime": 14, "color": 15466496
+  },
+  {
+    "id": "hero", "name": "英雄", "kind": 4,
+    "hp": 250, "armorType": 1, "damage": 25, "range": 30, "cooldown": 0.15,
+    "attackType": 3, "splash": 0, "slow": 0, "projectile": false, "projectileSpeed": 0,
+    "vision": 20, "speed": 7, "size": { "x": 1, "y": 1.9, "z": 1 },
+    "costCrystal": 0, "costEnergy": 0, "supply": 0, "buildTime": 0,
+    "shield": 100, "ammo": 30, "color": 65535
+  }
+]

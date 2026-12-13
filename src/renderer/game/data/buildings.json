@@ -1,0 +1,23 @@
+[
+  {
+    "id": "hq", "name": "主基地", "kind": 5,
+    "hp": 2000, "armorType": 3, "damage": 20, "range": 15, "cooldown": 1.2,
+    "attackType": 1, "splash": 0, "slow": 0, "projectile": true, "projectileSpeed": 35,
+    "vision": 22, "speed": 0, "size": { "x": 6, "y": 4, "z": 6 },
+    "costCrystal": 0, "costEnergy": 0, "supply": 0, "buildTime": 0, "color": 2201331
+  },
+  {
+    "id": "barracks", "name": "兵营", "kind": 6,
+    "hp": 800, "armorType": 3, "damage": 0, "range": 0, "cooldown": 1,
+    "attackType": 0, "splash": 0, "slow": 0, "projectile": false, "projectileSpeed": 0,
+    "vision": 14, "speed": 0, "size": { "x": 4, "y": 2.5, "z": 4 },
+    "costCrystal": 200, "costEnergy": 0, "supply": 0, "buildTime": 10, "color": 8421504
+  },
+  {
+    "id": "factory", "name": "战车工厂", "kind": 7,
+    "hp": 1200, "armorType": 3, "damage": 0, "range": 0, "cooldown": 1,
+    "attackType": 0, "splash": 0, "slow": 0, "projectile": false, "projectileSpeed": 0,
+    "vision": 14, "speed": 0, "size": { "x": 5, "y": 3, "z": 5 },
+    "costCrystal": 350, "costEnergy": 100, "supply": 0, "buildTime": 16, "color": 12419284
+  }
+]

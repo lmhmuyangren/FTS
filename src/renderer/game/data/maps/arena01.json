@@ -1,0 +1,32 @@
+{
+  "id": "arena01",
+  "name": "竞技场 01",
+  "size": 256,
+  "seed": 98765,
+  "heightScale": 3,
+  "playerStart": { "x": -80, "z": 80 },
+  "enemyStart": { "x": 80, "z": -80 },
+  "crystalNodes": [
+    { "x": -60, "z": 60, "amount": 3000 },
+    { "x": -95, "z": 45, "amount": 2500 },
+    { "x": -45, "z": 95, "amount": 2500 },
+    { "x": 0, "z": 0, "amount": 4000 },
+    { "x": 60, "z": -60, "amount": 3000 },
+    { "x": 95, "z": -45, "amount": 2500 },
+    { "x": 45, "z": -95, "amount": 2500 }
+  ],
+  "energyNodes": [
+    { "x": -70, "z": 90, "amount": 1500 },
+    { "x": 70, "z": -90, "amount": 1500 },
+    { "x": 10, "z": -10, "amount": 2000 }
+  ],
+  "obstacles": [
+    { "x": -30, "z": 30, "radius": 8 },
+    { "x": 30, "z": -30, "radius": 8 },
+    { "x": -20, "z": -20, "radius": 6 },
+    { "x": 20, "z": 20, "radius": 6 },
+    { "x": 0, "z": 60, "radius": 5 },
+    { "x": 0, "z": -60, "radius": 5 }
+  ],
+  "lighting": { "ambient": 0.6, "sunIntensity": 1.1 }
+}

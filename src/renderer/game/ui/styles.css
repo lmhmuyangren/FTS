@@ -1,0 +1,94 @@
+/* HUD 与菜单样式：DOM 叠加在 canvas 之上。 */
+:root { font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif; color: #e8f0ff; }
+* { box-sizing: border-box; }
+html, body, #root { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #0a0e14; }
+canvas.game-canvas { display: block; width: 100vw; height: 100vh; }
+
+.overlay {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, rgba(10, 20, 35, 0.92), rgba(20, 10, 30, 0.92));
+  z-index: 100;
+}
+.menu-panel {
+  display: flex; flex-direction: column; gap: 12px; min-width: 340px; padding: 32px 40px;
+  background: rgba(15, 25, 40, 0.95); border: 1px solid #33506e; border-radius: 12px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+}
+.menu-panel h1 { margin: 0; font-size: 42px; letter-spacing: 4px; text-align: center; color: #6cf; text-shadow: 0 0 20px #28f8; }
+.menu-panel .subtitle { margin: -4px 0 12px; text-align: center; color: #9ab; font-size: 14px; }
+.menu-panel h1.victory { color: #6f6; }
+.menu-panel h1.defeat { color: #f66; }
+.menu-panel label { display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 14px; color: #bcd; }
+.menu-panel select, .menu-panel input[type='range'] { flex: 1; max-width: 180px; }
+.menu-panel button {
+  padding: 10px 18px; background: #1d3550; color: #dff; border: 1px solid #3a5a80;
+  border-radius: 6px; cursor: pointer; font-size: 15px; transition: background 0.15s;
+}
+.menu-panel button:hover { background: #2a5078; }
+.menu-panel button.primary { background: #1a6a4a; border-color: #3ac; font-weight: bold; }
+.menu-panel button.primary:hover { background: #258a62; }
+
+.hud { position: absolute; inset: 0; pointer-events: none; z-index: 10; font-size: 13px; }
+.hud > * { pointer-events: auto; }
+.resource-bar {
+  position: absolute; top: 0; left: 0; right: 0; height: 40px; display: flex; align-items: center;
+  justify-content: center; gap: 32px; background: linear-gradient(rgba(8, 14, 24, 0.9), rgba(8, 14, 24, 0.55));
+  border-bottom: 1px solid #2a4258;
+}
+.res { font-weight: 600; text-shadow: 0 1px 2px #000; }
+.res.crystal { color: #6df; } .res.energy { color: #fd6; } .res.supply { color: #9e9; } .res.time { color: #ccc; }
+.mode-badge {
+  position: absolute; top: 48px; left: 50%; transform: translateX(-50%);
+  padding: 4px 14px; background: rgba(20, 40, 60, 0.75); border-radius: 12px; color: #8cf;
+}
+.hint-bar {
+  position: absolute; top: 48px; right: 12px; padding: 4px 10px;
+  background: rgba(0, 0, 0, 0.45); border-radius: 4px; color: #9ab; font-size: 11px;
+}
+.hero-status {
+  position: absolute; top: 50%; right: 24px; transform: translateY(-50%);
+  display: flex; flex-direction: column; gap: 6px; padding: 12px 16px;
+  background: rgba(10, 20, 35, 0.7); border: 1px solid #345; border-radius: 8px; color: #cf8;
+}
+.hud-bottom-left { position: absolute; bottom: 12px; left: 12px; }
+.minimap { display: block; border: 2px solid #4a6a8a; border-radius: 4px; background: #111; cursor: crosshair; }
+.hud-bottom-right { position: absolute; bottom: 12px; right: 12px; max-width: 420px; }
+.command-card { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; max-width: 420px; }
+.cmd-btn {
+  position: relative; min-width: 84px; padding: 8px 10px; font-size: 12px;
+  background: rgba(25, 45, 65, 0.9); color: #dff; border: 1px solid #3a5a78; border-radius: 4px; cursor: pointer;
+}
+.cmd-btn:hover { background: #2a5078; }
+.cmd-btn:disabled { opacity: 0.4; cursor: default; }
+.cmd-btn .hotkey { position: absolute; top: 1px; right: 3px; font-size: 9px; color: #8ac; }
+.tooltip {
+  position: absolute; bottom: 100%; left: 0; margin-bottom: 6px; padding: 4px 8px;
+  background: #102030; border: 1px solid #456; border-radius: 4px; white-space: nowrap; color: #cde; font-size: 11px; z-index: 20;
+}
+.tooltip kbd { margin-left: 8px; padding: 1px 4px; background: #223; border-radius: 3px; }
+.selection-panel {
+  position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%);
+  display: flex; gap: 4px; padding: 6px; background: rgba(10, 20, 30, 0.7); border-radius: 6px;
+}
+.unit-portrait { position: relative; display: flex; align-items: center; justify-content: center; background: #16283a; border: 2px solid; border-radius: 4px; }
+.portrait-icon { font-size: 18px; }
+.portrait-hp { position: absolute; bottom: 0; left: 0; height: 4px; background: #4f4; }
+.selection-panel .empty-hint { color: #789; padding: 8px; }
+.selection-panel .more { color: #9ab; padding: 8px; }
+.debug-panel {
+  position: absolute; top: 80px; left: 12px; padding: 8px 12px;
+  background: rgba(0, 0, 0, 0.6); border: 1px solid #2a4; border-radius: 4px; color: #6f6; font-family: monospace; line-height: 1.5;
+}
+.loading-screen {
+  position: absolute; inset: 0; z-index: 200; display: flex; align-items: center; justify-content: center;
+  background: rgba(5, 10, 18, 0.85); pointer-events: none;
+}
+.loading-panel { min-width: 340px; padding: 28px 36px; background: #102030; border: 1px solid #345; border-radius: 10px; text-align: center; }
+.loading-panel h2 { margin: 0 0 18px; color: #8cf; font-size: 20px; }
+.loading-panel p { margin: 12px 0 0; color: #9ab; font-size: 12px; }
+.loading-bar { height: 8px; background: #223; border-radius: 4px; overflow: hidden; }
+.loading-bar > div { height: 100%; background: linear-gradient(90deg, #28a, #6cf); transition: width 0.15s; }
+.toast {
+  position: absolute; top: 30%; left: 50%; transform: translateX(-50%);
+  padding: 10px 24px; background: rgba(10, 25, 40, 0.9); border: 1px solid #4a8; border-radius: 6px; color: #df8; font-size: 16px;
+}
