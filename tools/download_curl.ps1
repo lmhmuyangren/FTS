@@ -21,7 +21,7 @@ function DL($url, $stagedName, $finalName, $expected = 0) {
   }
 }
 
-DL 'https://mirrors.dotsrc.org/mirrors/blender/blender-release/Blender4.5/blender-4.5.5-windows-x64.zip' 'blender.zip' 'blender-4.5.5-windows-x64.zip' 398872872
+# Blender 5.3.1 is installed locally (D:\Program Files\Blender Foundation\Blender 5.3); no portable Blender download.
 DL 'https://github.com/godotengine/godot-builds/releases/download/4.5.1-stable/Godot_v4.5.1-stable_win64.exe.zip' 'godot.zip' 'Godot_v4.5.1-stable_win64.exe.zip'
 DL 'https://raw.githubusercontent.com/ahujasid/blender-mcp/main/addon.py' 'addon.py' 'blender_mcp_addon.py'
 

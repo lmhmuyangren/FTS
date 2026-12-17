@@ -80,6 +80,7 @@ export class TransformStore {
   }
   clear(id: EntityId): void {
     this.px[id] = 0; this.py[id] = 0; this.pz[id] = 0;
+    this.prevX[id] = 0; this.prevY[id] = 0; this.prevZ[id] = 0;
     this.yaw[id] = 0; this.sx[id] = 0; this.sy[id] = 0; this.sz[id] = 0;
   }
 }
@@ -107,10 +108,13 @@ export class UnitStore {
   readonly waypoint = new Int32Array(N);    // 当前路径点索引
   readonly pathLen = new Uint8Array(N);
   readonly heroFlag = new Uint8Array(N);
+  /** 1=该单位使用流场方向（大部队同目标），0=使用独立 A* 路径。 */
+  readonly flowMode = new Uint8Array(N);
   clear(id: EntityId): void {
     this.kind[id] = 0; this.team[id] = 0; this.state[id] = 0; this.selected[id] = 0;
     this.target[id] = -1; this.hasMove[id] = 0; this.heroFlag[id] = 0;
     this.stuckTimer[id] = 0; this.repathTimer[id] = 0; this.waypoint[id] = 0; this.pathLen[id] = 0;
+    this.flowMode[id] = 0;
   }
 }
 
@@ -168,6 +172,7 @@ export class ProductionStore {
     const base = id * 8;
     for (let i = 0; i < 8; i++) this.queue[base + i] = -1;
     this.queueLen[id] = 0; this.timer[id] = 0;
+    this.rallyX[id] = 0; this.rallyZ[id] = 0;
   }
 }
 

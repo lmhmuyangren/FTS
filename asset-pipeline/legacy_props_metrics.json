@@ -1,0 +1,257 @@
+{
+  "generator": "tools/blender/upgrade_legacy_props.py",
+  "props": {
+    "Prop_WoodCrate": {
+      "name": "Prop_WoodCrate",
+      "glb": "src/renderer/assets/models/prop_Prop_WoodCrate.glb",
+      "bytes": 2815748,
+      "triangles": 4480,
+      "verts": 3580,
+      "nodes": [
+        "Prop_WoodCrate"
+      ],
+      "meshes": [
+        "Prop_WoodCrate_mesh"
+      ],
+      "materials": [
+        "M_Legacy_Prop_WoodCrate"
+      ],
+      "images": [
+        "Prop_WoodCrate_Normal",
+        "Prop_WoodCrate_ORM",
+        "Prop_WoodCrate_BaseColor"
+      ],
+      "texture_size": 1024,
+      "bbox_min": [
+        -0.433,
+        -0.321,
+        0.0
+      ],
+      "bbox_max": [
+        0.433,
+        0.321,
+        0.649
+      ],
+      "bake_stats": {
+        "base_mean": [
+          0.407,
+          0.331,
+          0.248
+        ],
+        "rough_mean": 0.687,
+        "metal_mean": 0.055,
+        "ao_mean": 0.333
+      }
+    },
+    "Prop_AmmoBox": {
+      "name": "Prop_AmmoBox",
+      "glb": "src/renderer/assets/models/prop_Prop_AmmoBox.glb",
+      "bytes": 2395232,
+      "triangles": 2604,
+      "verts": 1960,
+      "nodes": [
+        "Prop_AmmoBox"
+      ],
+      "meshes": [
+        "Prop_AmmoBox_mesh"
+      ],
+      "materials": [
+        "M_Legacy_Prop_AmmoBox"
+      ],
+      "images": [
+        "Prop_AmmoBox_Normal",
+        "Prop_AmmoBox_ORM",
+        "Prop_AmmoBox_BaseColor"
+      ],
+      "texture_size": 1024,
+      "bbox_min": [
+        -0.306,
+        -0.229,
+        0.0
+      ],
+      "bbox_max": [
+        0.306,
+        0.2,
+        0.404
+      ],
+      "bake_stats": {
+        "base_mean": [
+          0.34,
+          0.396,
+          0.241
+        ],
+        "rough_mean": 0.654,
+        "metal_mean": 0.124,
+        "ao_mean": 0.51
+      }
+    },
+    "Prop_TankTrap": {
+      "name": "Prop_TankTrap",
+      "glb": "src/renderer/assets/models/prop_Prop_TankTrap.glb",
+      "bytes": 3049868,
+      "triangles": 716,
+      "verts": 396,
+      "nodes": [
+        "Prop_TankTrap"
+      ],
+      "meshes": [
+        "Prop_TankTrap_mesh"
+      ],
+      "materials": [
+        "M_Legacy_Prop_TankTrap"
+      ],
+      "images": [
+        "Prop_TankTrap_Normal",
+        "Prop_TankTrap_ORM",
+        "Prop_TankTrap_BaseColor"
+      ],
+      "texture_size": 1024,
+      "bbox_min": [
+        -0.851,
+        -0.851,
+        0.0
+      ],
+      "bbox_max": [
+        0.851,
+        0.851,
+        1.29
+      ],
+      "bake_stats": {
+        "base_mean": [
+          0.402,
+          0.27,
+          0.171
+        ],
+        "rough_mean": 0.595,
+        "metal_mean": 0.09,
+        "ao_mean": 0.562
+      }
+    },
+    "Prop_Sandbag_0_0": {
+      "name": "Prop_Sandbag_0_0",
+      "glb": "src/renderer/assets/models/prop_Prop_Sandbag_0_0.glb",
+      "bytes": 983796,
+      "triangles": 692,
+      "verts": 348,
+      "nodes": [
+        "Prop_Sandbag_0_0"
+      ],
+      "meshes": [
+        "Prop_Sandbag_0_0_mesh"
+      ],
+      "materials": [
+        "M_Legacy_Prop_Sandbag_0_0"
+      ],
+      "images": [
+        "Prop_Sandbag_0_0_Normal",
+        "Prop_Sandbag_0_0_ORM",
+        "Prop_Sandbag_0_0_BaseColor"
+      ],
+      "texture_size": 512,
+      "bbox_min": [
+        -0.305,
+        -0.175,
+        0.0
+      ],
+      "bbox_max": [
+        0.305,
+        0.173,
+        0.197
+      ],
+      "bake_stats": {
+        "base_mean": [
+          0.254,
+          0.21,
+          0.135
+        ],
+        "rough_mean": 0.79,
+        "metal_mean": 0.0,
+        "ao_mean": 0.672
+      }
+    },
+    "Prop_Sandbag_0_1": {
+      "name": "Prop_Sandbag_0_1",
+      "glb": "src/renderer/assets/models/prop_Prop_Sandbag_0_1.glb",
+      "bytes": 1132564,
+      "triangles": 1384,
+      "verts": 696,
+      "nodes": [
+        "Prop_Sandbag_0_1"
+      ],
+      "meshes": [
+        "Prop_Sandbag_0_1_mesh"
+      ],
+      "materials": [
+        "M_Legacy_Prop_Sandbag_0_1"
+      ],
+      "images": [
+        "Prop_Sandbag_0_1_Normal",
+        "Prop_Sandbag_0_1_ORM",
+        "Prop_Sandbag_0_1_BaseColor"
+      ],
+      "texture_size": 512,
+      "bbox_min": [
+        -0.604,
+        -0.183,
+        0.0
+      ],
+      "bbox_max": [
+        0.604,
+        0.188,
+        0.197
+      ],
+      "bake_stats": {
+        "base_mean": [
+          0.266,
+          0.22,
+          0.141
+        ],
+        "rough_mean": 0.821,
+        "metal_mean": 0.0,
+        "ao_mean": 0.675
+      }
+    },
+    "Prop_Sandbag_1_0": {
+      "name": "Prop_Sandbag_1_0",
+      "glb": "src/renderer/assets/models/prop_Prop_Sandbag_1_0.glb",
+      "bytes": 1222384,
+      "triangles": 1948,
+      "verts": 980,
+      "nodes": [
+        "Prop_Sandbag_1_0"
+      ],
+      "meshes": [
+        "Prop_Sandbag_1_0_mesh"
+      ],
+      "materials": [
+        "M_Legacy_Prop_Sandbag_1_0"
+      ],
+      "images": [
+        "Prop_Sandbag_1_0_Normal",
+        "Prop_Sandbag_1_0_ORM",
+        "Prop_Sandbag_1_0_BaseColor"
+      ],
+      "texture_size": 512,
+      "bbox_min": [
+        -0.605,
+        -0.183,
+        0.0
+      ],
+      "bbox_max": [
+        0.605,
+        0.184,
+        0.392
+      ],
+      "bake_stats": {
+        "base_mean": [
+          0.282,
+          0.232,
+          0.15
+        ],
+        "rough_mean": 0.856,
+        "metal_mean": 0.0,
+        "ao_mean": 0.625
+      }
+    }
+  }
+}

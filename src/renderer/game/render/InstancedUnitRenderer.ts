@@ -23,6 +23,17 @@ const KIND_LIST: EntityKind[] = [
   EntityKind.Worker, EntityKind.Soldier, EntityKind.Tank, EntityKind.Hero,
   EntityKind.HQ, EntityKind.Barracks, EntityKind.Factory,
   EntityKind.Crystal, EntityKind.EnergyNode, EntityKind.Projectile,
+  // Defilade 资产补充集：职业兵种 / 载具 / 建筑 / 工事（GLB 未加载时的实例化回退几何）
+  EntityKind.Medic, EntityKind.Recon, EntityKind.Gunner, EntityKind.Sniper,
+  EntityKind.Ifv, EntityKind.Apc, EntityKind.Howitzer, EntityKind.Mlrs,
+  EntityKind.Outpost, EntityKind.MedicalTent,
+  EntityKind.BarbedWire, EntityKind.Landmine, EntityKind.MgNest, EntityKind.Bunker, EntityKind.ConcreteWall,
+  // 第三轮：剩余补充集资产
+  EntityKind.FieldOutpost, EntityKind.Research, EntityKind.Helipad,
+  EntityKind.AttackHeli, EntityKind.UtilityHeli, EntityKind.HeavyTank, EntityKind.Spaag, EntityKind.LaserAa,
+  EntityKind.Pantsir, EntityKind.SupplyTruck, EntityKind.AmmoTruck, EntityKind.Excavator,
+  EntityKind.MortarPit, EntityKind.AtgmPost, EntityKind.RpgSoldier,
+  EntityKind.CamoNet, EntityKind.TankTrench, EntityKind.ConcreteBunker, EntityKind.AirstrikeBeacon,
 ];
 
 /** 按类型创建程序化几何体（无美术资源时回退）。 */
@@ -31,7 +42,37 @@ function geometryFor(kind: EntityKind): THREE.BufferGeometry {
     case EntityKind.Crystal: return new THREE.OctahedronGeometry(1, 0);
     case EntityKind.EnergyNode: return new THREE.IcosahedronGeometry(1, 0);
     case EntityKind.Projectile: return new THREE.SphereGeometry(0.3, 6, 4);
-    case EntityKind.Tank: return new THREE.BoxGeometry(1, 1, 1);
+    case EntityKind.Tank:
+    case EntityKind.Ifv:
+    case EntityKind.Apc:
+    case EntityKind.Howitzer:
+    case EntityKind.Mlrs:
+    case EntityKind.HeavyTank:
+    case EntityKind.Spaag:
+    case EntityKind.LaserAa:
+    case EntityKind.Pantsir:
+    case EntityKind.SupplyTruck:
+    case EntityKind.AmmoTruck:
+    case EntityKind.Excavator:
+    case EntityKind.AttackHeli:
+    case EntityKind.UtilityHeli:
+    case EntityKind.Outpost:
+    case EntityKind.MedicalTent:
+    case EntityKind.FieldOutpost:
+    case EntityKind.Research:
+    case EntityKind.Helipad:
+    case EntityKind.BarbedWire:
+    case EntityKind.MgNest:
+    case EntityKind.Bunker:
+    case EntityKind.ConcreteWall:
+    case EntityKind.MortarPit:
+    case EntityKind.AtgmPost:
+    case EntityKind.CamoNet:
+    case EntityKind.TankTrench:
+    case EntityKind.ConcreteBunker:
+    case EntityKind.AirstrikeBeacon:
+      return new THREE.BoxGeometry(1, 1, 1);
+    case EntityKind.Landmine: return new THREE.CylinderGeometry(0.5, 0.5, 1, 8);
     case EntityKind.HQ: return new THREE.CylinderGeometry(0.7, 0.9, 1, 6);
     case EntityKind.Barracks: return new THREE.BoxGeometry(1, 1, 1);
     case EntityKind.Factory: return new THREE.CylinderGeometry(0.8, 0.8, 1, 8);
@@ -45,6 +86,8 @@ export class InstancedUnitRenderer {
   private readonly batches = new Map<EntityKind, Batch>();
   private readonly frustum = new Frustum();
   private readonly pv = new THREE.Matrix4();
+  /** 已由骨骼模型渲染的实体：实例化回退模型必须跳过，避免胶囊罩住写实士兵。 */
+  private readonly hidden = new Set<EntityId>();
 
   constructor() {
     for (const kind of KIND_LIST) {
@@ -61,6 +104,18 @@ export class InstancedUnitRenderer {
     }
   }
 
+  /** 真实 GLB 载具就绪后隐藏方块坦克实例，避免两套模型重叠。 */
+  setKindVisible(kind: EntityKind, visible: boolean): void {
+    const batch = this.batches.get(kind);
+    if (batch) batch.mesh.visible = visible;
+  }
+
+  /** 骨骼动画单位列表：这些 id 不再绘制胶囊占位体（每帧覆盖，空数组即恢复）。 */
+  setHidden(ids: readonly EntityId[]): void {
+    this.hidden.clear();
+    for (let i = 0; i < ids.length; i++) this.hidden.add(ids[i]!);
+  }
+
   /** 每帧重建实例数据（容量 4096 遍历，写入 instanceMatrix / instanceColor）。 */
   update(world: World, camera: THREE.Camera, alpha: number, animationPhase: Float32Array): void {
     this.pv.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse);
@@ -70,6 +125,7 @@ export class InstancedUnitRenderer {
     const { transform, unit, health, construction } = world;
     for (let id = 0; id < Config.MAX_ENTITIES; id++) {
       if (!world.entities.isAlive(id)) continue;
+      if (this.hidden.has(id)) continue; // 由 AnimatedSoldierRenderer 绘制写实模型
       const kind = unit.kind[id]!;
       const batch = this.batches.get(kind as EntityKind);
       if (!batch || batch.count >= Config.MAX_UNITS) continue;
@@ -109,11 +165,12 @@ export class InstancedUnitRenderer {
     }
   }
 
-  private colorFor(world: World, id: EntityId, kind: EntityKind): number {
-    const def = kind >= 5 && kind <= 7
-      ? world.buildingDefs.find((d) => d.kind === kind)
-      : world.unitDefs.find((d) => d.kind === kind);
-    return def?.color ?? 0xffffff;
+  private colorFor(world: World, _id: EntityId, kind: EntityKind): number {
+    // 资源点不在 units.json 中（colorByKind 为 0），单独给它们晶体蓝 / 能量琥珀色，避免渲染成白色占位多面体。
+    if (kind === EntityKind.Crystal) return 0x6fd3ff;
+    if (kind === EntityKind.EnergyNode) return 0xffc44d;
+    // 颜色在数据加载时按 kind 预计算，热路径无 find/分配。
+    return world.colorByKind[kind]! || 0xffffff;
   }
 
   dispose(): void {

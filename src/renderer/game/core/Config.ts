@@ -13,7 +13,7 @@ export const Config = {
   MAP_EXTENT: 128, // 世界坐标范围 [-128, 128]
 
   // 战争迷雾
-  FOG_GRID: 64,
+  FOG_GRID: 128,
   FOG_UPDATE_INTERVAL: 0.2,
 
   // 渲染
@@ -24,9 +24,11 @@ export const Config = {
   HERO_FOV: 70,
   CAMERA_TRANSITION: 0.35,
   LOW_QUALITY_PIXEL_RATIO: 1,
+  /** 空军单位（直升机）相对地形高度的悬停高度（米）。 */
+  AIR_ALTITUDE: 9,
 
   // 玩法
-  HERD_RESPAWN: 15,
+  HERO_RESPAWN: 15,
   SUPPLY_CAP: 200,
   START_CRYSTAL: 500,
   START_ENERGY: 200,

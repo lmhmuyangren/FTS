@@ -12,6 +12,8 @@ export class Grid {
   readonly heights = new Float32Array(S * S);
   /** 静态障碍占用（1=不可通行）。 */
   readonly blocked = new Uint8Array(S * S);
+  /** 运行时动态阻挡（混凝土墙等可建造工事）：与静态 blocked 分离，重开/读档可整表清空。 */
+  readonly dynamic = new Uint8Array(S * S);
   /** 坡度缓存（用于建造合法性）。 */
   readonly slope = new Float32Array(S * S);
 
@@ -29,14 +31,31 @@ export class Grid {
   }
   isBlocked(cx: number, cz: number): boolean {
     if (!this.inBounds(cx, cz)) return true;
-    return this.blocked[this.index(cx, cz)] === 1;
+    const i = this.index(cx, cz);
+    return this.blocked[i] === 1 || this.dynamic[i] === 1;
   }
+
+  /** 动态阻挡圆（世界坐标，半径单位=格）：用于建造完成的混凝土墙。 */
+  setDynamicCircle(x: number, z: number, radius: number, value: 0 | 1): void {
+    const ccx = this.worldToCellX(x), ccz = this.worldToCellZ(z);
+    const r = Math.ceil(radius);
+    const r2 = radius * radius;
+    for (let dz = -r; dz <= r; dz++) {
+      for (let dx = -r; dx <= r; dx++) {
+        if (dx * dx + dz * dz > r2) continue;
+        const nx = ccx + dx, nz = ccz + dz;
+        if (this.inBounds(nx, nz)) this.dynamic[this.index(nx, nz)] = value;
+      }
+    }
+  }
+  clearDynamic(): void { this.dynamic.fill(0); }
 
   /** 用地图定义生成程序化高度图与静态障碍。 */
   build(map: MapDef): void {
     const rng = new Rng(map.seed);
     this.heights.fill(0);
     this.blocked.fill(0);
+    this.dynamic.fill(0);
     // 低频起伏：叠加多个正弦波，保证确定性、平滑。
     for (let cz = 0; cz < S; cz++) {
       for (let cx = 0; cx < S; cx++) {
@@ -83,7 +102,7 @@ export class Grid {
         const nx = cx + dx, nz = cz + dz;
         if (!this.inBounds(nx, nz)) return false;
         const i = this.index(nx, nz);
-        if (this.blocked[i] === 1 || this.slope[i]! > 1.2) return false;
+        if (this.blocked[i] === 1 || this.dynamic[i] === 1 || this.slope[i]! > 1.2) return false;
       }
     }
     return true;

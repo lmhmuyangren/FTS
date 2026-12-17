@@ -1,0 +1,49 @@
+{
+  "source": "src/renderer/assets/models/soldier.glb",
+  "lods": [
+    {
+      "lod": "LOD0",
+      "file": "asset-pipeline/models/characters/SM_Human_Soldier_LOD0.glb",
+      "bytes": 13498852,
+      "triangles": 43534,
+      "ratio": 1.0,
+      "meshes": 16,
+      "actions": 12,
+      "joints": 53,
+      "note": "shipped character asset (src/renderer/assets/models/soldier.glb)"
+    },
+    {
+      "lod": "LOD1",
+      "file": "asset-pipeline/models/characters/SM_Human_Soldier_LOD1.glb",
+      "bytes": 12692172,
+      "triangles": 23064,
+      "ratio": 0.5298,
+      "meshes": 16,
+      "actions": 12,
+      "joints": 53
+    },
+    {
+      "lod": "LOD2",
+      "file": "asset-pipeline/models/characters/SM_Human_Soldier_LOD2.glb",
+      "bytes": 12129140,
+      "triangles": 10781,
+      "ratio": 0.2476,
+      "meshes": 16,
+      "actions": 12,
+      "joints": 53
+    }
+  ],
+  "fbx": {
+    "file": "asset-pipeline/models/characters/SM_Human_Soldier.fbx",
+    "bytes": 16492332
+  },
+  "collision": {
+    "file": "asset-pipeline/models/characters/SM_Human_Soldier_Collision.glb",
+    "type": "capsule",
+    "radius_m": 0.3,
+    "height_m": 1.72,
+    "center_z_m": 0.86,
+    "triangles": 256,
+    "bytes": 15708
+  }
+}

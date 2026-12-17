@@ -6,7 +6,7 @@ import type { SimContext } from '../../src/renderer/game/systems/SimContext';
 import { CommandBuffer, NOOP_FX } from '../../src/renderer/game/systems/SimContext';
 import { EntityKind, Team, ResourceKind, UnitState } from '../../src/renderer/game/core/Types';
 import { Grid } from '../../src/renderer/game/nav/Grid';
-import { AStar } from '../../src/renderer/game/nav/AStar';
+import { AStar, createPathResult } from '../../src/renderer/game/nav/AStar';
 import { FlowField } from '../../src/renderer/game/nav/FlowField';
 import { SpatialHash } from '../../src/renderer/game/nav/SpatialHash';
 import type { UnitDef, MapDef } from '../../src/renderer/game/data/DataTypes';
@@ -27,7 +27,7 @@ function makeCtx(world: World): SimContext {
   const grid = new Grid(); grid.build(emptyMap);
   return {
     world, grid, astar: new AStar(grid), flow: new FlowField(grid), hash: new SpatialHash(),
-    paths: new Array(4096).fill(null), commands: new CommandBuffer(), fx: NOOP_FX,
+    paths: Array.from({ length: 4096 }, () => createPathResult()), commands: new CommandBuffer(), fx: NOOP_FX,
   };
 }
 

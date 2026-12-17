@@ -1,0 +1,9209 @@
+{
+  "generator": "tools/audit_assets.py",
+  "count": 133,
+  "assets": [
+    {
+      "file": "asset-pipeline/models/SM_SupplyCrate.glb",
+      "bytes": 3069216,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 4,
+      "triangles": 8434,
+      "vertices": 14038,
+      "materials": [
+        "M_SupplyCrate_PBR"
+      ],
+      "materialCount": 1,
+      "images": 3,
+      "textures": 3,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.004,
+        0.0,
+        0.996,
+        1.0
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 1,
+        "metallicRoughness": 1,
+        "normal": 1,
+        "occlusion": 1,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_SupplyCrate_LOD0",
+        "SM_SupplyCrate_LOD1",
+        "SM_SupplyCrate_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_SupplyCrate-col"
+      ],
+      "bboxMin": [
+        -0.626,
+        -0.37,
+        -0.382
+      ],
+      "bboxMax": [
+        0.626,
+        0.773,
+        0.407
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/buildings/SM_field_outpost.glb",
+      "bytes": 1309260,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 37,
+      "triangles": 8531,
+      "vertices": 15284,
+      "materials": [
+        "M_CollisionProxy",
+        "M_BldWoodDark",
+        "M_BldConcrete",
+        "M_BldWood",
+        "M_BldSandbag",
+        "M_BldCamoNet",
+        "M_BldGunmetal",
+        "M_BldLamp",
+        "M_BldOlive",
+        "M_BldYellow",
+        "M_BldRedLight",
+        "M_BldSteel",
+        "M_TeamAccent"
+      ],
+      "materialCount": 13,
+      "images": 25,
+      "textures": 25,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.005,
+        0.995,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 9,
+        "metallicRoughness": 8,
+        "normal": 8,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_field_outpost_LOD0",
+        "SM_field_outpost_LOD1",
+        "SM_field_outpost_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_field_outpost-col"
+      ],
+      "bboxMin": [
+        -2.302,
+        0,
+        -1.752
+      ],
+      "bboxMax": [
+        2.302,
+        5.05,
+        1.752
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/buildings/SM_helipad.glb",
+      "bytes": 1408308,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 55,
+      "triangles": 10962,
+      "vertices": 16983,
+      "materials": [
+        "M_CollisionProxy",
+        "M_BldConcrete",
+        "M_BldConcreteDark",
+        "M_BldYellow",
+        "M_BldWhite",
+        "M_BldGunmetal",
+        "M_BldGreenLight",
+        "M_BldLamp",
+        "M_BldHazard",
+        "M_BldSteel",
+        "M_BldGlass",
+        "M_BldOlive",
+        "M_TeamAccent",
+        "M_BldRedLight",
+        "M_BldSandbag",
+        "M_BldFlagOrange",
+        "M_BldTan",
+        "M_BldDark",
+        "M_BldWood"
+      ],
+      "materialCount": 19,
+      "images": 30,
+      "textures": 36,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.004,
+        0.011,
+        0.996,
+        0.996
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 12,
+        "metallicRoughness": 12,
+        "normal": 12,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_helipad_LOD0",
+        "SM_helipad_LOD1",
+        "SM_helipad_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_helipad-col"
+      ],
+      "bboxMin": [
+        -4.694,
+        0,
+        -4.842
+      ],
+      "bboxMax": [
+        4.694,
+        4.9,
+        4.842
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/buildings/SM_medical_tent.glb",
+      "bytes": 992844,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 37,
+      "triangles": 4458,
+      "vertices": 8768,
+      "materials": [
+        "M_CollisionProxy",
+        "M_BldCanvasWhite",
+        "M_BldSandbag",
+        "M_BldWoodDark",
+        "M_BldRust",
+        "M_BldWhite",
+        "M_BldRed",
+        "M_BldDark",
+        "M_BldCanvasGreen",
+        "M_BldSteel",
+        "M_BldGunmetal",
+        "M_BldWood",
+        "M_BldLamp"
+      ],
+      "materialCount": 13,
+      "images": 30,
+      "textures": 30,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.004,
+        0.005,
+        0.996,
+        0.996
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 10,
+        "metallicRoughness": 10,
+        "normal": 10,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_medical_tent_LOD0",
+        "SM_medical_tent_LOD1",
+        "SM_medical_tent_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_medical_tent-col"
+      ],
+      "bboxMin": [
+        -4.372,
+        0,
+        -3.174
+      ],
+      "bboxMax": [
+        4.372,
+        3.922,
+        3.174
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/buildings/SM_outpost.glb",
+      "bytes": 2697932,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 55,
+      "triangles": 21242,
+      "vertices": 40411,
+      "materials": [
+        "M_CollisionProxy",
+        "M_BldConcrete",
+        "M_BldHesco",
+        "M_BldGunmetal",
+        "M_BldSteel",
+        "M_TeamAccent",
+        "M_BldHazard",
+        "M_BldYellow",
+        "M_BldGlass",
+        "M_BldOlive",
+        "M_BldSandbag",
+        "M_BldWhite",
+        "M_BldRedLight",
+        "M_BldWood",
+        "M_BldLamp",
+        "M_BldCanvasGreen",
+        "M_BldDark",
+        "M_BldWoodDark",
+        "M_BldRust"
+      ],
+      "materialCount": 19,
+      "images": 36,
+      "textures": 39,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.004,
+        0.004,
+        0.988,
+        0.996
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 13,
+        "metallicRoughness": 13,
+        "normal": 13,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_outpost_LOD0",
+        "SM_outpost_LOD1",
+        "SM_outpost_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_outpost-col"
+      ],
+      "bboxMin": [
+        -5.9,
+        0,
+        -5.9
+      ],
+      "bboxMax": [
+        5.9,
+        8.66,
+        5.9
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/buildings/SM_research.glb",
+      "bytes": 1593500,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 43,
+      "triangles": 12708,
+      "vertices": 20870,
+      "materials": [
+        "M_CollisionProxy",
+        "M_BldConcrete",
+        "M_BldConcreteDark",
+        "M_BldGlass",
+        "M_BldSteel",
+        "M_BldGunmetal",
+        "M_BldHazard",
+        "M_TeamAccent",
+        "M_BldWhite",
+        "M_BldRedLight",
+        "M_BldOlive",
+        "M_BldTan",
+        "M_BldSandbag",
+        "M_BldWood",
+        "M_BldYellow"
+      ],
+      "materialCount": 15,
+      "images": 30,
+      "textures": 33,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.004,
+        0.004,
+        0.996,
+        0.996
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 11,
+        "metallicRoughness": 11,
+        "normal": 11,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_research_LOD0",
+        "SM_research_LOD1",
+        "SM_research_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_research-col"
+      ],
+      "bboxMin": [
+        -5.758,
+        0,
+        -4.595
+      ],
+      "bboxMax": [
+        5.758,
+        10.655,
+        4.595
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/characters/SM_Human_Soldier_Collision.glb",
+      "bytes": 15708,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 256,
+      "vertices": 544,
+      "materials": [
+        "M_CollisionProxy"
+      ],
+      "materialCount": 1,
+      "images": 0,
+      "textures": 0,
+      "hasUV": false,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": null,
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 0,
+        "metallicRoughness": 0,
+        "normal": 0,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [
+        "SM_Human_Soldier_Collision"
+      ],
+      "bboxMin": [
+        -0.3,
+        0,
+        -0.3
+      ],
+      "bboxMax": [
+        0.3,
+        1.72,
+        0.3
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/characters/SM_Human_Soldier_LOD0.glb",
+      "bytes": 13498852,
+      "ok": true,
+      "nodes": 70,
+      "meshes": 16,
+      "primitives": 18,
+      "triangles": 43534,
+      "vertices": 30619,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch",
+        "M_Human_Canvas",
+        "M_Human_Camo",
+        "M_Human_Vest",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "materialCount": 18,
+      "images": 32,
+      "textures": 40,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.003,
+        0.003,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 1,
+      "joints": 53,
+      "hasJoints": true,
+      "hasWeights": true,
+      "hasVertexColor": false,
+      "animations": [
+        {
+          "name": "aim",
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "duration": 2.933
+        },
+        {
+          "name": "crouch_walk",
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "duration": 2.4
+        },
+        {
+          "name": "hit",
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "duration": 0.933
+        },
+        {
+          "name": "shoot",
+          "duration": 0.633
+        },
+        {
+          "name": "sprint",
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "duration": 1.333
+        }
+      ],
+      "channels": {
+        "baseColor": 18,
+        "metallicRoughness": 10,
+        "normal": 12,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.501,
+        -0.014,
+        -0.273
+      ],
+      "bboxMax": [
+        0.501,
+        1.7,
+        0.326
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/characters/SM_Human_Soldier_LOD1.glb",
+      "bytes": 12692172,
+      "ok": true,
+      "nodes": 70,
+      "meshes": 16,
+      "primitives": 18,
+      "triangles": 23064,
+      "vertices": 18789,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch",
+        "M_Human_Canvas",
+        "M_Human_Camo",
+        "M_Human_Vest",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "materialCount": 18,
+      "images": 32,
+      "textures": 40,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.003,
+        0.003,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 1,
+      "joints": 53,
+      "hasJoints": true,
+      "hasWeights": true,
+      "hasVertexColor": false,
+      "animations": [
+        {
+          "name": "aim",
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "duration": 2.917
+        },
+        {
+          "name": "crouch_walk",
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "duration": 2.375
+        },
+        {
+          "name": "hit",
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "duration": 0.917
+        },
+        {
+          "name": "shoot",
+          "duration": 0.625
+        },
+        {
+          "name": "sprint",
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "duration": 1.333
+        }
+      ],
+      "channels": {
+        "baseColor": 18,
+        "metallicRoughness": 10,
+        "normal": 12,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "LOD1"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.501,
+        -0.014,
+        -0.273
+      ],
+      "bboxMax": [
+        0.501,
+        1.7,
+        0.326
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/characters/SM_Human_Soldier_LOD2.glb",
+      "bytes": 12129140,
+      "ok": true,
+      "nodes": 70,
+      "meshes": 16,
+      "primitives": 18,
+      "triangles": 10781,
+      "vertices": 9380,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch",
+        "M_Human_Canvas",
+        "M_Human_Camo",
+        "M_Human_Vest",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "materialCount": 18,
+      "images": 32,
+      "textures": 40,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.003,
+        0.005,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 1,
+      "joints": 53,
+      "hasJoints": true,
+      "hasWeights": true,
+      "hasVertexColor": false,
+      "animations": [
+        {
+          "name": "aim",
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "duration": 2.917
+        },
+        {
+          "name": "crouch_walk",
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "duration": 2.375
+        },
+        {
+          "name": "hit",
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "duration": 0.917
+        },
+        {
+          "name": "shoot",
+          "duration": 0.625
+        },
+        {
+          "name": "sprint",
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "duration": 1.333
+        }
+      ],
+      "channels": {
+        "baseColor": 18,
+        "metallicRoughness": 10,
+        "normal": 12,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "LOD2"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.501,
+        -0.015,
+        -0.273
+      ],
+      "bboxMax": [
+        0.501,
+        1.7,
+        0.327
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/characters/gunner/SM_Human_Gunner_Collision.glb",
+      "bytes": 15708,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 256,
+      "vertices": 544,
+      "materials": [
+        "M_CollisionProxy"
+      ],
+      "materialCount": 1,
+      "images": 0,
+      "textures": 0,
+      "hasUV": false,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": null,
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 0,
+        "metallicRoughness": 0,
+        "normal": 0,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [
+        "SM_Human_Gunner_Collision"
+      ],
+      "bboxMin": [
+        -0.3,
+        0,
+        -0.3
+      ],
+      "bboxMax": [
+        0.3,
+        1.72,
+        0.3
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/characters/gunner/SM_Human_Gunner_LOD0.glb",
+      "bytes": 13876956,
+      "ok": true,
+      "nodes": 70,
+      "meshes": 16,
+      "primitives": 18,
+      "triangles": 43534,
+      "vertices": 30619,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Gunner",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Gunner",
+        "M_Human_Canvas",
+        "M_Human_Camo_Gunner",
+        "M_Human_Vest_Gunner",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Gunner",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "materialCount": 18,
+      "images": 32,
+      "textures": 40,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.003,
+        0.003,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 1,
+      "joints": 53,
+      "hasJoints": true,
+      "hasWeights": true,
+      "hasVertexColor": false,
+      "animations": [
+        {
+          "name": "aim",
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "duration": 2.933
+        },
+        {
+          "name": "crouch_walk",
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "duration": 2.4
+        },
+        {
+          "name": "hit",
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "duration": 0.933
+        },
+        {
+          "name": "shoot",
+          "duration": 0.633
+        },
+        {
+          "name": "sprint",
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "duration": 1.333
+        }
+      ],
+      "channels": {
+        "baseColor": 18,
+        "metallicRoughness": 10,
+        "normal": 12,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.501,
+        -0.014,
+        -0.273
+      ],
+      "bboxMax": [
+        0.501,
+        1.7,
+        0.326
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/characters/gunner/SM_Human_Gunner_LOD1.glb",
+      "bytes": 13070280,
+      "ok": true,
+      "nodes": 70,
+      "meshes": 16,
+      "primitives": 18,
+      "triangles": 23064,
+      "vertices": 18789,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Gunner",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Gunner",
+        "M_Human_Canvas",
+        "M_Human_Camo_Gunner",
+        "M_Human_Vest_Gunner",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Gunner",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "materialCount": 18,
+      "images": 32,
+      "textures": 40,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.003,
+        0.003,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 1,
+      "joints": 53,
+      "hasJoints": true,
+      "hasWeights": true,
+      "hasVertexColor": false,
+      "animations": [
+        {
+          "name": "aim",
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "duration": 2.917
+        },
+        {
+          "name": "crouch_walk",
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "duration": 2.375
+        },
+        {
+          "name": "hit",
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "duration": 0.917
+        },
+        {
+          "name": "shoot",
+          "duration": 0.625
+        },
+        {
+          "name": "sprint",
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "duration": 1.333
+        }
+      ],
+      "channels": {
+        "baseColor": 18,
+        "metallicRoughness": 10,
+        "normal": 12,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "LOD1"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.501,
+        -0.014,
+        -0.273
+      ],
+      "bboxMax": [
+        0.501,
+        1.7,
+        0.326
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/characters/gunner/SM_Human_Gunner_LOD2.glb",
+      "bytes": 12507252,
+      "ok": true,
+      "nodes": 70,
+      "meshes": 16,
+      "primitives": 18,
+      "triangles": 10781,
+      "vertices": 9380,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Gunner",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Gunner",
+        "M_Human_Canvas",
+        "M_Human_Camo_Gunner",
+        "M_Human_Vest_Gunner",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Gunner",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "materialCount": 18,
+      "images": 32,
+      "textures": 40,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.003,
+        0.005,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 1,
+      "joints": 53,
+      "hasJoints": true,
+      "hasWeights": true,
+      "hasVertexColor": false,
+      "animations": [
+        {
+          "name": "aim",
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "duration": 2.917
+        },
+        {
+          "name": "crouch_walk",
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "duration": 2.375
+        },
+        {
+          "name": "hit",
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "duration": 0.917
+        },
+        {
+          "name": "shoot",
+          "duration": 0.625
+        },
+        {
+          "name": "sprint",
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "duration": 1.333
+        }
+      ],
+      "channels": {
+        "baseColor": 18,
+        "metallicRoughness": 10,
+        "normal": 12,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "LOD2"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.501,
+        -0.015,
+        -0.273
+      ],
+      "bboxMax": [
+        0.501,
+        1.7,
+        0.327
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/characters/medic/SM_Human_Medic_Collision.glb",
+      "bytes": 15708,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 256,
+      "vertices": 544,
+      "materials": [
+        "M_CollisionProxy"
+      ],
+      "materialCount": 1,
+      "images": 0,
+      "textures": 0,
+      "hasUV": false,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": null,
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 0,
+        "metallicRoughness": 0,
+        "normal": 0,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [
+        "SM_Human_Medic_Collision"
+      ],
+      "bboxMin": [
+        -0.3,
+        0,
+        -0.3
+      ],
+      "bboxMax": [
+        0.3,
+        1.72,
+        0.3
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/characters/medic/SM_Human_Medic_LOD0.glb",
+      "bytes": 14077616,
+      "ok": true,
+      "nodes": 70,
+      "meshes": 16,
+      "primitives": 18,
+      "triangles": 43534,
+      "vertices": 30619,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Medic",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Medic",
+        "M_Human_Canvas",
+        "M_Human_Camo_Medic",
+        "M_Human_Vest_Medic",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Medic",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "materialCount": 18,
+      "images": 32,
+      "textures": 40,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.003,
+        0.003,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 1,
+      "joints": 53,
+      "hasJoints": true,
+      "hasWeights": true,
+      "hasVertexColor": false,
+      "animations": [
+        {
+          "name": "aim",
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "duration": 2.933
+        },
+        {
+          "name": "crouch_walk",
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "duration": 2.4
+        },
+        {
+          "name": "hit",
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "duration": 0.933
+        },
+        {
+          "name": "shoot",
+          "duration": 0.633
+        },
+        {
+          "name": "sprint",
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "duration": 1.333
+        }
+      ],
+      "channels": {
+        "baseColor": 18,
+        "metallicRoughness": 10,
+        "normal": 12,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.501,
+        -0.014,
+        -0.273
+      ],
+      "bboxMax": [
+        0.501,
+        1.7,
+        0.326
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/characters/medic/SM_Human_Medic_LOD1.glb",
+      "bytes": 13270940,
+      "ok": true,
+      "nodes": 70,
+      "meshes": 16,
+      "primitives": 18,
+      "triangles": 23064,
+      "vertices": 18789,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Medic",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Medic",
+        "M_Human_Canvas",
+        "M_Human_Camo_Medic",
+        "M_Human_Vest_Medic",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Medic",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "materialCount": 18,
+      "images": 32,
+      "textures": 40,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.003,
+        0.003,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 1,
+      "joints": 53,
+      "hasJoints": true,
+      "hasWeights": true,
+      "hasVertexColor": false,
+      "animations": [
+        {
+          "name": "aim",
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "duration": 2.917
+        },
+        {
+          "name": "crouch_walk",
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "duration": 2.375
+        },
+        {
+          "name": "hit",
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "duration": 0.917
+        },
+        {
+          "name": "shoot",
+          "duration": 0.625
+        },
+        {
+          "name": "sprint",
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "duration": 1.333
+        }
+      ],
+      "channels": {
+        "baseColor": 18,
+        "metallicRoughness": 10,
+        "normal": 12,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "LOD1"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.501,
+        -0.014,
+        -0.273
+      ],
+      "bboxMax": [
+        0.501,
+        1.7,
+        0.326
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/characters/medic/SM_Human_Medic_LOD2.glb",
+      "bytes": 12707912,
+      "ok": true,
+      "nodes": 70,
+      "meshes": 16,
+      "primitives": 18,
+      "triangles": 10781,
+      "vertices": 9380,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Medic",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Medic",
+        "M_Human_Canvas",
+        "M_Human_Camo_Medic",
+        "M_Human_Vest_Medic",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Medic",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "materialCount": 18,
+      "images": 32,
+      "textures": 40,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.003,
+        0.005,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 1,
+      "joints": 53,
+      "hasJoints": true,
+      "hasWeights": true,
+      "hasVertexColor": false,
+      "animations": [
+        {
+          "name": "aim",
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "duration": 2.917
+        },
+        {
+          "name": "crouch_walk",
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "duration": 2.375
+        },
+        {
+          "name": "hit",
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "duration": 0.917
+        },
+        {
+          "name": "shoot",
+          "duration": 0.625
+        },
+        {
+          "name": "sprint",
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "duration": 1.333
+        }
+      ],
+      "channels": {
+        "baseColor": 18,
+        "metallicRoughness": 10,
+        "normal": 12,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "LOD2"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.501,
+        -0.015,
+        -0.273
+      ],
+      "bboxMax": [
+        0.501,
+        1.7,
+        0.327
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/characters/recon/SM_Human_Recon_Collision.glb",
+      "bytes": 15708,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 256,
+      "vertices": 544,
+      "materials": [
+        "M_CollisionProxy"
+      ],
+      "materialCount": 1,
+      "images": 0,
+      "textures": 0,
+      "hasUV": false,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": null,
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 0,
+        "metallicRoughness": 0,
+        "normal": 0,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [
+        "SM_Human_Recon_Collision"
+      ],
+      "bboxMin": [
+        -0.3,
+        0,
+        -0.3
+      ],
+      "bboxMax": [
+        0.3,
+        1.72,
+        0.3
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/characters/recon/SM_Human_Recon_LOD0.glb",
+      "bytes": 14162468,
+      "ok": true,
+      "nodes": 70,
+      "meshes": 16,
+      "primitives": 18,
+      "triangles": 43534,
+      "vertices": 30619,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Recon",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Recon",
+        "M_Human_Canvas",
+        "M_Human_Camo_Recon",
+        "M_Human_Vest_Recon",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Recon",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "materialCount": 18,
+      "images": 32,
+      "textures": 40,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.003,
+        0.003,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 1,
+      "joints": 53,
+      "hasJoints": true,
+      "hasWeights": true,
+      "hasVertexColor": false,
+      "animations": [
+        {
+          "name": "aim",
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "duration": 2.933
+        },
+        {
+          "name": "crouch_walk",
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "duration": 2.4
+        },
+        {
+          "name": "hit",
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "duration": 0.933
+        },
+        {
+          "name": "shoot",
+          "duration": 0.633
+        },
+        {
+          "name": "sprint",
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "duration": 1.333
+        }
+      ],
+      "channels": {
+        "baseColor": 18,
+        "metallicRoughness": 10,
+        "normal": 12,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.501,
+        -0.014,
+        -0.273
+      ],
+      "bboxMax": [
+        0.501,
+        1.7,
+        0.326
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/characters/recon/SM_Human_Recon_LOD1.glb",
+      "bytes": 13355792,
+      "ok": true,
+      "nodes": 70,
+      "meshes": 16,
+      "primitives": 18,
+      "triangles": 23064,
+      "vertices": 18789,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Recon",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Recon",
+        "M_Human_Canvas",
+        "M_Human_Camo_Recon",
+        "M_Human_Vest_Recon",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Recon",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "materialCount": 18,
+      "images": 32,
+      "textures": 40,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.003,
+        0.003,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 1,
+      "joints": 53,
+      "hasJoints": true,
+      "hasWeights": true,
+      "hasVertexColor": false,
+      "animations": [
+        {
+          "name": "aim",
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "duration": 2.917
+        },
+        {
+          "name": "crouch_walk",
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "duration": 2.375
+        },
+        {
+          "name": "hit",
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "duration": 0.917
+        },
+        {
+          "name": "shoot",
+          "duration": 0.625
+        },
+        {
+          "name": "sprint",
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "duration": 1.333
+        }
+      ],
+      "channels": {
+        "baseColor": 18,
+        "metallicRoughness": 10,
+        "normal": 12,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "LOD1"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.501,
+        -0.014,
+        -0.273
+      ],
+      "bboxMax": [
+        0.501,
+        1.7,
+        0.326
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/characters/recon/SM_Human_Recon_LOD2.glb",
+      "bytes": 12792764,
+      "ok": true,
+      "nodes": 70,
+      "meshes": 16,
+      "primitives": 18,
+      "triangles": 10781,
+      "vertices": 9380,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Recon",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Recon",
+        "M_Human_Canvas",
+        "M_Human_Camo_Recon",
+        "M_Human_Vest_Recon",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Recon",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "materialCount": 18,
+      "images": 32,
+      "textures": 40,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.003,
+        0.005,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 1,
+      "joints": 53,
+      "hasJoints": true,
+      "hasWeights": true,
+      "hasVertexColor": false,
+      "animations": [
+        {
+          "name": "aim",
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "duration": 2.917
+        },
+        {
+          "name": "crouch_walk",
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "duration": 2.375
+        },
+        {
+          "name": "hit",
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "duration": 0.917
+        },
+        {
+          "name": "shoot",
+          "duration": 0.625
+        },
+        {
+          "name": "sprint",
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "duration": 1.333
+        }
+      ],
+      "channels": {
+        "baseColor": 18,
+        "metallicRoughness": 10,
+        "normal": 12,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "LOD2"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.501,
+        -0.015,
+        -0.273
+      ],
+      "bboxMax": [
+        0.501,
+        1.7,
+        0.327
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/characters/sniper/SM_Human_Sniper_Collision.glb",
+      "bytes": 15708,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 256,
+      "vertices": 544,
+      "materials": [
+        "M_CollisionProxy"
+      ],
+      "materialCount": 1,
+      "images": 0,
+      "textures": 0,
+      "hasUV": false,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": null,
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 0,
+        "metallicRoughness": 0,
+        "normal": 0,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [
+        "SM_Human_Sniper_Collision"
+      ],
+      "bboxMin": [
+        -0.3,
+        0,
+        -0.3
+      ],
+      "bboxMax": [
+        0.3,
+        1.72,
+        0.3
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/characters/sniper/SM_Human_Sniper_LOD0.glb",
+      "bytes": 13747720,
+      "ok": true,
+      "nodes": 70,
+      "meshes": 16,
+      "primitives": 18,
+      "triangles": 43534,
+      "vertices": 30619,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Sniper",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Sniper",
+        "M_Human_Canvas",
+        "M_Human_Camo_Sniper",
+        "M_Human_Vest_Sniper",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Sniper",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "materialCount": 18,
+      "images": 32,
+      "textures": 40,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.003,
+        0.003,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 1,
+      "joints": 53,
+      "hasJoints": true,
+      "hasWeights": true,
+      "hasVertexColor": false,
+      "animations": [
+        {
+          "name": "aim",
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "duration": 2.933
+        },
+        {
+          "name": "crouch_walk",
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "duration": 2.4
+        },
+        {
+          "name": "hit",
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "duration": 0.933
+        },
+        {
+          "name": "shoot",
+          "duration": 0.633
+        },
+        {
+          "name": "sprint",
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "duration": 1.333
+        }
+      ],
+      "channels": {
+        "baseColor": 18,
+        "metallicRoughness": 10,
+        "normal": 12,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.501,
+        -0.014,
+        -0.273
+      ],
+      "bboxMax": [
+        0.501,
+        1.7,
+        0.326
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/characters/sniper/SM_Human_Sniper_LOD1.glb",
+      "bytes": 12941040,
+      "ok": true,
+      "nodes": 70,
+      "meshes": 16,
+      "primitives": 18,
+      "triangles": 23064,
+      "vertices": 18789,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Sniper",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Sniper",
+        "M_Human_Canvas",
+        "M_Human_Camo_Sniper",
+        "M_Human_Vest_Sniper",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Sniper",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "materialCount": 18,
+      "images": 32,
+      "textures": 40,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.003,
+        0.003,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 1,
+      "joints": 53,
+      "hasJoints": true,
+      "hasWeights": true,
+      "hasVertexColor": false,
+      "animations": [
+        {
+          "name": "aim",
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "duration": 2.917
+        },
+        {
+          "name": "crouch_walk",
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "duration": 2.375
+        },
+        {
+          "name": "hit",
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "duration": 0.917
+        },
+        {
+          "name": "shoot",
+          "duration": 0.625
+        },
+        {
+          "name": "sprint",
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "duration": 1.333
+        }
+      ],
+      "channels": {
+        "baseColor": 18,
+        "metallicRoughness": 10,
+        "normal": 12,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "LOD1"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.501,
+        -0.014,
+        -0.273
+      ],
+      "bboxMax": [
+        0.501,
+        1.7,
+        0.326
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/characters/sniper/SM_Human_Sniper_LOD2.glb",
+      "bytes": 12378012,
+      "ok": true,
+      "nodes": 70,
+      "meshes": 16,
+      "primitives": 18,
+      "triangles": 10781,
+      "vertices": 9380,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Sniper",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Sniper",
+        "M_Human_Canvas",
+        "M_Human_Camo_Sniper",
+        "M_Human_Vest_Sniper",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Sniper",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "materialCount": 18,
+      "images": 32,
+      "textures": 40,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.003,
+        0.005,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 1,
+      "joints": 53,
+      "hasJoints": true,
+      "hasWeights": true,
+      "hasVertexColor": false,
+      "animations": [
+        {
+          "name": "aim",
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "duration": 2.917
+        },
+        {
+          "name": "crouch_walk",
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "duration": 2.375
+        },
+        {
+          "name": "hit",
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "duration": 0.917
+        },
+        {
+          "name": "shoot",
+          "duration": 0.625
+        },
+        {
+          "name": "sprint",
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "duration": 1.333
+        }
+      ],
+      "channels": {
+        "baseColor": 18,
+        "metallicRoughness": 10,
+        "normal": 12,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "LOD2"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.501,
+        -0.015,
+        -0.273
+      ],
+      "bboxMax": [
+        0.501,
+        1.7,
+        0.327
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/fortifications/SM_barbed_wire.glb",
+      "bytes": 707276,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 13,
+      "triangles": 7012,
+      "vertices": 10372,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FortWood",
+        "M_FortWoodDark",
+        "M_FortRust",
+        "M_FortGunmetal"
+      ],
+      "materialCount": 5,
+      "images": 12,
+      "textures": 12,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.004,
+        0.004,
+        0.996,
+        0.996
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 4,
+        "metallicRoughness": 4,
+        "normal": 4,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_barbed_wire_LOD0",
+        "SM_barbed_wire_LOD1",
+        "SM_barbed_wire_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_barbed_wire-col"
+      ],
+      "bboxMin": [
+        -1.583,
+        -0.0,
+        -0.369
+      ],
+      "bboxMax": [
+        1.583,
+        1.462,
+        0.397
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/fortifications/SM_bunker.glb",
+      "bytes": 838904,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 34,
+      "triangles": 2905,
+      "vertices": 4811,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FortEarth",
+        "M_DarkVoid",
+        "M_FortWoodDark",
+        "M_FortWood",
+        "M_Sandbag",
+        "M_FortSteel",
+        "M_FortHazard",
+        "M_FortGunmetal",
+        "M_FortYellow",
+        "M_CamoNet",
+        "M_FortOlive"
+      ],
+      "materialCount": 12,
+      "images": 28,
+      "textures": 28,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.004,
+        0.004,
+        0.993,
+        0.996
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 10,
+        "metallicRoughness": 9,
+        "normal": 9,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_bunker_LOD0",
+        "SM_bunker_LOD1",
+        "SM_bunker_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_bunker-col"
+      ],
+      "bboxMin": [
+        -2.456,
+        0,
+        -1.965
+      ],
+      "bboxMax": [
+        2.456,
+        3.91,
+        1.965
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/fortifications/SM_camo_net.glb",
+      "bytes": 504820,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 16,
+      "triangles": 3022,
+      "vertices": 2744,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FortWood",
+        "M_FortWoodDark",
+        "M_Sandbag",
+        "M_FortRust",
+        "M_CamoNet"
+      ],
+      "materialCount": 6,
+      "images": 13,
+      "textures": 13,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.002,
+        0.004,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 5,
+        "metallicRoughness": 4,
+        "normal": 4,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_camo_net_LOD0",
+        "SM_camo_net_LOD1",
+        "SM_camo_net_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_camo_net-col"
+      ],
+      "bboxMin": [
+        -2.53,
+        0,
+        -1.828
+      ],
+      "bboxMax": [
+        2.53,
+        2.125,
+        1.828
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/fortifications/SM_concrete_bunker.glb",
+      "bytes": 739780,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 28,
+      "triangles": 3929,
+      "vertices": 7383,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FortConcrete",
+        "M_FortConcreteDark",
+        "M_DarkVoid",
+        "M_FortSteel",
+        "M_FortHazard",
+        "M_FortGunmetal",
+        "M_FortYellow",
+        "M_Sandbag",
+        "M_FortOlive"
+      ],
+      "materialCount": 10,
+      "images": 21,
+      "textures": 24,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.004,
+        0.004,
+        0.994,
+        0.996
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 8,
+        "metallicRoughness": 8,
+        "normal": 8,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_concrete_bunker_LOD0",
+        "SM_concrete_bunker_LOD1",
+        "SM_concrete_bunker_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_concrete_bunker-col"
+      ],
+      "bboxMin": [
+        -2.643,
+        0,
+        -2.635
+      ],
+      "bboxMax": [
+        2.643,
+        4.63,
+        2.635
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/fortifications/SM_concrete_wall.glb",
+      "bytes": 306352,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 16,
+      "triangles": 1708,
+      "vertices": 2936,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FortConcrete",
+        "M_FortConcreteDark",
+        "M_DarkVoid",
+        "M_FortRust",
+        "M_FortHazard"
+      ],
+      "materialCount": 6,
+      "images": 9,
+      "textures": 12,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.003,
+        0.003,
+        0.982,
+        0.997
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 4,
+        "metallicRoughness": 4,
+        "normal": 4,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_concrete_wall_LOD0",
+        "SM_concrete_wall_LOD1",
+        "SM_concrete_wall_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_concrete_wall-col"
+      ],
+      "bboxMin": [
+        -2.14,
+        0,
+        -0.32
+      ],
+      "bboxMax": [
+        2.14,
+        2.661,
+        0.32
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/fortifications/SM_landmine.glb",
+      "bytes": 665268,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 13,
+      "triangles": 6368,
+      "vertices": 9072,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FortOlive",
+        "M_FortYellow",
+        "M_FortGunmetal",
+        "M_FortRust"
+      ],
+      "materialCount": 5,
+      "images": 12,
+      "textures": 12,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.005,
+        0.991,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 4,
+        "metallicRoughness": 4,
+        "normal": 4,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_landmine_LOD0",
+        "SM_landmine_LOD1",
+        "SM_landmine_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_landmine-col"
+      ],
+      "bboxMin": [
+        -0.554,
+        0,
+        -0.191
+      ],
+      "bboxMax": [
+        0.554,
+        0.35,
+        0.19
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/fortifications/SM_mg_nest.glb",
+      "bytes": 894272,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 22,
+      "triangles": 5836,
+      "vertices": 11488,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FortWood",
+        "M_FortWoodDark",
+        "M_Sandbag",
+        "M_FortGunmetal",
+        "M_FortOlive",
+        "M_FortYellow",
+        "M_DarkVoid"
+      ],
+      "materialCount": 8,
+      "images": 18,
+      "textures": 18,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.016,
+        0.995,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 6,
+        "metallicRoughness": 6,
+        "normal": 6,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_mg_nest_LOD0",
+        "SM_mg_nest_LOD1",
+        "SM_mg_nest_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_mg_nest-col"
+      ],
+      "bboxMin": [
+        -1.474,
+        0,
+        -1.494
+      ],
+      "bboxMax": [
+        1.474,
+        1.23,
+        1.494
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/fortifications/SM_tank_trench.glb",
+      "bytes": 1050792,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 16,
+      "triangles": 7864,
+      "vertices": 16228,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FortEarth",
+        "M_FortWood",
+        "M_FortWoodDark",
+        "M_Sandbag",
+        "M_FortGunmetal"
+      ],
+      "materialCount": 6,
+      "images": 15,
+      "textures": 15,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.004,
+        0.004,
+        0.989,
+        0.996
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 5,
+        "metallicRoughness": 5,
+        "normal": 5,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_tank_trench_LOD0",
+        "SM_tank_trench_LOD1",
+        "SM_tank_trench_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_tank_trench-col"
+      ],
+      "bboxMin": [
+        -3.261,
+        0,
+        -1.9
+      ],
+      "bboxMax": [
+        3.261,
+        1.92,
+        1.9
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/fx_support/SM_Fx_AirstrikeBeacon.glb",
+      "bytes": 1697968,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 19,
+      "triangles": 3342,
+      "vertices": 4434,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FxHazard",
+        "M_FxOlive",
+        "M_FxSteel",
+        "M_FxYellow",
+        "M_FxRedGlow",
+        "M_FxRedSmoke"
+      ],
+      "materialCount": 7,
+      "images": 13,
+      "textures": 13,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.002,
+        0.061,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 5,
+        "metallicRoughness": 4,
+        "normal": 4,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_Fx_AirstrikeBeacon_LOD0",
+        "SM_Fx_AirstrikeBeacon_LOD1",
+        "SM_Fx_AirstrikeBeacon_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_Fx_AirstrikeBeacon-col"
+      ],
+      "bboxMin": [
+        -0.768,
+        0,
+        -0.739
+      ],
+      "bboxMax": [
+        0.768,
+        2.374,
+        0.739
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/fx_support/SM_Fx_ExplosionHD.glb",
+      "bytes": 892808,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 19,
+      "triangles": 1392,
+      "vertices": 2967,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FxShockwave",
+        "M_FxScorch",
+        "M_FxFlare",
+        "M_FxSmokeDark",
+        "M_FxDebris",
+        "M_FxRedGlow"
+      ],
+      "materialCount": 7,
+      "images": 6,
+      "textures": 7,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.002,
+        0.003,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 4,
+        "metallicRoughness": 1,
+        "normal": 1,
+        "occlusion": 0,
+        "emissive": 1
+      },
+      "lodNodes": [
+        "SM_Fx_ExplosionHD_LOD0",
+        "SM_Fx_ExplosionHD_LOD1",
+        "SM_Fx_ExplosionHD_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_Fx_ExplosionHD-col"
+      ],
+      "bboxMin": [
+        -1.812,
+        0,
+        -1.872
+      ],
+      "bboxMax": [
+        1.812,
+        3.175,
+        1.872
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/fx_support/SM_Fx_ShockwaveRing.glb",
+      "bytes": 705740,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 13,
+      "triangles": 516,
+      "vertices": 1215,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FxShockwave",
+        "M_FxScorch",
+        "M_FxDust",
+        "M_FxDebris"
+      ],
+      "materialCount": 5,
+      "images": 5,
+      "textures": 5,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.002,
+        0.041,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 3,
+        "metallicRoughness": 1,
+        "normal": 1,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_Fx_ShockwaveRing_LOD0",
+        "SM_Fx_ShockwaveRing_LOD1",
+        "SM_Fx_ShockwaveRing_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_Fx_ShockwaveRing-col"
+      ],
+      "bboxMin": [
+        -1.7,
+        0,
+        -1.7
+      ],
+      "bboxMax": [
+        1.7,
+        1.292,
+        1.7
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/fx_support/SM_Fx_SmokeScreen.glb",
+      "bytes": 1011880,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 10,
+      "triangles": 2280,
+      "vertices": 3168,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FxOlive",
+        "M_FxYellow",
+        "M_FxSmokeCard"
+      ],
+      "materialCount": 4,
+      "images": 7,
+      "textures": 7,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.002,
+        0.015,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 3,
+        "metallicRoughness": 2,
+        "normal": 2,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_Fx_SmokeScreen_LOD0",
+        "SM_Fx_SmokeScreen_LOD1",
+        "SM_Fx_SmokeScreen_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_Fx_SmokeScreen-col"
+      ],
+      "bboxMin": [
+        -2.396,
+        0,
+        -0.918
+      ],
+      "bboxMax": [
+        2.396,
+        2.404,
+        0.918
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/vehicles/SM_Vehicle_Howitzer_D30.glb",
+      "bytes": 2792016,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 4,
+      "triangles": 14065,
+      "vertices": 39457,
+      "materials": [
+        "M_CollisionProxy",
+        "Material_4800"
+      ],
+      "materialCount": 2,
+      "images": 1,
+      "textures": 1,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.001,
+        0.002,
+        0.999,
+        0.997
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 1,
+        "metallicRoughness": 0,
+        "normal": 0,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_Vehicle_Howitzer_D30_LOD0",
+        "SM_Vehicle_Howitzer_D30_LOD1",
+        "SM_Vehicle_Howitzer_D30_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_Vehicle_Howitzer_D30-col"
+      ],
+      "bboxMin": [
+        -2.442,
+        0,
+        -2.7
+      ],
+      "bboxMax": [
+        2.442,
+        1.597,
+        2.709
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/vehicles/SM_Vehicle_MLRS_HIMARS.glb",
+      "bytes": 11473964,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 10,
+      "triangles": 40163,
+      "vertices": 69324,
+      "materials": [
+        "M_CollisionProxy",
+        "LMTV_1.002",
+        "Wheel.010",
+        "Himars"
+      ],
+      "materialCount": 4,
+      "images": 9,
+      "textures": 9,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.0,
+        -0.004,
+        1.0,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 3,
+        "metallicRoughness": 3,
+        "normal": 3,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_Vehicle_MLRS_HIMARS_LOD0",
+        "SM_Vehicle_MLRS_HIMARS_LOD1",
+        "SM_Vehicle_MLRS_HIMARS_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_Vehicle_MLRS_HIMARS-col"
+      ],
+      "bboxMin": [
+        -1.29,
+        -0.042,
+        -3.5
+      ],
+      "bboxMax": [
+        1.29,
+        2.475,
+        3.501
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/vehicles/SM_Vehicle_SPAAG_Pantsir.glb",
+      "bytes": 13851368,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 13,
+      "triangles": 53940,
+      "vertices": 118298,
+      "materials": [
+        "M_CollisionProxy",
+        "Int.008",
+        "Pantsir",
+        "Wheel.014",
+        "Vitre.062"
+      ],
+      "materialCount": 5,
+      "images": 12,
+      "textures": 12,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.001,
+        0.003,
+        0.999,
+        0.999
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 4,
+        "metallicRoughness": 4,
+        "normal": 4,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_Vehicle_SPAAG_Pantsir_LOD0",
+        "SM_Vehicle_SPAAG_Pantsir_LOD1",
+        "SM_Vehicle_SPAAG_Pantsir_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_Vehicle_SPAAG_Pantsir-col"
+      ],
+      "bboxMin": [
+        -1.215,
+        -0.006,
+        -4.0
+      ],
+      "bboxMax": [
+        1.215,
+        4.197,
+        4
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/vehicles/SM_ammo_truck.glb",
+      "bytes": 1867800,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 40,
+      "triangles": 16411,
+      "vertices": 27892,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehGunmetal",
+        "M_VehTan",
+        "M_VehGlass",
+        "M_TeamAccent",
+        "M_VehSteel",
+        "M_VehLamp",
+        "M_VehAmber",
+        "M_VehOlive",
+        "M_VehHazard",
+        "M_VehCamoWoodland",
+        "M_VehYellow",
+        "M_VehCanvas",
+        "M_VehRubber"
+      ],
+      "materialCount": 14,
+      "images": 24,
+      "textures": 24,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.015,
+        0.995,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 8,
+        "metallicRoughness": 8,
+        "normal": 8,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_ammo_truck_LOD0",
+        "SM_ammo_truck_LOD1",
+        "SM_ammo_truck_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_ammo_truck-col"
+      ],
+      "bboxMin": [
+        -1.475,
+        -0.01,
+        -4.096
+      ],
+      "bboxMax": [
+        1.475,
+        3.992,
+        4.087
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/vehicles/SM_apc_stryker.glb",
+      "bytes": 1365656,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 22,
+      "triangles": 15098,
+      "vertices": 23526,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehTan",
+        "M_VehRubber",
+        "M_VehGunmetal",
+        "M_VehGlass",
+        "M_VehLamp",
+        "M_VehOlive",
+        "M_TeamAccent"
+      ],
+      "materialCount": 8,
+      "images": 9,
+      "textures": 9,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.005,
+        0.984,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 3,
+        "metallicRoughness": 3,
+        "normal": 3,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_apc_stryker_LOD0",
+        "SM_apc_stryker_LOD1",
+        "SM_apc_stryker_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_apc_stryker-col"
+      ],
+      "bboxMin": [
+        -1.53,
+        -0.01,
+        -3.585
+      ],
+      "bboxMax": [
+        1.53,
+        3.893,
+        3.585
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/vehicles/SM_attack_heli.glb",
+      "bytes": 1559772,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 22,
+      "triangles": 17755,
+      "vertices": 27467,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehCamoDark",
+        "M_VehGlass",
+        "M_VehGunmetal",
+        "M_VehDarkVoid",
+        "M_VehOlive",
+        "M_VehRubber",
+        "M_TeamAccent"
+      ],
+      "materialCount": 8,
+      "images": 9,
+      "textures": 9,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.005,
+        0.986,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 3,
+        "metallicRoughness": 3,
+        "normal": 3,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_attack_heli_LOD0",
+        "SM_attack_heli_LOD1",
+        "SM_attack_heli_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_attack_heli-col"
+      ],
+      "bboxMin": [
+        -6.825,
+        0,
+        -8.32
+      ],
+      "bboxMax": [
+        6.825,
+        4.889,
+        8.32
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/vehicles/SM_excavator.glb",
+      "bytes": 1915192,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 25,
+      "triangles": 20092,
+      "vertices": 32844,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehGunmetal",
+        "M_VehRubber",
+        "M_VehYellow",
+        "M_VehHazard",
+        "M_VehGlass",
+        "M_VehSteel",
+        "M_VehLamp",
+        "M_TeamAccent"
+      ],
+      "materialCount": 9,
+      "images": 12,
+      "textures": 12,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.006,
+        0.995,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 4,
+        "metallicRoughness": 4,
+        "normal": 4,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_excavator_LOD0",
+        "SM_excavator_LOD1",
+        "SM_excavator_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_excavator-col"
+      ],
+      "bboxMin": [
+        -1.3,
+        0,
+        -4.07
+      ],
+      "bboxMax": [
+        1.3,
+        4.048,
+        4.07
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/vehicles/SM_ifv_bradley.glb",
+      "bytes": 1877244,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 25,
+      "triangles": 22347,
+      "vertices": 33809,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehGunmetal",
+        "M_VehCamoDesert",
+        "M_VehRubber",
+        "M_VehGlass",
+        "M_VehSteel",
+        "M_VehDarkVoid",
+        "M_VehLamp",
+        "M_TeamAccent"
+      ],
+      "materialCount": 9,
+      "images": 9,
+      "textures": 9,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.005,
+        0.984,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 3,
+        "metallicRoughness": 3,
+        "normal": 3,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_ifv_bradley_LOD0",
+        "SM_ifv_bradley_LOD1",
+        "SM_ifv_bradley_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_ifv_bradley-col"
+      ],
+      "bboxMin": [
+        -1.735,
+        0,
+        -3.338
+      ],
+      "bboxMax": [
+        1.735,
+        4.102,
+        3.338
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/vehicles/SM_laser_aa.glb",
+      "bytes": 2197000,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 40,
+      "triangles": 23855,
+      "vertices": 36422,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehGunmetal",
+        "M_VehGray",
+        "M_VehGlass",
+        "M_TeamAccent",
+        "M_VehSteel",
+        "M_VehLamp",
+        "M_VehAmber",
+        "M_VehHazard",
+        "M_VehRubber",
+        "M_VehOlive",
+        "M_VehLaserLens",
+        "M_VehLaserCore",
+        "M_VehWhite"
+      ],
+      "materialCount": 14,
+      "images": 18,
+      "textures": 18,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.005,
+        0.985,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 6,
+        "metallicRoughness": 6,
+        "normal": 6,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_laser_aa_LOD0",
+        "SM_laser_aa_LOD1",
+        "SM_laser_aa_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_laser_aa-col"
+      ],
+      "bboxMin": [
+        -1.5,
+        -0.01,
+        -3.784
+      ],
+      "bboxMax": [
+        1.5,
+        3.592,
+        3.784
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/vehicles/SM_mbt_leopard.glb",
+      "bytes": 2526608,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 25,
+      "triangles": 30579,
+      "vertices": 46067,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehGunmetal",
+        "M_VehCamoWoodland",
+        "M_VehRubber",
+        "M_VehLamp",
+        "M_VehOlive",
+        "M_VehDarkVoid",
+        "M_VehGlass",
+        "M_TeamAccent"
+      ],
+      "materialCount": 9,
+      "images": 9,
+      "textures": 9,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.005,
+        0.995,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 3,
+        "metallicRoughness": 3,
+        "normal": 3,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_mbt_leopard_LOD0",
+        "SM_mbt_leopard_LOD1",
+        "SM_mbt_leopard_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_mbt_leopard-col"
+      ],
+      "bboxMin": [
+        -1.905,
+        -0.001,
+        -5.056
+      ],
+      "bboxMax": [
+        1.905,
+        4.252,
+        5.056
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/vehicles/SM_spaag_gepard.glb",
+      "bytes": 2344424,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 28,
+      "triangles": 28216,
+      "vertices": 41799,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehGunmetal",
+        "M_VehCamoWoodland",
+        "M_VehRubber",
+        "M_VehSteel",
+        "M_VehDarkVoid",
+        "M_VehWhite",
+        "M_VehGlass",
+        "M_TeamAccent",
+        "M_VehLamp"
+      ],
+      "materialCount": 10,
+      "images": 12,
+      "textures": 12,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.005,
+        0.995,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 4,
+        "metallicRoughness": 4,
+        "normal": 4,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_spaag_gepard_LOD0",
+        "SM_spaag_gepard_LOD1",
+        "SM_spaag_gepard_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_spaag_gepard-col"
+      ],
+      "bboxMin": [
+        -1.84,
+        0,
+        -3.645
+      ],
+      "bboxMax": [
+        1.84,
+        3.902,
+        3.645
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/vehicles/SM_supply_truck.glb",
+      "bytes": 1643180,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 31,
+      "triangles": 16758,
+      "vertices": 27127,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehGunmetal",
+        "M_VehOlive",
+        "M_VehGlass",
+        "M_TeamAccent",
+        "M_VehSteel",
+        "M_VehLamp",
+        "M_VehAmber",
+        "M_VehCanvas",
+        "M_VehRubber",
+        "M_VehCamoWoodland"
+      ],
+      "materialCount": 11,
+      "images": 15,
+      "textures": 15,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.005,
+        0.995,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 5,
+        "metallicRoughness": 5,
+        "normal": 5,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_supply_truck_LOD0",
+        "SM_supply_truck_LOD1",
+        "SM_supply_truck_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_supply_truck-col"
+      ],
+      "bboxMin": [
+        -1.475,
+        -0.01,
+        -3.659
+      ],
+      "bboxMax": [
+        1.475,
+        4.092,
+        3.66
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/vehicles/SM_utility_heli.glb",
+      "bytes": 844928,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 19,
+      "triangles": 8682,
+      "vertices": 14540,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehOlive",
+        "M_VehGlass",
+        "M_VehGunmetal",
+        "M_VehDarkVoid",
+        "M_VehRubber",
+        "M_TeamAccent"
+      ],
+      "materialCount": 7,
+      "images": 6,
+      "textures": 6,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.005,
+        0.995,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 2,
+        "metallicRoughness": 2,
+        "normal": 2,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_utility_heli_LOD0",
+        "SM_utility_heli_LOD1",
+        "SM_utility_heli_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_utility_heli-col"
+      ],
+      "bboxMin": [
+        -6.95,
+        -0.001,
+        -7.678
+      ],
+      "bboxMax": [
+        6.95,
+        4.916,
+        7.678
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/weapons/SM_Weapon_ATGM.glb",
+      "bytes": 616288,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 22,
+      "triangles": 4679,
+      "vertices": 7341,
+      "materials": [
+        "M_CollisionProxy",
+        "M_WpnOlive",
+        "M_WpnRubber",
+        "M_WpnYellow",
+        "M_WpnSteel",
+        "M_WpnGlass",
+        "M_WpnGunmetal",
+        "M_WpnWhite"
+      ],
+      "materialCount": 8,
+      "images": 15,
+      "textures": 15,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.006,
+        0.995,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 5,
+        "metallicRoughness": 5,
+        "normal": 5,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_Weapon_ATGM_LOD0",
+        "SM_Weapon_ATGM_LOD1",
+        "SM_Weapon_ATGM_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_Weapon_ATGM-col"
+      ],
+      "bboxMin": [
+        -0.105,
+        0,
+        -0.768
+      ],
+      "bboxMax": [
+        0.105,
+        0.636,
+        0.769
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/weapons/SM_Weapon_Grenade.glb",
+      "bytes": 332952,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 16,
+      "triangles": 2369,
+      "vertices": 2919,
+      "materials": [
+        "M_CollisionProxy",
+        "M_WpnOlive",
+        "M_WpnDark",
+        "M_WpnGunmetal",
+        "M_WpnSteel",
+        "M_WpnYellow"
+      ],
+      "materialCount": 6,
+      "images": 12,
+      "textures": 12,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.003,
+        0.003,
+        0.991,
+        0.997
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 4,
+        "metallicRoughness": 4,
+        "normal": 4,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_Weapon_Grenade_LOD0",
+        "SM_Weapon_Grenade_LOD1",
+        "SM_Weapon_Grenade_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_Weapon_Grenade-col"
+      ],
+      "bboxMin": [
+        -0.047,
+        -0.001,
+        -0.054
+      ],
+      "bboxMax": [
+        0.047,
+        0.165,
+        0.053
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/weapons/SM_Weapon_MG.glb",
+      "bytes": 539240,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 16,
+      "triangles": 4942,
+      "vertices": 8690,
+      "materials": [
+        "M_CollisionProxy",
+        "M_WpnGunmetal",
+        "M_WpnOlive",
+        "M_WpnDark",
+        "M_WpnRubber",
+        "M_WpnBrass"
+      ],
+      "materialCount": 6,
+      "images": 6,
+      "textures": 6,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.006,
+        0.995,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 2,
+        "metallicRoughness": 2,
+        "normal": 2,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_Weapon_MG_LOD0",
+        "SM_Weapon_MG_LOD1",
+        "SM_Weapon_MG_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_Weapon_MG-col"
+      ],
+      "bboxMin": [
+        -0.305,
+        0,
+        -0.887
+      ],
+      "bboxMax": [
+        0.305,
+        0.432,
+        0.887
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/weapons/SM_Weapon_Mortar.glb",
+      "bytes": 693868,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 19,
+      "triangles": 6199,
+      "vertices": 9657,
+      "materials": [
+        "M_CollisionProxy",
+        "M_WpnGunmetal",
+        "M_WpnOlive",
+        "M_WpnGlass",
+        "M_WpnRubber",
+        "M_WpnYellow",
+        "M_WpnWood"
+      ],
+      "materialCount": 7,
+      "images": 12,
+      "textures": 12,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.005,
+        0.995,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 4,
+        "metallicRoughness": 4,
+        "normal": 4,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_Weapon_Mortar_LOD0",
+        "SM_Weapon_Mortar_LOD1",
+        "SM_Weapon_Mortar_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_Weapon_Mortar-col"
+      ],
+      "bboxMin": [
+        -0.607,
+        0,
+        -0.452
+      ],
+      "bboxMax": [
+        0.609,
+        1.445,
+        0.452
+      ]
+    },
+    {
+      "file": "asset-pipeline/models/weapons/SM_Weapon_RPG.glb",
+      "bytes": 573564,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 19,
+      "triangles": 4562,
+      "vertices": 6757,
+      "materials": [
+        "M_CollisionProxy",
+        "M_WpnOlive",
+        "M_WpnWoodLight",
+        "M_WpnGunmetal",
+        "M_WpnSteel",
+        "M_WpnYellow",
+        "M_WpnRubber"
+      ],
+      "materialCount": 7,
+      "images": 15,
+      "textures": 15,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.004,
+        0.004,
+        0.991,
+        0.996
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 5,
+        "metallicRoughness": 5,
+        "normal": 5,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_Weapon_RPG_LOD0",
+        "SM_Weapon_RPG_LOD1",
+        "SM_Weapon_RPG_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_Weapon_RPG-col"
+      ],
+      "bboxMin": [
+        -0.074,
+        0,
+        -0.89
+      ],
+      "bboxMax": [
+        0.072,
+        0.269,
+        0.891
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/buildings/barracks.glb",
+      "bytes": 714320,
+      "ok": true,
+      "nodes": 7,
+      "meshes": 7,
+      "primitives": 7,
+      "triangles": 12416,
+      "vertices": 17012,
+      "materials": [
+        "M_Concrete",
+        "M_PaintedSteel",
+        "M_WindowGlass",
+        "M_SandbagCanvas",
+        "M_TeamAccent",
+        "M_HazardYellow",
+        "M_Rubber"
+      ],
+      "materialCount": 7,
+      "images": 6,
+      "textures": 6,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        -1.369,
+        -1.376,
+        2.347,
+        2.376
+      ],
+      "uvOutside01": true,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 3,
+        "metallicRoughness": 0,
+        "normal": 3,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -5.9,
+        -3.35,
+        -5.0
+      ],
+      "bboxMax": [
+        3.827,
+        2.95,
+        3.997
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/buildings/factory.glb",
+      "bytes": 871052,
+      "ok": true,
+      "nodes": 7,
+      "meshes": 7,
+      "primitives": 7,
+      "triangles": 14528,
+      "vertices": 21516,
+      "materials": [
+        "M_Concrete",
+        "M_PaintedSteel",
+        "M_HazardYellow",
+        "M_WindowGlass",
+        "M_TeamAccent",
+        "M_SandbagCanvas",
+        "M_Rubber"
+      ],
+      "materialCount": 7,
+      "images": 6,
+      "textures": 6,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        -2.509,
+        -1.885,
+        3.51,
+        2.885
+      ],
+      "uvOutside01": true,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 3,
+        "metallicRoughness": 0,
+        "normal": 3,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -6.278,
+        -3.075,
+        -6.325
+      ],
+      "bboxMax": [
+        9.673,
+        4.025,
+        4.8
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/buildings/field_outpost.glb",
+      "bytes": 942160,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 12,
+      "triangles": 5316,
+      "vertices": 8979,
+      "materials": [
+        "M_BldWoodDark",
+        "M_BldConcrete",
+        "M_BldWood",
+        "M_BldSandbag",
+        "M_BldCamoNet",
+        "M_BldGunmetal",
+        "M_BldLamp",
+        "M_BldOlive",
+        "M_BldYellow",
+        "M_BldRedLight",
+        "M_BldSteel",
+        "M_TeamAccent"
+      ],
+      "materialCount": 12,
+      "images": 25,
+      "textures": 25,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.005,
+        0.995,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 9,
+        "metallicRoughness": 8,
+        "normal": 8,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_field_outpost_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -2.302,
+        0,
+        -1.75
+      ],
+      "bboxMax": [
+        2.302,
+        5.05,
+        1.75
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/buildings/helipad.glb",
+      "bytes": 968932,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 18,
+      "triangles": 6804,
+      "vertices": 9620,
+      "materials": [
+        "M_BldConcrete",
+        "M_BldConcreteDark",
+        "M_BldYellow",
+        "M_BldWhite",
+        "M_BldGunmetal",
+        "M_BldGreenLight",
+        "M_BldLamp",
+        "M_BldHazard",
+        "M_BldSteel",
+        "M_BldGlass",
+        "M_BldOlive",
+        "M_TeamAccent",
+        "M_BldRedLight",
+        "M_BldSandbag",
+        "M_BldFlagOrange",
+        "M_BldTan",
+        "M_BldDark",
+        "M_BldWood"
+      ],
+      "materialCount": 18,
+      "images": 30,
+      "textures": 36,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.004,
+        0.011,
+        0.996,
+        0.996
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 12,
+        "metallicRoughness": 12,
+        "normal": 12,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_helipad_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -4.694,
+        0,
+        -4.842
+      ],
+      "bboxMax": [
+        4.694,
+        4.9,
+        4.842
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/buildings/hq.glb",
+      "bytes": 1039492,
+      "ok": true,
+      "nodes": 7,
+      "meshes": 7,
+      "primitives": 7,
+      "triangles": 18744,
+      "vertices": 25987,
+      "materials": [
+        "M_Concrete",
+        "M_PaintedSteel",
+        "M_WindowGlass",
+        "M_TeamAccent",
+        "M_Radome",
+        "M_SandbagCanvas",
+        "M_HazardYellow"
+      ],
+      "materialCount": 7,
+      "images": 6,
+      "textures": 6,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        -2.577,
+        -2.279,
+        3.572,
+        3.291
+      ],
+      "uvOutside01": true,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 3,
+        "metallicRoughness": 0,
+        "normal": 3,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -6.129,
+        -1.6,
+        -9.296
+      ],
+      "bboxMax": [
+        11.624,
+        7.94,
+        5.975
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/buildings/medical_tent.glb",
+      "bytes": 743924,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 12,
+      "triangles": 2788,
+      "vertices": 5194,
+      "materials": [
+        "M_BldCanvasWhite",
+        "M_BldSandbag",
+        "M_BldWoodDark",
+        "M_BldRust",
+        "M_BldWhite",
+        "M_BldRed",
+        "M_BldDark",
+        "M_BldCanvasGreen",
+        "M_BldSteel",
+        "M_BldGunmetal",
+        "M_BldWood",
+        "M_BldLamp"
+      ],
+      "materialCount": 12,
+      "images": 30,
+      "textures": 30,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.004,
+        0.005,
+        0.996,
+        0.996
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 10,
+        "metallicRoughness": 10,
+        "normal": 10,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_medical_tent_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -4.372,
+        0,
+        -3.174
+      ],
+      "bboxMax": [
+        4.372,
+        3.922,
+        3.174
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/buildings/outpost.glb",
+      "bytes": 1805960,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 18,
+      "triangles": 13276,
+      "vertices": 24231,
+      "materials": [
+        "M_BldConcrete",
+        "M_BldHesco",
+        "M_BldGunmetal",
+        "M_BldSteel",
+        "M_TeamAccent",
+        "M_BldHazard",
+        "M_BldYellow",
+        "M_BldGlass",
+        "M_BldOlive",
+        "M_BldSandbag",
+        "M_BldWhite",
+        "M_BldRedLight",
+        "M_BldWood",
+        "M_BldLamp",
+        "M_BldCanvasGreen",
+        "M_BldDark",
+        "M_BldWoodDark",
+        "M_BldRust"
+      ],
+      "materialCount": 18,
+      "images": 36,
+      "textures": 39,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.004,
+        0.004,
+        0.988,
+        0.996
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 13,
+        "metallicRoughness": 13,
+        "normal": 13,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_outpost_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -5.9,
+        0,
+        -5.9
+      ],
+      "bboxMax": [
+        5.9,
+        8.66,
+        5.9
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/buildings/research.glb",
+      "bytes": 1095972,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 14,
+      "triangles": 7912,
+      "vertices": 12224,
+      "materials": [
+        "M_BldConcrete",
+        "M_BldConcreteDark",
+        "M_BldGlass",
+        "M_BldSteel",
+        "M_BldGunmetal",
+        "M_BldHazard",
+        "M_TeamAccent",
+        "M_BldWhite",
+        "M_BldRedLight",
+        "M_BldOlive",
+        "M_BldTan",
+        "M_BldSandbag",
+        "M_BldWood",
+        "M_BldYellow"
+      ],
+      "materialCount": 14,
+      "images": 30,
+      "textures": 33,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.004,
+        0.004,
+        0.996,
+        0.996
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 11,
+        "metallicRoughness": 11,
+        "normal": 11,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_research_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -5.758,
+        0,
+        -4.595
+      ],
+      "bboxMax": [
+        5.758,
+        10.655,
+        4.595
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/fortifications/barbed_wire.glb",
+      "bytes": 442656,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 4,
+      "triangles": 3986,
+      "vertices": 5554,
+      "materials": [
+        "M_FortWood",
+        "M_FortWoodDark",
+        "M_FortRust",
+        "M_FortGunmetal"
+      ],
+      "materialCount": 4,
+      "images": 12,
+      "textures": 12,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.004,
+        0.004,
+        0.996,
+        0.996
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 4,
+        "metallicRoughness": 4,
+        "normal": 4,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_barbed_wire_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -1.58,
+        0,
+        -0.369
+      ],
+      "bboxMax": [
+        1.58,
+        1.461,
+        0.369
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/fortifications/bunker.glb",
+      "bytes": 686340,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 11,
+      "triangles": 1800,
+      "vertices": 2768,
+      "materials": [
+        "M_FortEarth",
+        "M_DarkVoid",
+        "M_FortWoodDark",
+        "M_FortWood",
+        "M_Sandbag",
+        "M_FortSteel",
+        "M_FortHazard",
+        "M_FortGunmetal",
+        "M_FortYellow",
+        "M_CamoNet",
+        "M_FortOlive"
+      ],
+      "materialCount": 11,
+      "images": 28,
+      "textures": 28,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.004,
+        0.004,
+        0.993,
+        0.996
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 10,
+        "metallicRoughness": 9,
+        "normal": 9,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_bunker_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -2.456,
+        0,
+        -1.965
+      ],
+      "bboxMax": [
+        2.456,
+        3.91,
+        1.965
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/fortifications/camo_net.glb",
+      "bytes": 426292,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 5,
+      "triangles": 1880,
+      "vertices": 1620,
+      "materials": [
+        "M_FortWood",
+        "M_FortWoodDark",
+        "M_Sandbag",
+        "M_FortRust",
+        "M_CamoNet"
+      ],
+      "materialCount": 5,
+      "images": 13,
+      "textures": 13,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.002,
+        0.004,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 5,
+        "metallicRoughness": 4,
+        "normal": 4,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_camo_net_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -2.527,
+        0,
+        -1.828
+      ],
+      "bboxMax": [
+        2.527,
+        2.11,
+        1.828
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/fortifications/concrete_bunker.glb",
+      "bytes": 543792,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 9,
+      "triangles": 2438,
+      "vertices": 4290,
+      "materials": [
+        "M_FortConcrete",
+        "M_FortConcreteDark",
+        "M_DarkVoid",
+        "M_FortSteel",
+        "M_FortHazard",
+        "M_FortGunmetal",
+        "M_FortYellow",
+        "M_Sandbag",
+        "M_FortOlive"
+      ],
+      "materialCount": 9,
+      "images": 21,
+      "textures": 24,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.004,
+        0.004,
+        0.994,
+        0.996
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 8,
+        "metallicRoughness": 8,
+        "normal": 8,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_concrete_bunker_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -2.643,
+        0,
+        -2.635
+      ],
+      "bboxMax": [
+        2.643,
+        4.63,
+        2.635
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/fortifications/concrete_wall.glb",
+      "bytes": 224368,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 5,
+      "triangles": 1060,
+      "vertices": 1644,
+      "materials": [
+        "M_FortConcrete",
+        "M_FortConcreteDark",
+        "M_DarkVoid",
+        "M_FortRust",
+        "M_FortHazard"
+      ],
+      "materialCount": 5,
+      "images": 9,
+      "textures": 12,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.003,
+        0.003,
+        0.982,
+        0.997
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 4,
+        "metallicRoughness": 4,
+        "normal": 4,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_concrete_wall_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -2.14,
+        0,
+        -0.32
+      ],
+      "bboxMax": [
+        2.14,
+        2.661,
+        0.32
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/fortifications/landmine.glb",
+      "bytes": 451860,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 4,
+      "triangles": 3952,
+      "vertices": 5284,
+      "materials": [
+        "M_FortOlive",
+        "M_FortYellow",
+        "M_FortGunmetal",
+        "M_FortRust"
+      ],
+      "materialCount": 4,
+      "images": 12,
+      "textures": 12,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.005,
+        0.991,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 4,
+        "metallicRoughness": 4,
+        "normal": 4,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_landmine_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.554,
+        0,
+        -0.19
+      ],
+      "bboxMax": [
+        0.554,
+        0.35,
+        0.19
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/fortifications/mg_nest.glb",
+      "bytes": 621824,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 7,
+      "triangles": 3628,
+      "vertices": 6664,
+      "materials": [
+        "M_FortWood",
+        "M_FortWoodDark",
+        "M_Sandbag",
+        "M_FortGunmetal",
+        "M_FortOlive",
+        "M_FortYellow",
+        "M_DarkVoid"
+      ],
+      "materialCount": 7,
+      "images": 18,
+      "textures": 18,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.016,
+        0.995,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 6,
+        "metallicRoughness": 6,
+        "normal": 6,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_mg_nest_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -1.474,
+        0,
+        -1.494
+      ],
+      "bboxMax": [
+        1.474,
+        1.23,
+        1.494
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/fortifications/tank_trench.glb",
+      "bytes": 696296,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 5,
+      "triangles": 4884,
+      "vertices": 9740,
+      "materials": [
+        "M_FortEarth",
+        "M_FortWood",
+        "M_FortWoodDark",
+        "M_Sandbag",
+        "M_FortGunmetal"
+      ],
+      "materialCount": 5,
+      "images": 15,
+      "textures": 15,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.004,
+        0.004,
+        0.989,
+        0.996
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 5,
+        "metallicRoughness": 5,
+        "normal": 5,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_tank_trench_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -3.261,
+        0,
+        -1.9
+      ],
+      "bboxMax": [
+        3.261,
+        1.92,
+        1.9
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/fx/dust_debris.glb",
+      "bytes": 12892,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 280,
+      "vertices": 308,
+      "materials": [
+        "M_FX_Dust"
+      ],
+      "materialCount": 1,
+      "images": 0,
+      "textures": 0,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.0,
+        0.528,
+        1.0,
+        1.0
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 0,
+        "metallicRoughness": 0,
+        "normal": 0,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.684,
+        -0.267,
+        -0.796
+      ],
+      "bboxMax": [
+        0.684,
+        0.267,
+        0.796
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/fx/explosion_fireball.glb",
+      "bytes": 13472,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 2,
+      "triangles": 400,
+      "vertices": 268,
+      "materials": [
+        "M_FX_FireballOuter",
+        "M_FX_FireballInner"
+      ],
+      "materialCount": 2,
+      "images": 0,
+      "textures": 0,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.0,
+        0.528,
+        1.0,
+        1.0
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 0,
+        "metallicRoughness": 0,
+        "normal": 0,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -1,
+        -1,
+        -1.0
+      ],
+      "bboxMax": [
+        1,
+        1,
+        1.0
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/fx/muzzle_flash.glb",
+      "bytes": 3592,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 44,
+      "vertices": 58,
+      "materials": [
+        "M_FX_MuzzleFlash"
+      ],
+      "materialCount": 1,
+      "images": 0,
+      "textures": 0,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        -0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 0,
+        "metallicRoughness": 0,
+        "normal": 0,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.113,
+        -0.055,
+        -0.113
+      ],
+      "bboxMax": [
+        0.113,
+        0.055,
+        0.113
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/fx/shell_casing.glb",
+      "bytes": 5004,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 88,
+      "vertices": 100,
+      "materials": [
+        "M_FX_Brass"
+      ],
+      "materialCount": 1,
+      "images": 0,
+      "textures": 0,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.0,
+        0.0,
+        1.0,
+        0.99
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 0,
+        "metallicRoughness": 0,
+        "normal": 0,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.004,
+        -0.03,
+        -0.004
+      ],
+      "bboxMax": [
+        0.004,
+        0.03,
+        0.004
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/fx/smoke_puff.glb",
+      "bytes": 13840,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 400,
+      "vertices": 315,
+      "materials": [
+        "M_FX_Smoke"
+      ],
+      "materialCount": 1,
+      "images": 0,
+      "textures": 0,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.0,
+        0.528,
+        1.0,
+        1.0
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 0,
+        "metallicRoughness": 0,
+        "normal": 0,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.695,
+        -0.55,
+        -0.66
+      ],
+      "bboxMax": [
+        0.695,
+        0.55,
+        0.66
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/fx/tracer.glb",
+      "bytes": 2620,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 28,
+      "vertices": 34,
+      "materials": [
+        "M_FX_Tracer"
+      ],
+      "materialCount": 1,
+      "images": 0,
+      "textures": 0,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.0,
+        0.0,
+        1.0,
+        0.99
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 0,
+        "metallicRoughness": 0,
+        "normal": 0,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.012,
+        -0.25,
+        -0.012
+      ],
+      "bboxMax": [
+        0.012,
+        0.25,
+        0.012
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/fx_support/airstrike_beacon.glb",
+      "bytes": 524212,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 6,
+      "triangles": 1110,
+      "vertices": 1470,
+      "materials": [
+        "M_FxHazard",
+        "M_FxOlive",
+        "M_FxSteel",
+        "M_FxYellow",
+        "M_FxRedGlow",
+        "M_FxRedSmoke"
+      ],
+      "materialCount": 6,
+      "images": 13,
+      "textures": 13,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.002,
+        0.061,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 5,
+        "metallicRoughness": 4,
+        "normal": 4,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_Fx_AirstrikeBeacon_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.768,
+        0,
+        -0.739
+      ],
+      "bboxMax": [
+        0.768,
+        2.374,
+        0.739
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/fx_support/explosion_hd.glb",
+      "bytes": 325168,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 6,
+      "triangles": 460,
+      "vertices": 981,
+      "materials": [
+        "M_FxShockwave",
+        "M_FxScorch",
+        "M_FxFlare",
+        "M_FxSmokeDark",
+        "M_FxDebris",
+        "M_FxRedGlow"
+      ],
+      "materialCount": 6,
+      "images": 6,
+      "textures": 7,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.002,
+        0.003,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 4,
+        "metallicRoughness": 1,
+        "normal": 1,
+        "occlusion": 0,
+        "emissive": 1
+      },
+      "lodNodes": [
+        "SM_Fx_ExplosionHD_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -1.812,
+        0,
+        -1.872
+      ],
+      "bboxMax": [
+        1.812,
+        3.175,
+        1.872
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/fx_support/shockwave_ring.glb",
+      "bytes": 267756,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 4,
+      "triangles": 168,
+      "vertices": 397,
+      "materials": [
+        "M_FxShockwave",
+        "M_FxScorch",
+        "M_FxDust",
+        "M_FxDebris"
+      ],
+      "materialCount": 4,
+      "images": 5,
+      "textures": 5,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.002,
+        0.041,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 3,
+        "metallicRoughness": 1,
+        "normal": 1,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_Fx_ShockwaveRing_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -1.7,
+        0,
+        -1.7
+      ],
+      "bboxMax": [
+        1.7,
+        1.292,
+        1.7
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/fx_support/smoke_screen.glb",
+      "bytes": 350692,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 3,
+      "triangles": 756,
+      "vertices": 1048,
+      "materials": [
+        "M_FxOlive",
+        "M_FxYellow",
+        "M_FxSmokeCard"
+      ],
+      "materialCount": 3,
+      "images": 7,
+      "textures": 7,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.002,
+        0.015,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 3,
+        "metallicRoughness": 2,
+        "normal": 2,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_Fx_SmokeScreen_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -2.396,
+        0,
+        -0.918
+      ],
+      "bboxMax": [
+        2.396,
+        2.404,
+        0.918
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/gunner.glb",
+      "bytes": 3998768,
+      "ok": true,
+      "nodes": 70,
+      "meshes": 16,
+      "primitives": 18,
+      "triangles": 43534,
+      "vertices": 30619,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Gunner",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Gunner",
+        "M_Human_Canvas",
+        "M_Human_Camo_Gunner",
+        "M_Human_Vest_Gunner",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Gunner",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "materialCount": 18,
+      "images": 32,
+      "textures": 40,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.003,
+        0.003,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 1,
+      "joints": 53,
+      "hasJoints": true,
+      "hasWeights": true,
+      "hasVertexColor": false,
+      "animations": [
+        {
+          "name": "aim",
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "duration": 2.933
+        },
+        {
+          "name": "crouch_walk",
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "duration": 2.4
+        },
+        {
+          "name": "hit",
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "duration": 0.933
+        },
+        {
+          "name": "shoot",
+          "duration": 0.633
+        },
+        {
+          "name": "sprint",
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "duration": 1.333
+        }
+      ],
+      "channels": {
+        "baseColor": 18,
+        "metallicRoughness": 10,
+        "normal": 12,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.501,
+        -0.014,
+        -0.273
+      ],
+      "bboxMax": [
+        0.501,
+        1.7,
+        0.326
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/hero.glb",
+      "bytes": 3995708,
+      "ok": true,
+      "nodes": 70,
+      "meshes": 16,
+      "primitives": 18,
+      "triangles": 43534,
+      "vertices": 30619,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Hero",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Hero",
+        "M_Human_Canvas",
+        "M_Human_Camo_Hero",
+        "M_Human_Vest_Hero",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Hero",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "materialCount": 18,
+      "images": 32,
+      "textures": 40,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.003,
+        0.003,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 1,
+      "joints": 53,
+      "hasJoints": true,
+      "hasWeights": true,
+      "hasVertexColor": false,
+      "animations": [
+        {
+          "name": "aim",
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "duration": 2.933
+        },
+        {
+          "name": "crouch_walk",
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "duration": 2.4
+        },
+        {
+          "name": "hit",
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "duration": 0.933
+        },
+        {
+          "name": "shoot",
+          "duration": 0.633
+        },
+        {
+          "name": "sprint",
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "duration": 1.333
+        }
+      ],
+      "channels": {
+        "baseColor": 18,
+        "metallicRoughness": 10,
+        "normal": 12,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.501,
+        -0.014,
+        -0.273
+      ],
+      "bboxMax": [
+        0.501,
+        1.7,
+        0.326
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/human/soldier_human.glb",
+      "bytes": 21986852,
+      "ok": true,
+      "nodes": 62,
+      "meshes": 8,
+      "primitives": 8,
+      "triangles": 57476,
+      "vertices": 33731,
+      "materials": [
+        "Human.body",
+        "Human.eyebrow001",
+        "Human.eyelashes01",
+        "Human.high-poly",
+        "Human.male_casualsuit02",
+        "Human.shoes01",
+        "Human.short02",
+        "Human.teeth_base"
+      ],
+      "materialCount": 8,
+      "images": 11,
+      "textures": 11,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.005,
+        0.002,
+        0.998,
+        0.993
+      ],
+      "uvOutside01": false,
+      "skinCount": 1,
+      "joints": 53,
+      "hasJoints": true,
+      "hasWeights": true,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 8,
+        "metallicRoughness": 0,
+        "normal": 3,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.531,
+        -0.026,
+        -0.12
+      ],
+      "bboxMax": [
+        0.531,
+        1.794,
+        0.326
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/human/soldier_rigged.glb",
+      "bytes": 24769596,
+      "ok": true,
+      "nodes": 62,
+      "meshes": 8,
+      "primitives": 13,
+      "triangles": 49870,
+      "vertices": 28364,
+      "materials": [
+        "Human.body",
+        "Human.nipple",
+        "Human.lips",
+        "Human.fingernails",
+        "Human.toenails",
+        "Human.ears",
+        "Human.eyebrow001",
+        "Human.eyelashes01",
+        "Human.high-poly",
+        "Human.male_worksuit01",
+        "Human.shoes06",
+        "Human.short02",
+        "Human.teeth_base"
+      ],
+      "materialCount": 13,
+      "images": 9,
+      "textures": 15,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.007,
+        0.007,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 1,
+      "joints": 53,
+      "hasJoints": true,
+      "hasWeights": true,
+      "hasVertexColor": false,
+      "animations": [
+        {
+          "name": "A_TPose",
+          "duration": 2.5
+        },
+        {
+          "name": "aim",
+          "duration": 0.167
+        },
+        {
+          "name": "Crouch_Fwd_Loop",
+          "duration": 2.0
+        },
+        {
+          "name": "crouch_idle",
+          "duration": 2.933
+        },
+        {
+          "name": "Crouch_Idle_Loop",
+          "duration": 2.933
+        },
+        {
+          "name": "crouch_walk",
+          "duration": 2.0
+        },
+        {
+          "name": "Death01",
+          "duration": 2.4
+        },
+        {
+          "name": "die",
+          "duration": 2.4
+        },
+        {
+          "name": "hit",
+          "duration": 0.333
+        },
+        {
+          "name": "Hit_Chest",
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "duration": 2.5
+        },
+        {
+          "name": "Idle_Loop",
+          "duration": 2.5
+        },
+        {
+          "name": "Interact",
+          "duration": 2.0
+        },
+        {
+          "name": "interact",
+          "duration": 2.0
+        },
+        {
+          "name": "Jog_Fwd_Loop",
+          "duration": 0.933
+        },
+        {
+          "name": "Pistol_Aim_Neutral",
+          "duration": 0.167
+        },
+        {
+          "name": "Pistol_Reload",
+          "duration": 1.667
+        },
+        {
+          "name": "Pistol_Shoot",
+          "duration": 0.633
+        },
+        {
+          "name": "reload",
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "duration": 0.933
+        },
+        {
+          "name": "shoot",
+          "duration": 0.633
+        },
+        {
+          "name": "sprint",
+          "duration": 0.667
+        },
+        {
+          "name": "Sprint_Loop",
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "duration": 1.333
+        },
+        {
+          "name": "Walk_Loop",
+          "duration": 1.333
+        }
+      ],
+      "channels": {
+        "baseColor": 13,
+        "metallicRoughness": 0,
+        "normal": 2,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.496,
+        -0.014,
+        -0.104
+      ],
+      "bboxMax": [
+        0.496,
+        1.674,
+        0.321
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/medic.glb",
+      "bytes": 4038252,
+      "ok": true,
+      "nodes": 70,
+      "meshes": 16,
+      "primitives": 18,
+      "triangles": 43534,
+      "vertices": 30619,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Medic",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Medic",
+        "M_Human_Canvas",
+        "M_Human_Camo_Medic",
+        "M_Human_Vest_Medic",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Medic",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "materialCount": 18,
+      "images": 32,
+      "textures": 40,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.003,
+        0.003,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 1,
+      "joints": 53,
+      "hasJoints": true,
+      "hasWeights": true,
+      "hasVertexColor": false,
+      "animations": [
+        {
+          "name": "aim",
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "duration": 2.933
+        },
+        {
+          "name": "crouch_walk",
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "duration": 2.4
+        },
+        {
+          "name": "hit",
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "duration": 0.933
+        },
+        {
+          "name": "shoot",
+          "duration": 0.633
+        },
+        {
+          "name": "sprint",
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "duration": 1.333
+        }
+      ],
+      "channels": {
+        "baseColor": 18,
+        "metallicRoughness": 10,
+        "normal": 12,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.501,
+        -0.014,
+        -0.273
+      ],
+      "bboxMax": [
+        0.501,
+        1.7,
+        0.326
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/prop_Prop_AmmoBox.glb",
+      "bytes": 322924,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 2604,
+      "vertices": 4007,
+      "materials": [
+        "M_Legacy_Prop_AmmoBox"
+      ],
+      "materialCount": 1,
+      "images": 3,
+      "textures": 3,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.003,
+        0.005,
+        0.997,
+        0.997
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 1,
+        "metallicRoughness": 1,
+        "normal": 1,
+        "occlusion": 1,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.306,
+        0,
+        -0.2
+      ],
+      "bboxMax": [
+        0.306,
+        0.404,
+        0.229
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/prop_Prop_Sandbag_0_0.glb",
+      "bytes": 222888,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 692,
+      "vertices": 665,
+      "materials": [
+        "M_Legacy_Prop_Sandbag_0_0"
+      ],
+      "materialCount": 1,
+      "images": 3,
+      "textures": 3,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.002,
+        0.042,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 1,
+        "metallicRoughness": 1,
+        "normal": 1,
+        "occlusion": 1,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.305,
+        0,
+        -0.173
+      ],
+      "bboxMax": [
+        0.305,
+        0.197,
+        0.175
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/prop_Prop_Sandbag_0_1.glb",
+      "bytes": 276760,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 1384,
+      "vertices": 1371,
+      "materials": [
+        "M_Legacy_Prop_Sandbag_0_1"
+      ],
+      "materialCount": 1,
+      "images": 3,
+      "textures": 3,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.003,
+        0.014,
+        0.997,
+        0.997
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 1,
+        "metallicRoughness": 1,
+        "normal": 1,
+        "occlusion": 1,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.604,
+        0,
+        -0.188
+      ],
+      "bboxMax": [
+        0.604,
+        0.197,
+        0.183
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/prop_Prop_Sandbag_1_0.glb",
+      "bytes": 311632,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 1948,
+      "vertices": 1852,
+      "materials": [
+        "M_Legacy_Prop_Sandbag_1_0"
+      ],
+      "materialCount": 1,
+      "images": 3,
+      "textures": 3,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.003,
+        0.003,
+        0.993,
+        0.997
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 1,
+        "metallicRoughness": 1,
+        "normal": 1,
+        "occlusion": 1,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.605,
+        0,
+        -0.184
+      ],
+      "bboxMax": [
+        0.605,
+        0.392,
+        0.183
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/prop_Prop_TankTrap.glb",
+      "bytes": 187640,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 716,
+      "vertices": 1224,
+      "materials": [
+        "M_Legacy_Prop_TankTrap"
+      ],
+      "materialCount": 1,
+      "images": 3,
+      "textures": 3,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.002,
+        0.002,
+        0.93,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 1,
+        "metallicRoughness": 1,
+        "normal": 1,
+        "occlusion": 1,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.851,
+        0,
+        -0.851
+      ],
+      "bboxMax": [
+        0.851,
+        1.29,
+        0.851
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/prop_Prop_WoodCrate.glb",
+      "bytes": 561796,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 4480,
+      "vertices": 7856,
+      "materials": [
+        "M_Legacy_Prop_WoodCrate"
+      ],
+      "materialCount": 1,
+      "images": 3,
+      "textures": 3,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.004,
+        0.004,
+        0.996,
+        0.996
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 1,
+        "metallicRoughness": 1,
+        "normal": 1,
+        "occlusion": 1,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.433,
+        0,
+        -0.321
+      ],
+      "bboxMax": [
+        0.433,
+        0.649,
+        0.321
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/props/Barrel_01.glb",
+      "bytes": 293828,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 2682,
+      "vertices": 2081,
+      "materials": [
+        "Barrel_01"
+      ],
+      "materialCount": 1,
+      "images": 3,
+      "textures": 3,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.008,
+        0.008,
+        0.995,
+        0.988
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 1,
+        "metallicRoughness": 1,
+        "normal": 1,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.282,
+        -0.007,
+        -0.282
+      ],
+      "bboxMax": [
+        0.282,
+        0.873,
+        0.282
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/props/ammo_box.glb",
+      "bytes": 273688,
+      "ok": true,
+      "nodes": 5,
+      "meshes": 5,
+      "primitives": 5,
+      "triangles": 4382,
+      "vertices": 4074,
+      "materials": [
+        "ammo_box"
+      ],
+      "materialCount": 1,
+      "images": 3,
+      "textures": 3,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.018,
+        0.011,
+        0.985,
+        0.982
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 1,
+        "metallicRoughness": 1,
+        "normal": 1,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.043,
+        -0.021,
+        -0.129
+      ],
+      "bboxMax": [
+        0.043,
+        0.159,
+        0.129
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/props/boulder_01.glb",
+      "bytes": 2268856,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 26611,
+      "vertices": 56938,
+      "materials": [
+        "boulder_01"
+      ],
+      "materialCount": 1,
+      "images": 3,
+      "textures": 3,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.001,
+        0.002,
+        0.998,
+        0.999
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 1,
+        "metallicRoughness": 1,
+        "normal": 1,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.751,
+        -0.078,
+        -0.948
+      ],
+      "bboxMax": [
+        0.524,
+        0.932,
+        0.889
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/props/concrete_road_barrier.glb",
+      "bytes": 567676,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 15999,
+      "vertices": 8782,
+      "materials": [
+        "concrete_road_barrier"
+      ],
+      "materialCount": 1,
+      "images": 3,
+      "textures": 3,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.002,
+        0.002,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 1,
+        "metallicRoughness": 1,
+        "normal": 1,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.774,
+        -0.008,
+        -0.295
+      ],
+      "bboxMax": [
+        0.771,
+        0.822,
+        0.344
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/props/concrete_road_barrier_02.glb",
+      "bytes": 587064,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 16000,
+      "vertices": 8565,
+      "materials": [
+        "concrete_road_barrier_02"
+      ],
+      "materialCount": 1,
+      "images": 3,
+      "textures": 3,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.002,
+        0.002,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 1,
+        "metallicRoughness": 1,
+        "normal": 1,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.776,
+        -0.003,
+        -0.254
+      ],
+      "bboxMax": [
+        0.789,
+        1.109,
+        0.188
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/props/medical_box.glb",
+      "bytes": 324864,
+      "ok": true,
+      "nodes": 5,
+      "meshes": 5,
+      "primitives": 5,
+      "triangles": 3718,
+      "vertices": 3411,
+      "materials": [
+        "medical_box"
+      ],
+      "materialCount": 1,
+      "images": 3,
+      "textures": 3,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.003,
+        0.003,
+        0.989,
+        0.997
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 1,
+        "metallicRoughness": 1,
+        "normal": 1,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.263,
+        -0.041,
+        -0.172
+      ],
+      "bboxMax": [
+        0.263,
+        0.078,
+        0.347
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/props/metal_jerrycan_green.glb",
+      "bytes": 510728,
+      "ok": true,
+      "nodes": 5,
+      "meshes": 5,
+      "primitives": 5,
+      "triangles": 9636,
+      "vertices": 6762,
+      "materials": [
+        "metal_jerrycan_green"
+      ],
+      "materialCount": 1,
+      "images": 3,
+      "textures": 3,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.002,
+        0.046,
+        0.997,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 1,
+        "metallicRoughness": 1,
+        "normal": 1,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.178,
+        -0.036,
+        -0.085
+      ],
+      "bboxMax": [
+        0.172,
+        0.483,
+        0.085
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/props/old_military_crate.glb",
+      "bytes": 688804,
+      "ok": true,
+      "nodes": 10,
+      "meshes": 10,
+      "primitives": 10,
+      "triangles": 15996,
+      "vertices": 14110,
+      "materials": [
+        "military_crate_m_01"
+      ],
+      "materialCount": 1,
+      "images": 3,
+      "textures": 3,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.001,
+        0.004,
+        0.991,
+        0.999
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 1,
+        "metallicRoughness": 1,
+        "normal": 1,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.531,
+        -0.102,
+        -0.229
+      ],
+      "bboxMax": [
+        0.402,
+        0.258,
+        0.455
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/props/portable_generator.glb",
+      "bytes": 1041056,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 5,
+      "triangles": 15999,
+      "vertices": 18082,
+      "materials": [
+        "portable_generator",
+        "portable_generator_glass"
+      ],
+      "materialCount": 2,
+      "images": 5,
+      "textures": 7,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.002,
+        0.002,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 2,
+        "metallicRoughness": 2,
+        "normal": 2,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.415,
+        -0.009,
+        -0.282
+      ],
+      "bboxMax": [
+        0.403,
+        0.577,
+        0.282
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/props/rock_07.glb",
+      "bytes": 615652,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 14844,
+      "vertices": 7914,
+      "materials": [
+        "rock_07"
+      ],
+      "materialCount": 1,
+      "images": 3,
+      "textures": 3,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.0,
+        0.0,
+        0.927,
+        1.0
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": true,
+      "animations": [],
+      "channels": {
+        "baseColor": 1,
+        "metallicRoughness": 1,
+        "normal": 1,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.088,
+        -0.002,
+        -0.178
+      ],
+      "bboxMax": [
+        0.081,
+        0.142,
+        0.142
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/props/rock_09.glb",
+      "bytes": 465184,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 12416,
+      "vertices": 6628,
+      "materials": [
+        "rock_09"
+      ],
+      "materialCount": 1,
+      "images": 3,
+      "textures": 3,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.0,
+        0.026,
+        1.0,
+        1.0
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 1,
+        "metallicRoughness": 1,
+        "normal": 1,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "rock_09_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.037,
+        -0.001,
+        -0.061
+      ],
+      "bboxMax": [
+        0.037,
+        0.032,
+        0.084
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/props/supply_crate.glb",
+      "bytes": 934304,
+      "ok": true,
+      "nodes": 4,
+      "meshes": 4,
+      "primitives": 4,
+      "triangles": 8434,
+      "vertices": 14038,
+      "materials": [
+        "M_SupplyCrate_PBR"
+      ],
+      "materialCount": 1,
+      "images": 3,
+      "textures": 3,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.004,
+        0.0,
+        0.996,
+        1.0
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 1,
+        "metallicRoughness": 1,
+        "normal": 1,
+        "occlusion": 1,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_SupplyCrate_LOD0",
+        "SM_SupplyCrate_LOD1",
+        "SM_SupplyCrate_LOD2"
+      ],
+      "collisionNodes": [
+        "SM_SupplyCrate-col"
+      ],
+      "bboxMin": [
+        -0.626,
+        -0.37,
+        -0.382
+      ],
+      "bboxMax": [
+        0.626,
+        0.773,
+        0.407
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/props/wooden_military_crate.glb",
+      "bytes": 733224,
+      "ok": true,
+      "nodes": 3,
+      "meshes": 3,
+      "primitives": 3,
+      "triangles": 15997,
+      "vertices": 13317,
+      "materials": [
+        "wooden_military_crate"
+      ],
+      "materialCount": 1,
+      "images": 3,
+      "textures": 3,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.001,
+        0.019,
+        0.999,
+        0.999
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 1,
+        "metallicRoughness": 1,
+        "normal": 1,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.621,
+        -0.034,
+        -0.26
+      ],
+      "bboxMax": [
+        0.621,
+        0.384,
+        0.471
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/recon.glb",
+      "bytes": 4058456,
+      "ok": true,
+      "nodes": 70,
+      "meshes": 16,
+      "primitives": 18,
+      "triangles": 43534,
+      "vertices": 30619,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Recon",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Recon",
+        "M_Human_Canvas",
+        "M_Human_Camo_Recon",
+        "M_Human_Vest_Recon",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Recon",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "materialCount": 18,
+      "images": 32,
+      "textures": 40,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.003,
+        0.003,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 1,
+      "joints": 53,
+      "hasJoints": true,
+      "hasWeights": true,
+      "hasVertexColor": false,
+      "animations": [
+        {
+          "name": "aim",
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "duration": 2.933
+        },
+        {
+          "name": "crouch_walk",
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "duration": 2.4
+        },
+        {
+          "name": "hit",
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "duration": 0.933
+        },
+        {
+          "name": "shoot",
+          "duration": 0.633
+        },
+        {
+          "name": "sprint",
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "duration": 1.333
+        }
+      ],
+      "channels": {
+        "baseColor": 18,
+        "metallicRoughness": 10,
+        "normal": 12,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.501,
+        -0.014,
+        -0.273
+      ],
+      "bboxMax": [
+        0.501,
+        1.7,
+        0.326
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/sniper.glb",
+      "bytes": 3987284,
+      "ok": true,
+      "nodes": 70,
+      "meshes": 16,
+      "primitives": 18,
+      "triangles": 43534,
+      "vertices": 30619,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Sniper",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Sniper",
+        "M_Human_Canvas",
+        "M_Human_Camo_Sniper",
+        "M_Human_Vest_Sniper",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Sniper",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "materialCount": 18,
+      "images": 32,
+      "textures": 40,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.003,
+        0.003,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 1,
+      "joints": 53,
+      "hasJoints": true,
+      "hasWeights": true,
+      "hasVertexColor": false,
+      "animations": [
+        {
+          "name": "aim",
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "duration": 2.933
+        },
+        {
+          "name": "crouch_walk",
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "duration": 2.4
+        },
+        {
+          "name": "hit",
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "duration": 0.933
+        },
+        {
+          "name": "shoot",
+          "duration": 0.633
+        },
+        {
+          "name": "sprint",
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "duration": 1.333
+        }
+      ],
+      "channels": {
+        "baseColor": 18,
+        "metallicRoughness": 10,
+        "normal": 12,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.501,
+        -0.014,
+        -0.273
+      ],
+      "bboxMax": [
+        0.501,
+        1.7,
+        0.326
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/soldier.glb",
+      "bytes": 3992872,
+      "ok": true,
+      "nodes": 70,
+      "meshes": 16,
+      "primitives": 18,
+      "triangles": 43534,
+      "vertices": 30619,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch",
+        "M_Human_Canvas",
+        "M_Human_Camo",
+        "M_Human_Vest",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "materialCount": 18,
+      "images": 32,
+      "textures": 40,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.003,
+        0.003,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 1,
+      "joints": 53,
+      "hasJoints": true,
+      "hasWeights": true,
+      "hasVertexColor": false,
+      "animations": [
+        {
+          "name": "aim",
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "duration": 2.933
+        },
+        {
+          "name": "crouch_walk",
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "duration": 2.4
+        },
+        {
+          "name": "hit",
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "duration": 0.933
+        },
+        {
+          "name": "shoot",
+          "duration": 0.633
+        },
+        {
+          "name": "sprint",
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "duration": 1.333
+        }
+      ],
+      "channels": {
+        "baseColor": 18,
+        "metallicRoughness": 10,
+        "normal": 12,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.501,
+        -0.014,
+        -0.273
+      ],
+      "bboxMax": [
+        0.501,
+        1.7,
+        0.326
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/vehicles/ammo_truck.glb",
+      "bytes": 1226240,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 13,
+      "triangles": 10232,
+      "vertices": 16420,
+      "materials": [
+        "M_VehGunmetal",
+        "M_VehTan",
+        "M_VehGlass",
+        "M_TeamAccent",
+        "M_VehSteel",
+        "M_VehLamp",
+        "M_VehAmber",
+        "M_VehOlive",
+        "M_VehHazard",
+        "M_VehCamoWoodland",
+        "M_VehYellow",
+        "M_VehCanvas",
+        "M_VehRubber"
+      ],
+      "materialCount": 13,
+      "images": 24,
+      "textures": 24,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.015,
+        0.995,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 8,
+        "metallicRoughness": 8,
+        "normal": 8,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_ammo_truck_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -1.475,
+        0,
+        -4.086
+      ],
+      "bboxMax": [
+        1.475,
+        3.992,
+        4.086
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/vehicles/apc_stryker.glb",
+      "bytes": 849200,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 7,
+      "triangles": 9412,
+      "vertices": 13912,
+      "materials": [
+        "M_VehTan",
+        "M_VehRubber",
+        "M_VehGunmetal",
+        "M_VehGlass",
+        "M_VehLamp",
+        "M_VehOlive",
+        "M_TeamAccent"
+      ],
+      "materialCount": 7,
+      "images": 9,
+      "textures": 9,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.005,
+        0.984,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 3,
+        "metallicRoughness": 3,
+        "normal": 3,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_apc_stryker_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -1.53,
+        0,
+        -3.585
+      ],
+      "bboxMax": [
+        1.53,
+        3.893,
+        3.585
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/vehicles/attack_heli.glb",
+      "bytes": 939032,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 7,
+      "triangles": 11040,
+      "vertices": 15815,
+      "materials": [
+        "M_VehCamoDark",
+        "M_VehGlass",
+        "M_VehGunmetal",
+        "M_VehDarkVoid",
+        "M_VehOlive",
+        "M_VehRubber",
+        "M_TeamAccent"
+      ],
+      "materialCount": 7,
+      "images": 9,
+      "textures": 9,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.005,
+        0.986,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 3,
+        "metallicRoughness": 3,
+        "normal": 3,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_attack_heli_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -6.825,
+        0,
+        -8.32
+      ],
+      "bboxMax": [
+        6.825,
+        4.889,
+        8.32
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/vehicles/bmpt.glb",
+      "bytes": 10278948,
+      "ok": true,
+      "nodes": 83,
+      "meshes": 32,
+      "primitives": 32,
+      "triangles": 39024,
+      "vertices": 64692,
+      "materials": [
+        "BMPT_2",
+        "BMPT",
+        "Chenille_Droite.028",
+        "Chenille_Gauche.028",
+        "T90M"
+      ],
+      "materialCount": 5,
+      "images": 13,
+      "textures": 13,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.0,
+        -0.9,
+        1.0,
+        1.675
+      ],
+      "uvOutside01": true,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 5,
+        "metallicRoughness": 5,
+        "normal": 5,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -3.573,
+        -1.168,
+        -1.701
+      ],
+      "bboxMax": [
+        3.306,
+        3.082,
+        1.807
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/vehicles/excavator.glb",
+      "bytes": 1189500,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 8,
+      "triangles": 12492,
+      "vertices": 19194,
+      "materials": [
+        "M_VehGunmetal",
+        "M_VehRubber",
+        "M_VehYellow",
+        "M_VehHazard",
+        "M_VehGlass",
+        "M_VehSteel",
+        "M_VehLamp",
+        "M_TeamAccent"
+      ],
+      "materialCount": 8,
+      "images": 12,
+      "textures": 12,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.006,
+        0.995,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 4,
+        "metallicRoughness": 4,
+        "normal": 4,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_excavator_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -1.3,
+        0,
+        -4.07
+      ],
+      "bboxMax": [
+        1.3,
+        4.048,
+        4.07
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/vehicles/howitzer_d30.glb",
+      "bytes": 1203188,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 8267,
+      "vertices": 23270,
+      "materials": [
+        "Material_4800"
+      ],
+      "materialCount": 1,
+      "images": 1,
+      "textures": 1,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.001,
+        0.002,
+        0.999,
+        0.997
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 1,
+        "metallicRoughness": 0,
+        "normal": 0,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_Vehicle_Howitzer_D30_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -2.442,
+        0,
+        -2.7
+      ],
+      "bboxMax": [
+        2.442,
+        1.597,
+        2.7
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/vehicles/ifv_bradley.glb",
+      "bytes": 1139500,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 8,
+      "triangles": 13896,
+      "vertices": 19960,
+      "materials": [
+        "M_VehGunmetal",
+        "M_VehCamoDesert",
+        "M_VehRubber",
+        "M_VehGlass",
+        "M_VehSteel",
+        "M_VehDarkVoid",
+        "M_VehLamp",
+        "M_TeamAccent"
+      ],
+      "materialCount": 8,
+      "images": 9,
+      "textures": 9,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.005,
+        0.984,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 3,
+        "metallicRoughness": 3,
+        "normal": 3,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_ifv_bradley_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -1.735,
+        0,
+        -3.338
+      ],
+      "bboxMax": [
+        1.735,
+        4.102,
+        3.338
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/vehicles/laser_aa.glb",
+      "bytes": 1396480,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 13,
+      "triangles": 14848,
+      "vertices": 21715,
+      "materials": [
+        "M_VehGunmetal",
+        "M_VehGray",
+        "M_VehGlass",
+        "M_TeamAccent",
+        "M_VehSteel",
+        "M_VehLamp",
+        "M_VehAmber",
+        "M_VehHazard",
+        "M_VehRubber",
+        "M_VehOlive",
+        "M_VehLaserLens",
+        "M_VehLaserCore",
+        "M_VehWhite"
+      ],
+      "materialCount": 13,
+      "images": 18,
+      "textures": 18,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.005,
+        0.985,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 6,
+        "metallicRoughness": 6,
+        "normal": 6,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_laser_aa_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -1.5,
+        0,
+        -3.784
+      ],
+      "bboxMax": [
+        1.5,
+        3.592,
+        3.784
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/vehicles/mbt_leopard.glb",
+      "bytes": 1526112,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 8,
+      "triangles": 19016,
+      "vertices": 27149,
+      "materials": [
+        "M_VehGunmetal",
+        "M_VehCamoWoodland",
+        "M_VehRubber",
+        "M_VehLamp",
+        "M_VehOlive",
+        "M_VehDarkVoid",
+        "M_VehGlass",
+        "M_TeamAccent"
+      ],
+      "materialCount": 8,
+      "images": 9,
+      "textures": 9,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.005,
+        0.995,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 3,
+        "metallicRoughness": 3,
+        "normal": 3,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_mbt_leopard_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -1.905,
+        0,
+        -5.056
+      ],
+      "bboxMax": [
+        1.905,
+        4.252,
+        5.056
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/vehicles/mlrs_himars.glb",
+      "bytes": 3241476,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 3,
+      "triangles": 23619,
+      "vertices": 36540,
+      "materials": [
+        "LMTV_1.002",
+        "Wheel.010",
+        "Himars"
+      ],
+      "materialCount": 3,
+      "images": 9,
+      "textures": 9,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.0,
+        0.0,
+        1.0,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 3,
+        "metallicRoughness": 3,
+        "normal": 3,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_Vehicle_MLRS_HIMARS_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -1.286,
+        0,
+        -3.5
+      ],
+      "bboxMax": [
+        1.286,
+        2.475,
+        3.5
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/vehicles/spaag_gepard.glb",
+      "bytes": 1426648,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 9,
+      "triangles": 17544,
+      "vertices": 24566,
+      "materials": [
+        "M_VehGunmetal",
+        "M_VehCamoWoodland",
+        "M_VehRubber",
+        "M_VehSteel",
+        "M_VehDarkVoid",
+        "M_VehWhite",
+        "M_VehGlass",
+        "M_TeamAccent",
+        "M_VehLamp"
+      ],
+      "materialCount": 9,
+      "images": 12,
+      "textures": 12,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.005,
+        0.995,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 4,
+        "metallicRoughness": 4,
+        "normal": 4,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_spaag_gepard_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -1.84,
+        0,
+        -3.645
+      ],
+      "bboxMax": [
+        1.84,
+        3.902,
+        3.645
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/vehicles/spaag_pantsir.glb",
+      "bytes": 5523568,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 4,
+      "triangles": 31723,
+      "vertices": 67854,
+      "materials": [
+        "Int.008",
+        "Pantsir",
+        "Wheel.014",
+        "Vitre.062"
+      ],
+      "materialCount": 4,
+      "images": 12,
+      "textures": 12,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.001,
+        0.003,
+        0.999,
+        0.999
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 4,
+        "metallicRoughness": 4,
+        "normal": 4,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_Vehicle_SPAAG_Pantsir_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -1.215,
+        0,
+        -4
+      ],
+      "bboxMax": [
+        1.215,
+        4.197,
+        4
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/vehicles/supply_truck.glb",
+      "bytes": 1046952,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 10,
+      "triangles": 10440,
+      "vertices": 16352,
+      "materials": [
+        "M_VehGunmetal",
+        "M_VehOlive",
+        "M_VehGlass",
+        "M_TeamAccent",
+        "M_VehSteel",
+        "M_VehLamp",
+        "M_VehAmber",
+        "M_VehCanvas",
+        "M_VehRubber",
+        "M_VehCamoWoodland"
+      ],
+      "materialCount": 10,
+      "images": 15,
+      "textures": 15,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.005,
+        0.995,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 5,
+        "metallicRoughness": 5,
+        "normal": 5,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_supply_truck_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -1.475,
+        0,
+        -3.659
+      ],
+      "bboxMax": [
+        1.475,
+        4.092,
+        3.659
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/vehicles/t64.glb",
+      "bytes": 1882112,
+      "ok": true,
+      "nodes": 7,
+      "meshes": 5,
+      "primitives": 5,
+      "triangles": 41648,
+      "vertices": 45108,
+      "materials": [
+        "T_64Wheels_248",
+        "T_64Hull_999",
+        "T_64Tracks_392",
+        "T_64Cannon_978",
+        "T_64Turret_69"
+      ],
+      "materialCount": 5,
+      "images": 5,
+      "textures": 5,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.001,
+        -0.998,
+        20.806,
+        -0.003
+      ],
+      "uvOutside01": true,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 5,
+        "metallicRoughness": 0,
+        "normal": 0,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -1.647,
+        -0.246,
+        -4.87
+      ],
+      "bboxMax": [
+        1.646,
+        1.511,
+        3.26
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/vehicles/utility_heli.glb",
+      "bytes": 527200,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 6,
+      "triangles": 5400,
+      "vertices": 8668,
+      "materials": [
+        "M_VehOlive",
+        "M_VehGlass",
+        "M_VehGunmetal",
+        "M_VehDarkVoid",
+        "M_VehRubber",
+        "M_TeamAccent"
+      ],
+      "materialCount": 6,
+      "images": 6,
+      "textures": 6,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.005,
+        0.995,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 2,
+        "metallicRoughness": 2,
+        "normal": 2,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_utility_heli_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -6.95,
+        0,
+        -7.678
+      ],
+      "bboxMax": [
+        6.95,
+        4.916,
+        7.678
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/weapons/atgm_launcher.glb",
+      "bytes": 426612,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 7,
+      "triangles": 2900,
+      "vertices": 4196,
+      "materials": [
+        "M_WpnOlive",
+        "M_WpnRubber",
+        "M_WpnYellow",
+        "M_WpnSteel",
+        "M_WpnGlass",
+        "M_WpnGunmetal",
+        "M_WpnWhite"
+      ],
+      "materialCount": 7,
+      "images": 15,
+      "textures": 15,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.006,
+        0.995,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 5,
+        "metallicRoughness": 5,
+        "normal": 5,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_Weapon_ATGM_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.105,
+        0,
+        -0.768
+      ],
+      "bboxMax": [
+        0.105,
+        0.636,
+        0.768
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/weapons/grenade.glb",
+      "bytes": 242200,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 5,
+      "triangles": 1466,
+      "vertices": 1601,
+      "materials": [
+        "M_WpnOlive",
+        "M_WpnDark",
+        "M_WpnGunmetal",
+        "M_WpnSteel",
+        "M_WpnYellow"
+      ],
+      "materialCount": 5,
+      "images": 12,
+      "textures": 12,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.003,
+        0.003,
+        0.991,
+        0.997
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 4,
+        "metallicRoughness": 4,
+        "normal": 4,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_Weapon_Grenade_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.047,
+        0,
+        -0.053
+      ],
+      "bboxMax": [
+        0.047,
+        0.165,
+        0.053
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/weapons/mg.glb",
+      "bytes": 336416,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 5,
+      "triangles": 3064,
+      "vertices": 5010,
+      "materials": [
+        "M_WpnGunmetal",
+        "M_WpnOlive",
+        "M_WpnDark",
+        "M_WpnRubber",
+        "M_WpnBrass"
+      ],
+      "materialCount": 5,
+      "images": 6,
+      "textures": 6,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.006,
+        0.995,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 2,
+        "metallicRoughness": 2,
+        "normal": 2,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_Weapon_MG_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.305,
+        0,
+        -0.887
+      ],
+      "bboxMax": [
+        0.305,
+        0.431,
+        0.887
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/weapons/mortar.glb",
+      "bytes": 464560,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 6,
+      "triangles": 3848,
+      "vertices": 5622,
+      "materials": [
+        "M_WpnGunmetal",
+        "M_WpnOlive",
+        "M_WpnGlass",
+        "M_WpnRubber",
+        "M_WpnYellow",
+        "M_WpnWood"
+      ],
+      "materialCount": 6,
+      "images": 12,
+      "textures": 12,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.005,
+        0.005,
+        0.995,
+        0.995
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 4,
+        "metallicRoughness": 4,
+        "normal": 4,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_Weapon_Mortar_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.607,
+        0,
+        -0.452
+      ],
+      "bboxMax": [
+        0.607,
+        1.443,
+        0.452
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/weapons/pistol.glb",
+      "bytes": 1062160,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 3,
+      "triangles": 120,
+      "vertices": 228,
+      "materials": [
+        "M_Gun_Gunmetal",
+        "M_Gun_Painted",
+        "M_Gun_Nylon"
+      ],
+      "materialCount": 3,
+      "images": 9,
+      "textures": 9,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        -0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 3,
+        "metallicRoughness": 3,
+        "normal": 3,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.112,
+        -0.097,
+        -0.014
+      ],
+      "bboxMax": [
+        0.112,
+        0.097,
+        0.014
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/weapons/rifle.glb",
+      "bytes": 1328064,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 4,
+      "triangles": 252,
+      "vertices": 456,
+      "materials": [
+        "M_Gun_Gunmetal",
+        "M_Gun_Painted",
+        "M_Gun_Nylon",
+        "M_Gun_Leather"
+      ],
+      "materialCount": 4,
+      "images": 12,
+      "textures": 12,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 4,
+        "metallicRoughness": 4,
+        "normal": 4,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.359,
+        -0.136,
+        -0.03
+      ],
+      "bboxMax": [
+        0.359,
+        0.136,
+        0.03
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/weapons/rpg.glb",
+      "bytes": 398064,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 6,
+      "triangles": 2828,
+      "vertices": 3847,
+      "materials": [
+        "M_WpnOlive",
+        "M_WpnWoodLight",
+        "M_WpnGunmetal",
+        "M_WpnSteel",
+        "M_WpnYellow",
+        "M_WpnRubber"
+      ],
+      "materialCount": 6,
+      "images": 15,
+      "textures": 15,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": true,
+      "uvRange": [
+        0.004,
+        0.004,
+        0.991,
+        0.996
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 5,
+        "metallicRoughness": 5,
+        "normal": 5,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [
+        "SM_Weapon_RPG_LOD0"
+      ],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.072,
+        0,
+        -0.89
+      ],
+      "bboxMax": [
+        0.072,
+        0.269,
+        0.89
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/weapons/sniper.glb",
+      "bytes": 1335804,
+      "ok": true,
+      "nodes": 1,
+      "meshes": 1,
+      "primitives": 4,
+      "triangles": 388,
+      "vertices": 672,
+      "materials": [
+        "M_Gun_Gunmetal",
+        "M_Gun_Painted",
+        "M_Gun_Nylon",
+        "M_Gun_Leather"
+      ],
+      "materialCount": 4,
+      "images": 12,
+      "textures": 12,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        -0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "uvOutside01": false,
+      "skinCount": 0,
+      "joints": 0,
+      "hasJoints": false,
+      "hasWeights": false,
+      "hasVertexColor": false,
+      "animations": [],
+      "channels": {
+        "baseColor": 4,
+        "metallicRoughness": 4,
+        "normal": 4,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.504,
+        -0.126,
+        -0.038
+      ],
+      "bboxMax": [
+        0.504,
+        0.126,
+        0.038
+      ]
+    },
+    {
+      "file": "src/renderer/assets/models/worker.glb",
+      "bytes": 3951680,
+      "ok": true,
+      "nodes": 70,
+      "meshes": 16,
+      "primitives": 18,
+      "triangles": 43534,
+      "vertices": 30619,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Worker",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Worker",
+        "M_Human_Canvas",
+        "M_Human_Camo_Worker",
+        "M_Human_Vest_Worker",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Worker",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "materialCount": 18,
+      "images": 30,
+      "textures": 38,
+      "hasUV": true,
+      "hasNormal": true,
+      "hasTangent": false,
+      "uvRange": [
+        0.003,
+        0.003,
+        0.998,
+        0.998
+      ],
+      "uvOutside01": false,
+      "skinCount": 1,
+      "joints": 53,
+      "hasJoints": true,
+      "hasWeights": true,
+      "hasVertexColor": false,
+      "animations": [
+        {
+          "name": "aim",
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "duration": 2.933
+        },
+        {
+          "name": "crouch_walk",
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "duration": 2.4
+        },
+        {
+          "name": "hit",
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "duration": 0.933
+        },
+        {
+          "name": "shoot",
+          "duration": 0.633
+        },
+        {
+          "name": "sprint",
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "duration": 1.333
+        }
+      ],
+      "channels": {
+        "baseColor": 18,
+        "metallicRoughness": 9,
+        "normal": 11,
+        "occlusion": 0,
+        "emissive": 0
+      },
+      "lodNodes": [],
+      "collisionNodes": [],
+      "bboxMin": [
+        -0.501,
+        -0.014,
+        -0.273
+      ],
+      "bboxMax": [
+        0.501,
+        1.7,
+        0.326
+      ]
+    }
+  ]
+}

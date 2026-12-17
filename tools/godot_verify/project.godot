@@ -1,0 +1,17 @@
+; Godot 4.5 导入验证工程（仅用于验证 GLB 资产能被引擎正确导入）
+config_version=5
+
+[application]
+
+config/name="RTS Shooter Asset Import Check"
+run/main_scene="res://verify.tscn"
+config/features=PackedStringArray("4.5", "Forward Plus")
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+
+[rendering]
+
+renderer/rendering_method="forward_plus"

@@ -1,0 +1,39 @@
+{
+  "id": "arena02",
+  "name": "河谷阵地 02",
+  "size": 256,
+  "seed": 20261217,
+  "heightScale": 5,
+  "playerStart": { "x": -92, "z": 60 },
+  "enemyStart": { "x": 92, "z": -60 },
+  "crystalNodes": [
+    { "x": -75, "z": 45, "amount": 3000 },
+    { "x": -105, "z": 40, "amount": 2500 },
+    { "x": -70, "z": 80, "amount": 2500 },
+    { "x": -20, "z": -30, "amount": 2500 },
+    { "x": 0, "z": 0, "amount": 4000 },
+    { "x": 20, "z": 30, "amount": 2500 },
+    { "x": 75, "z": -45, "amount": 3000 },
+    { "x": 105, "z": -40, "amount": 2500 },
+    { "x": 70, "z": -80, "amount": 2500 }
+  ],
+  "energyNodes": [
+    { "x": -85, "z": 75, "amount": 1500 },
+    { "x": 85, "z": -75, "amount": 1500 },
+    { "x": -15, "z": 15, "amount": 2000 },
+    { "x": 15, "z": -15, "amount": 2000 }
+  ],
+  "obstacles": [
+    { "x": -35, "z": 15, "radius": 7 },
+    { "x": 35, "z": -15, "radius": 7 },
+    { "x": -40, "z": -30, "radius": 6 },
+    { "x": 40, "z": 30, "radius": 6 },
+    { "x": 0, "z": 55, "radius": 6 },
+    { "x": 0, "z": -55, "radius": 6 },
+    { "x": -15, "z": 60, "radius": 5 },
+    { "x": 15, "z": -60, "radius": 5 },
+    { "x": -60, "z": 0, "radius": 5 },
+    { "x": 60, "z": 0, "radius": 5 }
+  ],
+  "lighting": { "ambient": 0.55, "sunIntensity": 1.15 }
+}

@@ -17,7 +17,7 @@ export class FlowField {
   /** 缓存的目标格。 */
   targetCx = -1;
   targetCz = -1;
-  private readonly queue = new Int32Array(SIZE);
+  private readonly queue = new Int32Array(SIZE * 8);
 
   constructor(private readonly grid: Grid) { this.distance.fill(Infinity); }
 
@@ -64,7 +64,8 @@ export class FlowField {
           const nd = this.distance[grid.index(nx, nz)]!;
           if (nd < bestD) { bestD = nd; bestK = k; }
         }
-        this.direction[i] = bestK >= 0 ? Math.atan2(DZ[bestK]!, DX[bestK]!) : 0;
+        // 角度约定与单位 yaw 一致：atan2(dirX, dirZ)，MovementSystem 用 sin/cos 还原。
+        this.direction[i] = bestK >= 0 ? Math.atan2(DX[bestK]!, DZ[bestK]!) : 0;
       }
     }
     return true;

@@ -1,7 +1,28 @@
 node_modules/
 out/
 dist/
+build-temp/
+test-results/
+playwright-report/
 *.log
 .vite/
 coverage/
 .DS_Store
+__pycache__/
+*.pyc
+*.blend1
+
+# GitHub 单文件 100 MB 上限：3 个总览 .blend 不入库（可用 tools/blender/build_showcase.py 重新生成）
+asset-pipeline/blend/AssetShowcase.blend
+asset-pipeline/blend/AssetGallery.blend
+asset-pipeline/blend/AssetGallery.blend1
+
+# 角色管线中间产物（.blend/.glb 中间件，可由 tools/blender 脚本重建；copy-assets 也会跳过）
+src/renderer/assets/models/human/
+
+# Godot 导入验证工程的同步副本与导入缓存（由 tools/godot_verify/sync_assets.py 生成）
+tools/godot_verify/assets/
+tools/godot_verify/.godot/
+
+# 本地审阅渲染截图（约 184 MB；README 引用的是 docs/images/ 下的精简图）
+screenshots/

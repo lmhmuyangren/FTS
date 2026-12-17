@@ -1,0 +1,442 @@
+{
+  "generator": "tools/blender/generate_defilade_*.py",
+  "group": "fortifications",
+  "count": 8,
+  "total_triangles_lod0": 23628,
+  "assets": [
+    {
+      "name": "SM_barbed_wire",
+      "group": "fortifications",
+      "runtime_glb": "src/renderer/assets/models/fortifications/barbed_wire.glb",
+      "pipeline_glb": "asset-pipeline/models/fortifications/SM_barbed_wire.glb",
+      "fbx": "asset-pipeline/models/fortifications/SM_barbed_wire.fbx",
+      "blend": "asset-pipeline/blend/fortifications/SM_barbed_wire.blend",
+      "runtime_bytes": 450688,
+      "pipeline_bytes": 707276,
+      "fbx_bytes": 1905116,
+      "dimensions_m": [
+        3.16,
+        0.738,
+        1.461
+      ],
+      "triangles": {
+        "LOD0": 3986,
+        "LOD1": 1746,
+        "LOD2": 1268
+      },
+      "lod_ratios": [
+        0.438,
+        0.318
+      ],
+      "vertices": 2119,
+      "primitives": 13,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FortWood",
+        "M_FortWoodDark",
+        "M_FortRust",
+        "M_FortGunmetal"
+      ],
+      "images": 12,
+      "uv": {
+        "min": [
+          0.0042,
+          0.0042
+        ],
+        "max": [
+          0.9958,
+          0.9956
+        ],
+        "coverage": 0.2483,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_barbed_wire-col)",
+      "seconds": 15.3
+    },
+    {
+      "name": "SM_landmine",
+      "group": "fortifications",
+      "runtime_glb": "src/renderer/assets/models/fortifications/landmine.glb",
+      "pipeline_glb": "asset-pipeline/models/fortifications/SM_landmine.glb",
+      "fbx": "asset-pipeline/models/fortifications/SM_landmine.fbx",
+      "blend": "asset-pipeline/blend/fortifications/SM_landmine.blend",
+      "runtime_bytes": 461472,
+      "pipeline_bytes": 665268,
+      "fbx_bytes": 1717004,
+      "dimensions_m": [
+        1.108,
+        0.38,
+        0.35
+      ],
+      "triangles": {
+        "LOD0": 3952,
+        "LOD1": 1778,
+        "LOD2": 626
+      },
+      "lod_ratios": [
+        0.45,
+        0.158
+      ],
+      "vertices": 2022,
+      "primitives": 13,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FortOlive",
+        "M_FortYellow",
+        "M_FortGunmetal",
+        "M_FortRust"
+      ],
+      "images": 12,
+      "uv": {
+        "min": [
+          0.0048,
+          0.0048
+        ],
+        "max": [
+          0.9906,
+          0.9952
+        ],
+        "coverage": 0.4284,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_landmine-col)",
+      "seconds": 2.2
+    },
+    {
+      "name": "SM_camo_net",
+      "group": "fortifications",
+      "runtime_glb": "src/renderer/assets/models/fortifications/camo_net.glb",
+      "pipeline_glb": "asset-pipeline/models/fortifications/SM_camo_net.glb",
+      "fbx": "asset-pipeline/models/fortifications/SM_camo_net.fbx",
+      "blend": "asset-pipeline/blend/fortifications/SM_camo_net.blend",
+      "runtime_bytes": 434788,
+      "pipeline_bytes": 504820,
+      "fbx_bytes": 1715788,
+      "dimensions_m": [
+        5.054,
+        3.656,
+        2.11
+      ],
+      "triangles": {
+        "LOD0": 1880,
+        "LOD1": 842,
+        "LOD2": 288
+      },
+      "lod_ratios": [
+        0.448,
+        0.153
+      ],
+      "vertices": 1052,
+      "primitives": 16,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FortWood",
+        "M_FortWoodDark",
+        "M_Sandbag",
+        "M_FortRust",
+        "M_CamoNet"
+      ],
+      "images": 13,
+      "uv": {
+        "min": [
+          0.0017,
+          0.0017
+        ],
+        "max": [
+          0.9983,
+          0.9961
+        ],
+        "coverage": 0.6862,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_camo_net-col)",
+      "seconds": 1.7
+    },
+    {
+      "name": "SM_tank_trench",
+      "group": "fortifications",
+      "runtime_glb": "src/renderer/assets/models/fortifications/tank_trench.glb",
+      "pipeline_glb": "asset-pipeline/models/fortifications/SM_tank_trench.glb",
+      "fbx": "asset-pipeline/models/fortifications/SM_tank_trench.fbx",
+      "blend": "asset-pipeline/blend/fortifications/SM_tank_trench.blend",
+      "runtime_bytes": 712224,
+      "pipeline_bytes": 1050792,
+      "fbx_bytes": 1892460,
+      "dimensions_m": [
+        6.522,
+        3.8,
+        1.92
+      ],
+      "triangles": {
+        "LOD0": 4884,
+        "LOD1": 2196,
+        "LOD2": 772
+      },
+      "lod_ratios": [
+        0.45,
+        0.158
+      ],
+      "vertices": 2612,
+      "primitives": 16,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FortEarth",
+        "M_FortWood",
+        "M_FortWoodDark",
+        "M_Sandbag",
+        "M_FortGunmetal"
+      ],
+      "images": 15,
+      "uv": {
+        "min": [
+          0.0044,
+          0.0044
+        ],
+        "max": [
+          0.9888,
+          0.9956
+        ],
+        "coverage": 0.1847,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_tank_trench-col)",
+      "seconds": 1.2
+    },
+    {
+      "name": "SM_concrete_wall",
+      "group": "fortifications",
+      "runtime_glb": "src/renderer/assets/models/fortifications/concrete_wall.glb",
+      "pipeline_glb": "asset-pipeline/models/fortifications/SM_concrete_wall.glb",
+      "fbx": "asset-pipeline/models/fortifications/SM_concrete_wall.fbx",
+      "blend": "asset-pipeline/blend/fortifications/SM_concrete_wall.blend",
+      "runtime_bytes": 232120,
+      "pipeline_bytes": 306352,
+      "fbx_bytes": 1213308,
+      "dimensions_m": [
+        4.28,
+        0.64,
+        2.661
+      ],
+      "triangles": {
+        "LOD0": 1060,
+        "LOD1": 476,
+        "LOD2": 160
+      },
+      "lod_ratios": [
+        0.449,
+        0.151
+      ],
+      "vertices": 586,
+      "primitives": 16,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FortConcrete",
+        "M_FortConcreteDark",
+        "M_DarkVoid",
+        "M_FortRust",
+        "M_FortHazard"
+      ],
+      "images": 9,
+      "uv": {
+        "min": [
+          0.0031,
+          0.0029
+        ],
+        "max": [
+          0.9816,
+          0.9974
+        ],
+        "coverage": 0.7104,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_concrete_wall-col)",
+      "seconds": 1.8
+    },
+    {
+      "name": "SM_mg_nest",
+      "group": "fortifications",
+      "runtime_glb": "src/renderer/assets/models/fortifications/mg_nest.glb",
+      "pipeline_glb": "asset-pipeline/models/fortifications/SM_mg_nest.glb",
+      "fbx": "asset-pipeline/models/fortifications/SM_mg_nest.fbx",
+      "blend": "asset-pipeline/blend/fortifications/SM_mg_nest.blend",
+      "runtime_bytes": 637228,
+      "pipeline_bytes": 894272,
+      "fbx_bytes": 2169212,
+      "dimensions_m": [
+        2.949,
+        2.988,
+        1.23
+      ],
+      "triangles": {
+        "LOD0": 3628,
+        "LOD1": 1628,
+        "LOD2": 568
+      },
+      "lod_ratios": [
+        0.449,
+        0.157
+      ],
+      "vertices": 1956,
+      "primitives": 22,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FortWood",
+        "M_FortWoodDark",
+        "M_Sandbag",
+        "M_FortGunmetal",
+        "M_FortOlive",
+        "M_FortYellow",
+        "M_DarkVoid"
+      ],
+      "images": 18,
+      "uv": {
+        "min": [
+          0.0052,
+          0.0052
+        ],
+        "max": [
+          0.9948,
+          0.9842
+        ],
+        "coverage": 0.2614,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_mg_nest-col)",
+      "seconds": 1.6
+    },
+    {
+      "name": "SM_bunker",
+      "group": "fortifications",
+      "runtime_glb": "src/renderer/assets/models/fortifications/bunker.glb",
+      "pipeline_glb": "asset-pipeline/models/fortifications/SM_bunker.glb",
+      "fbx": "asset-pipeline/models/fortifications/SM_bunker.fbx",
+      "blend": "asset-pipeline/blend/fortifications/SM_bunker.blend",
+      "runtime_bytes": 714828,
+      "pipeline_bytes": 838904,
+      "fbx_bytes": 3087788,
+      "dimensions_m": [
+        4.913,
+        3.93,
+        3.91
+      ],
+      "triangles": {
+        "LOD0": 1800,
+        "LOD1": 809,
+        "LOD2": 284
+      },
+      "lod_ratios": [
+        0.449,
+        0.158
+      ],
+      "vertices": 982,
+      "primitives": 34,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FortEarth",
+        "M_DarkVoid",
+        "M_FortWoodDark",
+        "M_FortWood",
+        "M_Sandbag",
+        "M_FortSteel",
+        "M_FortHazard",
+        "M_FortGunmetal",
+        "M_FortYellow",
+        "M_CamoNet",
+        "M_FortOlive"
+      ],
+      "images": 28,
+      "uv": {
+        "min": [
+          0.0037,
+          0.0037
+        ],
+        "max": [
+          0.9932,
+          0.9963
+        ],
+        "coverage": 0.5864,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_bunker-col)",
+      "seconds": 2.2
+    },
+    {
+      "name": "SM_concrete_bunker",
+      "group": "fortifications",
+      "runtime_glb": "src/renderer/assets/models/fortifications/concrete_bunker.glb",
+      "pipeline_glb": "asset-pipeline/models/fortifications/SM_concrete_bunker.glb",
+      "fbx": "asset-pipeline/models/fortifications/SM_concrete_bunker.fbx",
+      "blend": "asset-pipeline/blend/fortifications/SM_concrete_bunker.blend",
+      "runtime_bytes": 566256,
+      "pipeline_bytes": 739780,
+      "fbx_bytes": 2312956,
+      "dimensions_m": [
+        5.285,
+        5.271,
+        4.63
+      ],
+      "triangles": {
+        "LOD0": 2438,
+        "LOD1": 1096,
+        "LOD2": 383
+      },
+      "lod_ratios": [
+        0.45,
+        0.157
+      ],
+      "vertices": 1297,
+      "primitives": 28,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FortConcrete",
+        "M_FortConcreteDark",
+        "M_DarkVoid",
+        "M_FortSteel",
+        "M_FortHazard",
+        "M_FortGunmetal",
+        "M_FortYellow",
+        "M_Sandbag",
+        "M_FortOlive"
+      ],
+      "images": 21,
+      "uv": {
+        "min": [
+          0.0044,
+          0.0044
+        ],
+        "max": [
+          0.9939,
+          0.9956
+        ],
+        "coverage": 0.4481,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_concrete_bunker-col)",
+      "seconds": 2.5
+    }
+  ]
+}

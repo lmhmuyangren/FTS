@@ -22,12 +22,14 @@ export function harvestSystem(ctx: SimContext): void {
         const next = findNearestResource(world, id, harvest.carryKind[id] as ResourceKind);
         if (next < 0) { unit.state[id] = UnitState.Idle; continue; }
         harvest.resourceId[id] = next;
+        // 目标变了：清掉旧路径，下一 tick 重新 A*。
+        ctx.paths[id]!.length = 0; unit.repathTimer[id] = 0; unit.waypoint[id] = 0;
         continue;
       }
       const dx = transform.px[rid]! - transform.px[id]!, dz = transform.pz[rid]! - transform.pz[id]!;
       const dist = Math.hypot(dx, dz);
       if (dist > 2.5) {
-        unit.hasMove[id] = 1; unit.moveX[id] = transform.px[rid]!; unit.moveZ[id] = transform.pz[rid]!;
+        setMoveTarget(ctx, id, transform.px[rid]!, transform.pz[rid]!);
         continue;
       }
       unit.hasMove[id] = 0;
@@ -48,7 +50,7 @@ export function harvestSystem(ctx: SimContext): void {
       const dx = transform.px[hq]! - transform.px[id]!, dz = transform.pz[hq]! - transform.pz[id]!;
       const dist = Math.hypot(dx, dz);
       if (dist > 4) {
-        unit.hasMove[id] = 1; unit.moveX[id] = transform.px[hq]!; unit.moveZ[id] = transform.pz[hq]!;
+        setMoveTarget(ctx, id, transform.px[hq]!, transform.pz[hq]!);
         continue;
       }
       unit.hasMove[id] = 0;
@@ -59,12 +61,30 @@ export function harvestSystem(ctx: SimContext): void {
       else res.energy += amount;
       harvest.carrying[id] = 0;
       world.emitResources(unit.team[id]! as Team);
-      // 返回继续采集
-      const rid = harvest.resourceId[id]!;
-      if (world.entities.isAlive(rid) && resource.amount[rid]! > 0) unit.state[id] = UnitState.Harvesting;
-      else unit.state[id] = UnitState.Idle;
+      // 返回继续采集：原矿点枯竭/被移除时自动改去最近的同类资源点。
+      let rid = harvest.resourceId[id]!;
+      if (!world.entities.isAlive(rid) || resource.amount[rid]! <= 0) {
+        const next = findNearestResource(world, id, harvest.carryKind[id] as ResourceKind);
+        if (next >= 0) { rid = next; harvest.resourceId[id] = next; }
+      }
+      if (rid >= 0 && world.entities.isAlive(rid) && resource.amount[rid]! > 0) {
+        unit.state[id] = UnitState.Harvesting;
+        ctx.paths[id]!.length = 0; unit.waypoint[id] = 0; unit.repathTimer[id] = 0;
+      } else {
+        unit.state[id] = UnitState.Idle;
+      }
     }
   }
+}
+
+function setMoveTarget(ctx: SimContext, id: EntityId, x: number, z: number): void {
+  const u = ctx.world.unit;
+  if (u.hasMove[id] !== 1 || Math.abs(u.moveX[id]! - x) > 0.01 || Math.abs(u.moveZ[id]! - z) > 0.01) {
+    // 目标改变：丢弃旧路径并立即允许重寻路。
+    ctx.paths[id]!.length = 0;
+    u.waypoint[id] = 0; u.repathTimer[id] = 0; u.stuckTimer[id] = 0;
+  }
+  u.hasMove[id] = 1; u.moveX[id] = x; u.moveZ[id] = z;
 }
 
 function findNearestResource(world: SimContext['world'], id: EntityId, kind: ResourceKind): EntityId {

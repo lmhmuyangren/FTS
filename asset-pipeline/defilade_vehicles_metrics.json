@@ -1,0 +1,577 @@
+{
+  "generator": "tools/blender/generate_defilade_*.py",
+  "group": "vehicles",
+  "count": 10,
+  "total_triangles_lod0": 124320,
+  "assets": [
+    {
+      "name": "SM_supply_truck",
+      "group": "vehicles",
+      "runtime_glb": "src/renderer/assets/models/vehicles/supply_truck.glb",
+      "pipeline_glb": "asset-pipeline/models/vehicles/SM_supply_truck.glb",
+      "fbx": "asset-pipeline/models/vehicles/SM_supply_truck.fbx",
+      "blend": "asset-pipeline/blend/vehicles/SM_supply_truck.blend",
+      "runtime_bytes": 1070152,
+      "pipeline_bytes": 1643180,
+      "fbx_bytes": 2238908,
+      "dimensions_m": [
+        2.95,
+        7.317,
+        4.092
+      ],
+      "triangles": {
+        "LOD0": 10440,
+        "LOD1": 4698,
+        "LOD2": 1608
+      },
+      "lod_ratios": [
+        0.45,
+        0.154
+      ],
+      "vertices": 5500,
+      "primitives": 31,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehGunmetal",
+        "M_VehOlive",
+        "M_VehGlass",
+        "M_TeamAccent",
+        "M_VehSteel",
+        "M_VehLamp",
+        "M_VehAmber",
+        "M_VehCanvas",
+        "M_VehRubber",
+        "M_VehCamoWoodland"
+      ],
+      "images": 15,
+      "uv": {
+        "min": [
+          0.0048,
+          0.0048
+        ],
+        "max": [
+          0.995,
+          0.9952
+        ],
+        "coverage": 0.1811,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_supply_truck-col)",
+      "seconds": 15.3
+    },
+    {
+      "name": "SM_ammo_truck",
+      "group": "vehicles",
+      "runtime_glb": "src/renderer/assets/models/vehicles/ammo_truck.glb",
+      "pipeline_glb": "asset-pipeline/models/vehicles/SM_ammo_truck.glb",
+      "fbx": "asset-pipeline/models/vehicles/SM_ammo_truck.fbx",
+      "blend": "asset-pipeline/blend/vehicles/SM_ammo_truck.blend",
+      "runtime_bytes": 1257544,
+      "pipeline_bytes": 1867800,
+      "fbx_bytes": 3120588,
+      "dimensions_m": [
+        2.95,
+        8.172,
+        3.992
+      ],
+      "triangles": {
+        "LOD0": 10232,
+        "LOD1": 4603,
+        "LOD2": 1564
+      },
+      "lod_ratios": [
+        0.45,
+        0.153
+      ],
+      "vertices": 5442,
+      "primitives": 40,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehGunmetal",
+        "M_VehTan",
+        "M_VehGlass",
+        "M_TeamAccent",
+        "M_VehSteel",
+        "M_VehLamp",
+        "M_VehAmber",
+        "M_VehOlive",
+        "M_VehHazard",
+        "M_VehCamoWoodland",
+        "M_VehYellow",
+        "M_VehCanvas",
+        "M_VehRubber"
+      ],
+      "images": 24,
+      "uv": {
+        "min": [
+          0.005,
+          0.005
+        ],
+        "max": [
+          0.995,
+          0.9853
+        ],
+        "coverage": 0.1435,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_ammo_truck-col)",
+      "seconds": 1.5
+    },
+    {
+      "name": "SM_mbt_leopard",
+      "group": "vehicles",
+      "runtime_glb": "src/renderer/assets/models/vehicles/mbt_leopard.glb",
+      "pipeline_glb": "asset-pipeline/models/vehicles/SM_mbt_leopard.glb",
+      "fbx": "asset-pipeline/models/vehicles/SM_mbt_leopard.fbx",
+      "blend": "asset-pipeline/blend/vehicles/SM_mbt_leopard.blend",
+      "runtime_bytes": 1534784,
+      "pipeline_bytes": 2526608,
+      "fbx_bytes": 1620348,
+      "dimensions_m": [
+        3.81,
+        10.112,
+        4.252
+      ],
+      "triangles": {
+        "LOD0": 19016,
+        "LOD1": 8556,
+        "LOD2": 2995
+      },
+      "lod_ratios": [
+        0.45,
+        0.157
+      ],
+      "vertices": 9866,
+      "primitives": 25,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehGunmetal",
+        "M_VehCamoWoodland",
+        "M_VehRubber",
+        "M_VehLamp",
+        "M_VehOlive",
+        "M_VehDarkVoid",
+        "M_VehGlass",
+        "M_TeamAccent"
+      ],
+      "images": 9,
+      "uv": {
+        "min": [
+          0.005,
+          0.005
+        ],
+        "max": [
+          0.9948,
+          0.995
+        ],
+        "coverage": 0.1407,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_mbt_leopard-col)",
+      "seconds": 1.6
+    },
+    {
+      "name": "SM_ifv_bradley",
+      "group": "vehicles",
+      "runtime_glb": "src/renderer/assets/models/vehicles/ifv_bradley.glb",
+      "pipeline_glb": "asset-pipeline/models/vehicles/SM_ifv_bradley.glb",
+      "fbx": "asset-pipeline/models/vehicles/SM_ifv_bradley.fbx",
+      "blend": "asset-pipeline/blend/vehicles/SM_ifv_bradley.blend",
+      "runtime_bytes": 1149808,
+      "pipeline_bytes": 1877244,
+      "fbx_bytes": 1452236,
+      "dimensions_m": [
+        3.47,
+        6.675,
+        4.102
+      ],
+      "triangles": {
+        "LOD0": 13896,
+        "LOD1": 6252,
+        "LOD2": 2187
+      },
+      "lod_ratios": [
+        0.45,
+        0.157
+      ],
+      "vertices": 7216,
+      "primitives": 25,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehGunmetal",
+        "M_VehCamoDesert",
+        "M_VehRubber",
+        "M_VehGlass",
+        "M_VehSteel",
+        "M_VehDarkVoid",
+        "M_VehLamp",
+        "M_TeamAccent"
+      ],
+      "images": 9,
+      "uv": {
+        "min": [
+          0.005,
+          0.005
+        ],
+        "max": [
+          0.984,
+          0.995
+        ],
+        "coverage": 0.1751,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_ifv_bradley-col)",
+      "seconds": 1.4
+    },
+    {
+      "name": "SM_apc_stryker",
+      "group": "vehicles",
+      "runtime_glb": "src/renderer/assets/models/vehicles/apc_stryker.glb",
+      "pipeline_glb": "asset-pipeline/models/vehicles/SM_apc_stryker.glb",
+      "fbx": "asset-pipeline/models/vehicles/SM_apc_stryker.fbx",
+      "blend": "asset-pipeline/blend/vehicles/SM_apc_stryker.blend",
+      "runtime_bytes": 857448,
+      "pipeline_bytes": 1365656,
+      "fbx_bytes": 1377804,
+      "dimensions_m": [
+        3.06,
+        7.17,
+        3.893
+      ],
+      "triangles": {
+        "LOD0": 9412,
+        "LOD1": 4234,
+        "LOD2": 1440
+      },
+      "lod_ratios": [
+        0.45,
+        0.153
+      ],
+      "vertices": 4942,
+      "primitives": 22,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehTan",
+        "M_VehRubber",
+        "M_VehGunmetal",
+        "M_VehGlass",
+        "M_VehLamp",
+        "M_VehOlive",
+        "M_TeamAccent"
+      ],
+      "images": 9,
+      "uv": {
+        "min": [
+          0.0049,
+          0.0049
+        ],
+        "max": [
+          0.9843,
+          0.9951
+        ],
+        "coverage": 0.2405,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_apc_stryker-col)",
+      "seconds": 1.3
+    },
+    {
+      "name": "SM_spaag_gepard",
+      "group": "vehicles",
+      "runtime_glb": "src/renderer/assets/models/vehicles/spaag_gepard.glb",
+      "pipeline_glb": "asset-pipeline/models/vehicles/SM_spaag_gepard.glb",
+      "fbx": "asset-pipeline/models/vehicles/SM_spaag_gepard.fbx",
+      "blend": "asset-pipeline/blend/vehicles/SM_spaag_gepard.blend",
+      "runtime_bytes": 1439752,
+      "pipeline_bytes": 2344424,
+      "fbx_bytes": 1870476,
+      "dimensions_m": [
+        3.68,
+        7.29,
+        3.902
+      ],
+      "triangles": {
+        "LOD0": 17544,
+        "LOD1": 7894,
+        "LOD2": 2766
+      },
+      "lod_ratios": [
+        0.45,
+        0.158
+      ],
+      "vertices": 9086,
+      "primitives": 28,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehGunmetal",
+        "M_VehCamoWoodland",
+        "M_VehRubber",
+        "M_VehSteel",
+        "M_VehDarkVoid",
+        "M_VehWhite",
+        "M_VehGlass",
+        "M_TeamAccent",
+        "M_VehLamp"
+      ],
+      "images": 12,
+      "uv": {
+        "min": [
+          0.0051,
+          0.0051
+        ],
+        "max": [
+          0.9945,
+          0.9949
+        ],
+        "coverage": 0.161,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_spaag_gepard-col)",
+      "seconds": 1.7
+    },
+    {
+      "name": "SM_laser_aa",
+      "group": "vehicles",
+      "runtime_glb": "src/renderer/assets/models/vehicles/laser_aa.glb",
+      "pipeline_glb": "asset-pipeline/models/vehicles/SM_laser_aa.glb",
+      "fbx": "asset-pipeline/models/vehicles/SM_laser_aa.fbx",
+      "blend": "asset-pipeline/blend/vehicles/SM_laser_aa.blend",
+      "runtime_bytes": 1414616,
+      "pipeline_bytes": 2197000,
+      "fbx_bytes": 2489996,
+      "dimensions_m": [
+        3.0,
+        7.567,
+        3.592
+      ],
+      "triangles": {
+        "LOD0": 14848,
+        "LOD1": 6680,
+        "LOD2": 2315
+      },
+      "lod_ratios": [
+        0.45,
+        0.156
+      ],
+      "vertices": 7744,
+      "primitives": 40,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehGunmetal",
+        "M_VehGray",
+        "M_VehGlass",
+        "M_TeamAccent",
+        "M_VehSteel",
+        "M_VehLamp",
+        "M_VehAmber",
+        "M_VehHazard",
+        "M_VehRubber",
+        "M_VehOlive",
+        "M_VehLaserLens",
+        "M_VehLaserCore",
+        "M_VehWhite"
+      ],
+      "images": 18,
+      "uv": {
+        "min": [
+          0.005,
+          0.005
+        ],
+        "max": [
+          0.9847,
+          0.995
+        ],
+        "coverage": 0.1415,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_laser_aa-col)",
+      "seconds": 1.6
+    },
+    {
+      "name": "SM_attack_heli",
+      "group": "vehicles",
+      "runtime_glb": "src/renderer/assets/models/vehicles/attack_heli.glb",
+      "pipeline_glb": "asset-pipeline/models/vehicles/SM_attack_heli.glb",
+      "fbx": "asset-pipeline/models/vehicles/SM_attack_heli.fbx",
+      "blend": "asset-pipeline/blend/vehicles/SM_attack_heli.blend",
+      "runtime_bytes": 947452,
+      "pipeline_bytes": 1559772,
+      "fbx_bytes": 1403596,
+      "dimensions_m": [
+        13.65,
+        16.639,
+        4.889
+      ],
+      "triangles": {
+        "LOD0": 11040,
+        "LOD1": 4967,
+        "LOD2": 1736
+      },
+      "lod_ratios": [
+        0.45,
+        0.157
+      ],
+      "vertices": 5730,
+      "primitives": 22,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehCamoDark",
+        "M_VehGlass",
+        "M_VehGunmetal",
+        "M_VehDarkVoid",
+        "M_VehOlive",
+        "M_VehRubber",
+        "M_TeamAccent"
+      ],
+      "images": 9,
+      "uv": {
+        "min": [
+          0.0047,
+          0.0047
+        ],
+        "max": [
+          0.9856,
+          0.9953
+        ],
+        "coverage": 0.1874,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_attack_heli-col)",
+      "seconds": 1.4
+    },
+    {
+      "name": "SM_utility_heli",
+      "group": "vehicles",
+      "runtime_glb": "src/renderer/assets/models/vehicles/utility_heli.glb",
+      "pipeline_glb": "asset-pipeline/models/vehicles/SM_utility_heli.glb",
+      "fbx": "asset-pipeline/models/vehicles/SM_utility_heli.fbx",
+      "blend": "asset-pipeline/blend/vehicles/SM_utility_heli.blend",
+      "runtime_bytes": 532772,
+      "pipeline_bytes": 844928,
+      "fbx_bytes": 971644,
+      "dimensions_m": [
+        13.9,
+        15.356,
+        4.916
+      ],
+      "triangles": {
+        "LOD0": 5400,
+        "LOD1": 2429,
+        "LOD2": 841
+      },
+      "lod_ratios": [
+        0.45,
+        0.156
+      ],
+      "vertices": 2854,
+      "primitives": 19,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehOlive",
+        "M_VehGlass",
+        "M_VehGunmetal",
+        "M_VehDarkVoid",
+        "M_VehRubber",
+        "M_TeamAccent"
+      ],
+      "images": 6,
+      "uv": {
+        "min": [
+          0.0046,
+          0.0046
+        ],
+        "max": [
+          0.9949,
+          0.9954
+        ],
+        "coverage": 0.2802,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_utility_heli-col)",
+      "seconds": 1.1
+    },
+    {
+      "name": "SM_excavator",
+      "group": "vehicles",
+      "runtime_glb": "src/renderer/assets/models/vehicles/excavator.glb",
+      "pipeline_glb": "asset-pipeline/models/vehicles/SM_excavator.glb",
+      "fbx": "asset-pipeline/models/vehicles/SM_excavator.fbx",
+      "blend": "asset-pipeline/blend/vehicles/SM_excavator.blend",
+      "runtime_bytes": 1202264,
+      "pipeline_bytes": 1915192,
+      "fbx_bytes": 1866076,
+      "dimensions_m": [
+        2.6,
+        8.139,
+        4.048
+      ],
+      "triangles": {
+        "LOD0": 12492,
+        "LOD1": 5620,
+        "LOD2": 1968
+      },
+      "lod_ratios": [
+        0.45,
+        0.158
+      ],
+      "vertices": 6486,
+      "primitives": 25,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehGunmetal",
+        "M_VehRubber",
+        "M_VehYellow",
+        "M_VehHazard",
+        "M_VehGlass",
+        "M_VehSteel",
+        "M_VehLamp",
+        "M_TeamAccent"
+      ],
+      "images": 12,
+      "uv": {
+        "min": [
+          0.0052,
+          0.0052
+        ],
+        "max": [
+          0.9948,
+          0.9938
+        ],
+        "coverage": 0.1734,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_excavator-col)",
+      "seconds": 1.3
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "textures": {
+    "base": "asset-pipeline/textures/SM_SupplyCrate_BaseColor.png",
+    "rough": "asset-pipeline/textures/SM_SupplyCrate_Roughness.png",
+    "metal": "asset-pipeline/textures/SM_SupplyCrate_Metallic.png",
+    "ao": "asset-pipeline/textures/SM_SupplyCrate_AO.png",
+    "normal": "asset-pipeline/textures/SM_SupplyCrate_Normal.png"
+  },
+  "orm": "asset-pipeline/textures/SM_SupplyCrate_ORM.png",
+  "curvature": "asset-pipeline/textures/SM_SupplyCrate_Curvature.png",
+  "resolution": 1024,
+  "normal_bake": "high-poly -> low-poly, tangent space, cage 0.04 m",
+  "ao_bake": "Cycles AO, 0.2 m",
+  "metallic_bake": "emission scalar pass"
+}

@@ -10,6 +10,8 @@ export class GameLoop {
     private readonly onTick: () => void,
     private readonly onRender: (dt: number, alpha: number) => void,
     private readonly onSyncTime: (realDt: number) => number,
+    /** 读取 Time 计算出的插值系数（0..1）。 */
+    private readonly getAlpha: () => number = () => 0,
   ) {}
 
   start(): void {
@@ -24,7 +26,8 @@ export class GameLoop {
         const steps = this.onSyncTime(realDt);
         for (let i = 0; i < steps; i++) this.onTick();
       }
-      this.onRender(realDt, 0);
+      // 始终把最新的插值系数传给渲染（暂停时为 0，避免画面抖动）。
+      this.onRender(realDt, this.getAlpha());
       this.raf = requestAnimationFrame(frame);
     };
     this.raf = requestAnimationFrame(frame);

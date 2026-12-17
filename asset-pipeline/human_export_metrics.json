@@ -1,0 +1,341 @@
+{
+  "source_blend": "src/renderer/assets/models/human/soldier_equipped.blend",
+  "variants": {
+    "soldier": {
+      "bytes": 13498852,
+      "bin_bytes": 13072784,
+      "nodes": 70,
+      "meshes": [
+        "Gear_ClothGear_mesh",
+        "Gear_Helmet_mesh",
+        "Gear_LeatherGear_mesh",
+        "Gear_MetalGear_mesh",
+        "Gear_NylonGear_mesh",
+        "Gear_PatchGear_mesh",
+        "Gear_Pouches_mesh",
+        "Gear_Sleeves_mesh",
+        "Gear_Vest_mesh",
+        "base",
+        "eyebrow001",
+        "eyelashes01",
+        "high-poly",
+        "male_worksuit01",
+        "shoes06",
+        "short02"
+      ],
+      "primitives": 18,
+      "skins": 1,
+      "joints": 53,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch",
+        "M_Human_Canvas",
+        "M_Human_Camo",
+        "M_Human_Vest",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "images": 32,
+      "textures": 40,
+      "triangles": 43534,
+      "animations": [
+        {
+          "name": "aim",
+          "channels": 159,
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "channels": 159,
+          "duration": 2.933
+        },
+        {
+          "name": "crouch_walk",
+          "channels": 159,
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "channels": 159,
+          "duration": 2.4
+        },
+        {
+          "name": "hit",
+          "channels": 159,
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "channels": 159,
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "channels": 159,
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "channels": 159,
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "channels": 159,
+          "duration": 0.933
+        },
+        {
+          "name": "shoot",
+          "channels": 159,
+          "duration": 0.633
+        },
+        {
+          "name": "sprint",
+          "channels": 159,
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "channels": 159,
+          "duration": 1.333
+        }
+      ],
+      "tris": 43534
+    },
+    "hero": {
+      "bytes": 14105596,
+      "bin_bytes": 13679500,
+      "nodes": 70,
+      "meshes": [
+        "Gear_ClothGear_mesh",
+        "Gear_Helmet_mesh",
+        "Gear_LeatherGear_mesh",
+        "Gear_MetalGear_mesh",
+        "Gear_NylonGear_mesh",
+        "Gear_PatchGear_mesh",
+        "Gear_Pouches_mesh",
+        "Gear_Sleeves_mesh",
+        "Gear_Vest_mesh",
+        "base",
+        "eyebrow001",
+        "eyelashes01",
+        "high-poly",
+        "male_worksuit01",
+        "shoes06",
+        "short02"
+      ],
+      "primitives": 18,
+      "skins": 1,
+      "joints": 53,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Hero",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Hero",
+        "M_Human_Canvas",
+        "M_Human_Camo_Hero",
+        "M_Human_Vest_Hero",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Hero",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "images": 32,
+      "textures": 40,
+      "triangles": 43534,
+      "animations": [
+        {
+          "name": "aim",
+          "channels": 159,
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "channels": 159,
+          "duration": 2.933
+        },
+        {
+          "name": "crouch_walk",
+          "channels": 159,
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "channels": 159,
+          "duration": 2.4
+        },
+        {
+          "name": "hit",
+          "channels": 159,
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "channels": 159,
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "channels": 159,
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "channels": 159,
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "channels": 159,
+          "duration": 0.933
+        },
+        {
+          "name": "shoot",
+          "channels": 159,
+          "duration": 0.633
+        },
+        {
+          "name": "sprint",
+          "channels": 159,
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "channels": 159,
+          "duration": 1.333
+        }
+      ],
+      "tris": 43534
+    },
+    "worker": {
+      "bytes": 13564876,
+      "bin_bytes": 13139108,
+      "nodes": 70,
+      "meshes": [
+        "Gear_ClothGear_mesh",
+        "Gear_Helmet_mesh",
+        "Gear_LeatherGear_mesh",
+        "Gear_MetalGear_mesh",
+        "Gear_NylonGear_mesh",
+        "Gear_PatchGear_mesh",
+        "Gear_Pouches_mesh",
+        "Gear_Sleeves_mesh",
+        "Gear_Vest_mesh",
+        "base",
+        "eyebrow001",
+        "eyelashes01",
+        "high-poly",
+        "male_worksuit01",
+        "shoes06",
+        "short02"
+      ],
+      "primitives": 18,
+      "skins": 1,
+      "joints": 53,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Worker",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Worker",
+        "M_Human_Canvas",
+        "M_Human_Camo_Worker",
+        "M_Human_Vest_Worker",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Worker",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "images": 30,
+      "textures": 38,
+      "triangles": 43534,
+      "animations": [
+        {
+          "name": "aim",
+          "channels": 159,
+          "duration": 0.167
+        },
+        {
+          "name": "crouch_idle",
+          "channels": 159,
+          "duration": 2.933
+        },
+        {
+          "name": "crouch_walk",
+          "channels": 159,
+          "duration": 2.0
+        },
+        {
+          "name": "die",
+          "channels": 159,
+          "duration": 2.4
+        },
+        {
+          "name": "hit",
+          "channels": 159,
+          "duration": 0.333
+        },
+        {
+          "name": "idle",
+          "channels": 159,
+          "duration": 2.5
+        },
+        {
+          "name": "interact",
+          "channels": 159,
+          "duration": 2.0
+        },
+        {
+          "name": "reload",
+          "channels": 159,
+          "duration": 1.667
+        },
+        {
+          "name": "run",
+          "channels": 159,
+          "duration": 0.933
+        },
+        {
+          "name": "shoot",
+          "channels": 159,
+          "duration": 0.633
+        },
+        {
+          "name": "sprint",
+          "channels": 159,
+          "duration": 0.667
+        },
+        {
+          "name": "walk",
+          "channels": 159,
+          "duration": 1.333
+        }
+      ],
+      "tris": 43534
+    }
+  }
+}

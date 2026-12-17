@@ -1,0 +1,277 @@
+{
+  "generator": "tools/blender/generate_defilade_*.py",
+  "group": "weapons",
+  "count": 5,
+  "total_triangles_lod0": 14106,
+  "assets": [
+    {
+      "name": "SM_Weapon_MG",
+      "group": "weapons",
+      "runtime_glb": "src/renderer/assets/models/weapons/mg.glb",
+      "pipeline_glb": "asset-pipeline/models/weapons/SM_Weapon_MG.glb",
+      "fbx": "asset-pipeline/models/weapons/SM_Weapon_MG.fbx",
+      "blend": "asset-pipeline/blend/weapons/SM_Weapon_MG.blend",
+      "runtime_bytes": 341992,
+      "pipeline_bytes": 539240,
+      "fbx_bytes": 867644,
+      "dimensions_m": [
+        0.61,
+        1.775,
+        0.431
+      ],
+      "triangles": {
+        "LOD0": 3064,
+        "LOD1": 1377,
+        "LOD2": 489
+      },
+      "lod_ratios": [
+        0.449,
+        0.16
+      ],
+      "vertices": 1608,
+      "primitives": 16,
+      "materials": [
+        "M_CollisionProxy",
+        "M_WpnGunmetal",
+        "M_WpnOlive",
+        "M_WpnDark",
+        "M_WpnRubber",
+        "M_WpnBrass"
+      ],
+      "images": 6,
+      "uv": {
+        "min": [
+          0.0052,
+          0.0052
+        ],
+        "max": [
+          0.9948,
+          0.9938
+        ],
+        "coverage": 0.3501,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_Weapon_MG-col)",
+      "seconds": 15.4
+    },
+    {
+      "name": "SM_Weapon_ATGM",
+      "group": "weapons",
+      "runtime_glb": "src/renderer/assets/models/weapons/atgm_launcher.glb",
+      "pipeline_glb": "asset-pipeline/models/weapons/SM_Weapon_ATGM.glb",
+      "fbx": "asset-pipeline/models/weapons/SM_Weapon_ATGM.fbx",
+      "blend": "asset-pipeline/blend/weapons/SM_Weapon_ATGM.blend",
+      "runtime_bytes": 441992,
+      "pipeline_bytes": 616288,
+      "fbx_bytes": 1739372,
+      "dimensions_m": [
+        0.209,
+        1.535,
+        0.636
+      ],
+      "triangles": {
+        "LOD0": 2900,
+        "LOD1": 1304,
+        "LOD2": 463
+      },
+      "lod_ratios": [
+        0.45,
+        0.16
+      ],
+      "vertices": 1501,
+      "primitives": 22,
+      "materials": [
+        "M_CollisionProxy",
+        "M_WpnOlive",
+        "M_WpnRubber",
+        "M_WpnYellow",
+        "M_WpnSteel",
+        "M_WpnGlass",
+        "M_WpnGunmetal",
+        "M_WpnWhite"
+      ],
+      "images": 15,
+      "uv": {
+        "min": [
+          0.005,
+          0.005
+        ],
+        "max": [
+          0.995,
+          0.9939
+        ],
+        "coverage": 0.446,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_Weapon_ATGM-col)",
+      "seconds": 1.2
+    },
+    {
+      "name": "SM_Weapon_Mortar",
+      "group": "weapons",
+      "runtime_glb": "src/renderer/assets/models/weapons/mortar.glb",
+      "pipeline_glb": "asset-pipeline/models/weapons/SM_Weapon_Mortar.glb",
+      "fbx": "asset-pipeline/models/weapons/SM_Weapon_Mortar.fbx",
+      "blend": "asset-pipeline/blend/weapons/SM_Weapon_Mortar.blend",
+      "runtime_bytes": 474988,
+      "pipeline_bytes": 693868,
+      "fbx_bytes": 1564700,
+      "dimensions_m": [
+        1.215,
+        0.903,
+        1.443
+      ],
+      "triangles": {
+        "LOD0": 3848,
+        "LOD1": 1730,
+        "LOD2": 609
+      },
+      "lod_ratios": [
+        0.45,
+        0.158
+      ],
+      "vertices": 2000,
+      "primitives": 19,
+      "materials": [
+        "M_CollisionProxy",
+        "M_WpnGunmetal",
+        "M_WpnOlive",
+        "M_WpnGlass",
+        "M_WpnRubber",
+        "M_WpnYellow",
+        "M_WpnWood"
+      ],
+      "images": 12,
+      "uv": {
+        "min": [
+          0.0046,
+          0.0046
+        ],
+        "max": [
+          0.9952,
+          0.9954
+        ],
+        "coverage": 0.3557,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_Weapon_Mortar-col)",
+      "seconds": 1.5
+    },
+    {
+      "name": "SM_Weapon_RPG",
+      "group": "weapons",
+      "runtime_glb": "src/renderer/assets/models/weapons/rpg.glb",
+      "pipeline_glb": "asset-pipeline/models/weapons/SM_Weapon_RPG.glb",
+      "fbx": "asset-pipeline/models/weapons/SM_Weapon_RPG.fbx",
+      "blend": "asset-pipeline/blend/weapons/SM_Weapon_RPG.blend",
+      "runtime_bytes": 412412,
+      "pipeline_bytes": 573564,
+      "fbx_bytes": 1816876,
+      "dimensions_m": [
+        0.145,
+        1.78,
+        0.269
+      ],
+      "triangles": {
+        "LOD0": 2828,
+        "LOD1": 1271,
+        "LOD2": 451
+      },
+      "lod_ratios": [
+        0.449,
+        0.159
+      ],
+      "vertices": 1447,
+      "primitives": 19,
+      "materials": [
+        "M_CollisionProxy",
+        "M_WpnOlive",
+        "M_WpnWoodLight",
+        "M_WpnGunmetal",
+        "M_WpnSteel",
+        "M_WpnYellow",
+        "M_WpnRubber"
+      ],
+      "images": 15,
+      "uv": {
+        "min": [
+          0.0045,
+          0.0045
+        ],
+        "max": [
+          0.9908,
+          0.9955
+        ],
+        "coverage": 0.4285,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_Weapon_RPG-col)",
+      "seconds": 1.5
+    },
+    {
+      "name": "SM_Weapon_Grenade",
+      "group": "weapons",
+      "runtime_glb": "src/renderer/assets/models/weapons/grenade.glb",
+      "pipeline_glb": "asset-pipeline/models/weapons/SM_Weapon_Grenade.glb",
+      "fbx": "asset-pipeline/models/weapons/SM_Weapon_Grenade.fbx",
+      "blend": "asset-pipeline/blend/weapons/SM_Weapon_Grenade.blend",
+      "runtime_bytes": 254888,
+      "pipeline_bytes": 332952,
+      "fbx_bytes": 1372604,
+      "dimensions_m": [
+        0.094,
+        0.106,
+        0.165
+      ],
+      "triangles": {
+        "LOD0": 1466,
+        "LOD1": 658,
+        "LOD2": 233
+      },
+      "lod_ratios": [
+        0.449,
+        0.159
+      ],
+      "vertices": 745,
+      "primitives": 16,
+      "materials": [
+        "M_CollisionProxy",
+        "M_WpnOlive",
+        "M_WpnDark",
+        "M_WpnGunmetal",
+        "M_WpnSteel",
+        "M_WpnYellow"
+      ],
+      "images": 12,
+      "uv": {
+        "min": [
+          0.0032,
+          0.0032
+        ],
+        "max": [
+          0.9905,
+          0.9968
+        ],
+        "coverage": 0.5383,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_Weapon_Grenade-col)",
+      "seconds": 1.9
+    }
+  ]
+}

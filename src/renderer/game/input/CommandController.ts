@@ -24,13 +24,13 @@ export class CommandController {
     commands: CommandBuffer, camera: THREE.Camera, canvas: HTMLCanvasElement, dt: number,
   ): void {
     if (input.heroModeActive) return;
-    // 相机平移 WASD / 边缘滚轮
+    // 相机平移：方向键（A/S 留给攻击移动/停止，避免与相机按键冲突）
     const panSpeed = 40 * dt;
     let dx = 0, dz = 0;
-    if (input.down('KeyW')) dz -= panSpeed;
-    if (input.down('KeyS')) dz += panSpeed;
-    if (input.down('KeyA')) dx -= panSpeed;
-    if (input.down('KeyD')) dx += panSpeed;
+    if (input.down('ArrowUp')) dz -= panSpeed;
+    if (input.down('ArrowDown')) dz += panSpeed;
+    if (input.down('ArrowLeft')) dx -= panSpeed;
+    if (input.down('ArrowRight')) dx += panSpeed;
     rig.pan(dx, dz);
     if (input.wheel !== 0) rig.zoom(input.wheel * 0.05);
     if (input.middleDown) rig.rotate(-input.mouseDX * 0.005);
@@ -56,8 +56,12 @@ export class CommandController {
       }
       const ids = sel.state.ids.slice(); // 命令缓冲持有引用到下一 tick，需要拷贝
       const workers = ids.filter((id) => world.unit.kind[id] === EntityKind.Worker);
-      if (this.buildKind !== 0 && workers.length > 0) {
-        commands.push(CommandType.Build, workers, wx, wz, -1, this.buildKind);
+      if (this.buildKind !== 0) {
+        if (workers.length > 0) {
+          commands.push(CommandType.Build, workers, wx, wz, -1, this.buildKind);
+        } else {
+          world.events.emit('toast', { text: '需要选中工人才能建造', duration: 1.5 });
+        }
         this.buildKind = 0;
       } else if (under >= 0 && world.unit.team[under] !== Team.Player && world.unit.team[under] !== Team.Neutral) {
         commands.push(CommandType.Attack, ids, wx, wz, under);

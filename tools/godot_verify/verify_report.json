@@ -1,0 +1,7463 @@
+{
+  "godot_version": "4.5.1 (binary --headless --import verified; --script path crashes in this env)",
+  "count": 133,
+  "ok_count": 133,
+  "failed": [],
+  "assets": [
+    {
+      "file": "models/buildings/barracks.glb",
+      "ok": true,
+      "mesh_instances": 7,
+      "nodes": 7,
+      "triangles": 12416,
+      "vertices": 17012,
+      "surfaces": 7,
+      "materials": [
+        "M_Concrete",
+        "M_PaintedSteel",
+        "M_WindowGlass",
+        "M_SandbagCanvas",
+        "M_TeamAccent",
+        "M_HazardYellow",
+        "M_Rubber"
+      ],
+      "material_count": 7,
+      "textured_materials": 3,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 6,
+      "images": 6,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        9.727,
+        6.3,
+        8.997
+      ],
+      "bytes": 714320
+    },
+    {
+      "file": "models/buildings/factory.glb",
+      "ok": true,
+      "mesh_instances": 7,
+      "nodes": 7,
+      "triangles": 14528,
+      "vertices": 21516,
+      "surfaces": 7,
+      "materials": [
+        "M_Concrete",
+        "M_PaintedSteel",
+        "M_HazardYellow",
+        "M_WindowGlass",
+        "M_TeamAccent",
+        "M_SandbagCanvas",
+        "M_Rubber"
+      ],
+      "material_count": 7,
+      "textured_materials": 3,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 6,
+      "images": 6,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        15.951,
+        7.1,
+        11.125
+      ],
+      "bytes": 871052
+    },
+    {
+      "file": "models/buildings/field_outpost.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 5316,
+      "vertices": 8979,
+      "surfaces": 12,
+      "materials": [
+        "M_BldWoodDark",
+        "M_BldConcrete",
+        "M_BldWood",
+        "M_BldSandbag",
+        "M_BldCamoNet",
+        "M_BldGunmetal",
+        "M_BldLamp",
+        "M_BldOlive",
+        "M_BldYellow",
+        "M_BldRedLight",
+        "M_BldSteel",
+        "M_TeamAccent"
+      ],
+      "material_count": 12,
+      "textured_materials": 9,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 25,
+      "images": 25,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        4.604,
+        5.05,
+        3.5
+      ],
+      "bytes": 942160
+    },
+    {
+      "file": "models/buildings/helipad.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 6804,
+      "vertices": 9620,
+      "surfaces": 18,
+      "materials": [
+        "M_BldConcrete",
+        "M_BldConcreteDark",
+        "M_BldYellow",
+        "M_BldWhite",
+        "M_BldGunmetal",
+        "M_BldGreenLight",
+        "M_BldLamp",
+        "M_BldHazard",
+        "M_BldSteel",
+        "M_BldGlass",
+        "M_BldOlive",
+        "M_TeamAccent",
+        "M_BldRedLight",
+        "M_BldSandbag",
+        "M_BldFlagOrange",
+        "M_BldTan",
+        "M_BldDark",
+        "M_BldWood"
+      ],
+      "material_count": 18,
+      "textured_materials": 12,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 36,
+      "images": 30,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        9.388,
+        4.9,
+        9.685
+      ],
+      "bytes": 968932
+    },
+    {
+      "file": "models/buildings/hq.glb",
+      "ok": true,
+      "mesh_instances": 7,
+      "nodes": 7,
+      "triangles": 18744,
+      "vertices": 25987,
+      "surfaces": 7,
+      "materials": [
+        "M_Concrete",
+        "M_PaintedSteel",
+        "M_WindowGlass",
+        "M_TeamAccent",
+        "M_Radome",
+        "M_SandbagCanvas",
+        "M_HazardYellow"
+      ],
+      "material_count": 7,
+      "textured_materials": 3,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 6,
+      "images": 6,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        17.753,
+        9.54,
+        15.271
+      ],
+      "bytes": 1039492
+    },
+    {
+      "file": "models/buildings/medical_tent.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 2788,
+      "vertices": 5194,
+      "surfaces": 12,
+      "materials": [
+        "M_BldCanvasWhite",
+        "M_BldSandbag",
+        "M_BldWoodDark",
+        "M_BldRust",
+        "M_BldWhite",
+        "M_BldRed",
+        "M_BldDark",
+        "M_BldCanvasGreen",
+        "M_BldSteel",
+        "M_BldGunmetal",
+        "M_BldWood",
+        "M_BldLamp"
+      ],
+      "material_count": 12,
+      "textured_materials": 10,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 30,
+      "images": 30,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        8.743,
+        3.922,
+        6.349
+      ],
+      "bytes": 743924
+    },
+    {
+      "file": "models/buildings/outpost.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 13276,
+      "vertices": 24231,
+      "surfaces": 18,
+      "materials": [
+        "M_BldConcrete",
+        "M_BldHesco",
+        "M_BldGunmetal",
+        "M_BldSteel",
+        "M_TeamAccent",
+        "M_BldHazard",
+        "M_BldYellow",
+        "M_BldGlass",
+        "M_BldOlive",
+        "M_BldSandbag",
+        "M_BldWhite",
+        "M_BldRedLight",
+        "M_BldWood",
+        "M_BldLamp",
+        "M_BldCanvasGreen",
+        "M_BldDark",
+        "M_BldWoodDark",
+        "M_BldRust"
+      ],
+      "material_count": 18,
+      "textured_materials": 13,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 39,
+      "images": 36,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        11.8,
+        8.66,
+        11.8
+      ],
+      "bytes": 1805960
+    },
+    {
+      "file": "models/buildings/research.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 7912,
+      "vertices": 12224,
+      "surfaces": 14,
+      "materials": [
+        "M_BldConcrete",
+        "M_BldConcreteDark",
+        "M_BldGlass",
+        "M_BldSteel",
+        "M_BldGunmetal",
+        "M_BldHazard",
+        "M_TeamAccent",
+        "M_BldWhite",
+        "M_BldRedLight",
+        "M_BldOlive",
+        "M_BldTan",
+        "M_BldSandbag",
+        "M_BldWood",
+        "M_BldYellow"
+      ],
+      "material_count": 14,
+      "textured_materials": 11,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 33,
+      "images": 30,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        11.516,
+        10.655,
+        9.19
+      ],
+      "bytes": 1095972
+    },
+    {
+      "file": "models/fortifications/barbed_wire.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 3986,
+      "vertices": 5554,
+      "surfaces": 4,
+      "materials": [
+        "M_FortWood",
+        "M_FortWoodDark",
+        "M_FortRust",
+        "M_FortGunmetal"
+      ],
+      "material_count": 4,
+      "textured_materials": 4,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 12,
+      "images": 12,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        3.16,
+        1.461,
+        0.738
+      ],
+      "bytes": 442656
+    },
+    {
+      "file": "models/fortifications/bunker.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 1800,
+      "vertices": 2768,
+      "surfaces": 11,
+      "materials": [
+        "M_FortEarth",
+        "M_DarkVoid",
+        "M_FortWoodDark",
+        "M_FortWood",
+        "M_Sandbag",
+        "M_FortSteel",
+        "M_FortHazard",
+        "M_FortGunmetal",
+        "M_FortYellow",
+        "M_CamoNet",
+        "M_FortOlive"
+      ],
+      "material_count": 11,
+      "textured_materials": 10,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "OPAQUE"
+      ],
+      "textures": 28,
+      "images": 28,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        4.913,
+        3.91,
+        3.93
+      ],
+      "bytes": 686340
+    },
+    {
+      "file": "models/fortifications/camo_net.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 1880,
+      "vertices": 1620,
+      "surfaces": 5,
+      "materials": [
+        "M_FortWood",
+        "M_FortWoodDark",
+        "M_Sandbag",
+        "M_FortRust",
+        "M_CamoNet"
+      ],
+      "material_count": 5,
+      "textured_materials": 5,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 13,
+      "images": 13,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        5.054,
+        2.11,
+        3.656
+      ],
+      "bytes": 426292
+    },
+    {
+      "file": "models/fortifications/concrete_bunker.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 2438,
+      "vertices": 4290,
+      "surfaces": 9,
+      "materials": [
+        "M_FortConcrete",
+        "M_FortConcreteDark",
+        "M_DarkVoid",
+        "M_FortSteel",
+        "M_FortHazard",
+        "M_FortGunmetal",
+        "M_FortYellow",
+        "M_Sandbag",
+        "M_FortOlive"
+      ],
+      "material_count": 9,
+      "textured_materials": 8,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 24,
+      "images": 21,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        5.285,
+        4.63,
+        5.271
+      ],
+      "bytes": 543792
+    },
+    {
+      "file": "models/fortifications/concrete_wall.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 1060,
+      "vertices": 1644,
+      "surfaces": 5,
+      "materials": [
+        "M_FortConcrete",
+        "M_FortConcreteDark",
+        "M_DarkVoid",
+        "M_FortRust",
+        "M_FortHazard"
+      ],
+      "material_count": 5,
+      "textured_materials": 4,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 12,
+      "images": 9,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        4.28,
+        2.661,
+        0.64
+      ],
+      "bytes": 224368
+    },
+    {
+      "file": "models/fortifications/landmine.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 3952,
+      "vertices": 5284,
+      "surfaces": 4,
+      "materials": [
+        "M_FortOlive",
+        "M_FortYellow",
+        "M_FortGunmetal",
+        "M_FortRust"
+      ],
+      "material_count": 4,
+      "textured_materials": 4,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 12,
+      "images": 12,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        1.108,
+        0.35,
+        0.38
+      ],
+      "bytes": 451860
+    },
+    {
+      "file": "models/fortifications/mg_nest.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 3628,
+      "vertices": 6664,
+      "surfaces": 7,
+      "materials": [
+        "M_FortWood",
+        "M_FortWoodDark",
+        "M_Sandbag",
+        "M_FortGunmetal",
+        "M_FortOlive",
+        "M_FortYellow",
+        "M_DarkVoid"
+      ],
+      "material_count": 7,
+      "textured_materials": 6,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 18,
+      "images": 18,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        2.949,
+        1.23,
+        2.988
+      ],
+      "bytes": 621824
+    },
+    {
+      "file": "models/fortifications/tank_trench.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 4884,
+      "vertices": 9740,
+      "surfaces": 5,
+      "materials": [
+        "M_FortEarth",
+        "M_FortWood",
+        "M_FortWoodDark",
+        "M_Sandbag",
+        "M_FortGunmetal"
+      ],
+      "material_count": 5,
+      "textured_materials": 5,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 15,
+      "images": 15,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        6.522,
+        1.92,
+        3.8
+      ],
+      "bytes": 696296
+    },
+    {
+      "file": "models/fx/dust_debris.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 280,
+      "vertices": 308,
+      "surfaces": 1,
+      "materials": [
+        "M_FX_Dust"
+      ],
+      "material_count": 1,
+      "textured_materials": 0,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 0,
+      "images": 0,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        1.368,
+        0.533,
+        1.592
+      ],
+      "bytes": 12892
+    },
+    {
+      "file": "models/fx/explosion_fireball.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 400,
+      "vertices": 268,
+      "surfaces": 2,
+      "materials": [
+        "M_FX_FireballOuter",
+        "M_FX_FireballInner"
+      ],
+      "material_count": 2,
+      "textured_materials": 0,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 0,
+      "images": 0,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        2,
+        2,
+        2.0
+      ],
+      "bytes": 13472
+    },
+    {
+      "file": "models/fx/muzzle_flash.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 44,
+      "vertices": 58,
+      "surfaces": 1,
+      "materials": [
+        "M_FX_MuzzleFlash"
+      ],
+      "material_count": 1,
+      "textured_materials": 0,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 0,
+      "images": 0,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.226,
+        0.11,
+        0.226
+      ],
+      "bytes": 3592
+    },
+    {
+      "file": "models/fx/shell_casing.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 88,
+      "vertices": 100,
+      "surfaces": 1,
+      "materials": [
+        "M_FX_Brass"
+      ],
+      "material_count": 1,
+      "textured_materials": 0,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 0,
+      "images": 0,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.009,
+        0.059,
+        0.009
+      ],
+      "bytes": 5004
+    },
+    {
+      "file": "models/fx/smoke_puff.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 400,
+      "vertices": 315,
+      "surfaces": 1,
+      "materials": [
+        "M_FX_Smoke"
+      ],
+      "material_count": 1,
+      "textured_materials": 0,
+      "alpha_modes": [
+        "BLEND"
+      ],
+      "textures": 0,
+      "images": 0,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        1.391,
+        1.1,
+        1.32
+      ],
+      "bytes": 13840
+    },
+    {
+      "file": "models/fx/tracer.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 28,
+      "vertices": 34,
+      "surfaces": 1,
+      "materials": [
+        "M_FX_Tracer"
+      ],
+      "material_count": 1,
+      "textured_materials": 0,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 0,
+      "images": 0,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.024,
+        0.5,
+        0.024
+      ],
+      "bytes": 2620
+    },
+    {
+      "file": "models/fx_support/airstrike_beacon.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 1110,
+      "vertices": 1470,
+      "surfaces": 6,
+      "materials": [
+        "M_FxHazard",
+        "M_FxOlive",
+        "M_FxSteel",
+        "M_FxYellow",
+        "M_FxRedGlow",
+        "M_FxRedSmoke"
+      ],
+      "material_count": 6,
+      "textured_materials": 5,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 13,
+      "images": 13,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        1.536,
+        2.374,
+        1.478
+      ],
+      "bytes": 524212
+    },
+    {
+      "file": "models/fx_support/explosion_hd.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 460,
+      "vertices": 981,
+      "surfaces": 6,
+      "materials": [
+        "M_FxShockwave",
+        "M_FxScorch",
+        "M_FxFlare",
+        "M_FxSmokeDark",
+        "M_FxDebris",
+        "M_FxRedGlow"
+      ],
+      "material_count": 6,
+      "textured_materials": 4,
+      "alpha_modes": [
+        "BLEND",
+        "BLEND",
+        "BLEND",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 7,
+      "images": 6,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        3.623,
+        3.175,
+        3.745
+      ],
+      "bytes": 325168
+    },
+    {
+      "file": "models/fx_support/shockwave_ring.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 168,
+      "vertices": 397,
+      "surfaces": 4,
+      "materials": [
+        "M_FxShockwave",
+        "M_FxScorch",
+        "M_FxDust",
+        "M_FxDebris"
+      ],
+      "material_count": 4,
+      "textured_materials": 3,
+      "alpha_modes": [
+        "BLEND",
+        "BLEND",
+        "BLEND",
+        "OPAQUE"
+      ],
+      "textures": 5,
+      "images": 5,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        3.4,
+        1.292,
+        3.4
+      ],
+      "bytes": 267756
+    },
+    {
+      "file": "models/fx_support/smoke_screen.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 756,
+      "vertices": 1048,
+      "surfaces": 3,
+      "materials": [
+        "M_FxOlive",
+        "M_FxYellow",
+        "M_FxSmokeCard"
+      ],
+      "material_count": 3,
+      "textured_materials": 3,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 7,
+      "images": 7,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        4.792,
+        2.404,
+        1.836
+      ],
+      "bytes": 350692
+    },
+    {
+      "file": "models/gunner.glb",
+      "ok": true,
+      "mesh_instances": 16,
+      "nodes": 70,
+      "triangles": 43534,
+      "vertices": 30619,
+      "surfaces": 18,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Gunner",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Gunner",
+        "M_Human_Canvas",
+        "M_Human_Camo_Gunner",
+        "M_Human_Vest_Gunner",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Gunner",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "material_count": 18,
+      "textured_materials": 18,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 40,
+      "images": 32,
+      "skins": 1,
+      "skeletons": 1,
+      "skeleton_bones": 53,
+      "skinned_nodes": 16,
+      "skinned_primitives": 18,
+      "animations": [
+        {
+          "name": "aim",
+          "length": 0.167,
+          "channels": 159
+        },
+        {
+          "name": "crouch_idle",
+          "length": 2.933,
+          "channels": 159
+        },
+        {
+          "name": "crouch_walk",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "die",
+          "length": 2.4,
+          "channels": 159
+        },
+        {
+          "name": "hit",
+          "length": 0.333,
+          "channels": 159
+        },
+        {
+          "name": "idle",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "interact",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "reload",
+          "length": 1.667,
+          "channels": 159
+        },
+        {
+          "name": "run",
+          "length": 0.933,
+          "channels": 159
+        },
+        {
+          "name": "shoot",
+          "length": 0.633,
+          "channels": 159
+        },
+        {
+          "name": "sprint",
+          "length": 0.667,
+          "channels": 159
+        },
+        {
+          "name": "walk",
+          "length": 1.333,
+          "channels": 159
+        }
+      ],
+      "aabb_size_m": [
+        1.002,
+        1.714,
+        0.6
+      ],
+      "bytes": 3998768
+    },
+    {
+      "file": "models/hero.glb",
+      "ok": true,
+      "mesh_instances": 16,
+      "nodes": 70,
+      "triangles": 43534,
+      "vertices": 30619,
+      "surfaces": 18,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Hero",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Hero",
+        "M_Human_Canvas",
+        "M_Human_Camo_Hero",
+        "M_Human_Vest_Hero",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Hero",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "material_count": 18,
+      "textured_materials": 18,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 40,
+      "images": 32,
+      "skins": 1,
+      "skeletons": 1,
+      "skeleton_bones": 53,
+      "skinned_nodes": 16,
+      "skinned_primitives": 18,
+      "animations": [
+        {
+          "name": "aim",
+          "length": 0.167,
+          "channels": 159
+        },
+        {
+          "name": "crouch_idle",
+          "length": 2.933,
+          "channels": 159
+        },
+        {
+          "name": "crouch_walk",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "die",
+          "length": 2.4,
+          "channels": 159
+        },
+        {
+          "name": "hit",
+          "length": 0.333,
+          "channels": 159
+        },
+        {
+          "name": "idle",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "interact",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "reload",
+          "length": 1.667,
+          "channels": 159
+        },
+        {
+          "name": "run",
+          "length": 0.933,
+          "channels": 159
+        },
+        {
+          "name": "shoot",
+          "length": 0.633,
+          "channels": 159
+        },
+        {
+          "name": "sprint",
+          "length": 0.667,
+          "channels": 159
+        },
+        {
+          "name": "walk",
+          "length": 1.333,
+          "channels": 159
+        }
+      ],
+      "aabb_size_m": [
+        1.002,
+        1.714,
+        0.6
+      ],
+      "bytes": 3995708
+    },
+    {
+      "file": "models/human/soldier_human.glb",
+      "ok": true,
+      "mesh_instances": 8,
+      "nodes": 62,
+      "triangles": 57476,
+      "vertices": 33731,
+      "surfaces": 8,
+      "materials": [
+        "Human.body",
+        "Human.eyebrow001",
+        "Human.eyelashes01",
+        "Human.high-poly",
+        "Human.male_casualsuit02",
+        "Human.shoes01",
+        "Human.short02",
+        "Human.teeth_base"
+      ],
+      "material_count": 8,
+      "textured_materials": 8,
+      "alpha_modes": [
+        "BLEND",
+        "BLEND",
+        "BLEND",
+        "BLEND",
+        "BLEND",
+        "BLEND",
+        "BLEND",
+        "BLEND"
+      ],
+      "textures": 11,
+      "images": 11,
+      "skins": 1,
+      "skeletons": 1,
+      "skeleton_bones": 53,
+      "skinned_nodes": 8,
+      "skinned_primitives": 8,
+      "animations": [],
+      "aabb_size_m": [
+        1.061,
+        1.821,
+        0.446
+      ],
+      "bytes": 21986852
+    },
+    {
+      "file": "models/human/soldier_rigged.glb",
+      "ok": true,
+      "mesh_instances": 8,
+      "nodes": 62,
+      "triangles": 49870,
+      "vertices": 28364,
+      "surfaces": 13,
+      "materials": [
+        "Human.body",
+        "Human.nipple",
+        "Human.lips",
+        "Human.fingernails",
+        "Human.toenails",
+        "Human.ears",
+        "Human.eyebrow001",
+        "Human.eyelashes01",
+        "Human.high-poly",
+        "Human.male_worksuit01",
+        "Human.shoes06",
+        "Human.short02",
+        "Human.teeth_base"
+      ],
+      "material_count": 13,
+      "textured_materials": 13,
+      "alpha_modes": [
+        "BLEND",
+        "BLEND",
+        "BLEND",
+        "BLEND",
+        "BLEND",
+        "BLEND",
+        "BLEND",
+        "BLEND",
+        "BLEND",
+        "BLEND",
+        "BLEND",
+        "BLEND",
+        "BLEND"
+      ],
+      "textures": 15,
+      "images": 9,
+      "skins": 1,
+      "skeletons": 1,
+      "skeleton_bones": 53,
+      "skinned_nodes": 8,
+      "skinned_primitives": 13,
+      "animations": [
+        {
+          "name": "A_TPose",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "aim",
+          "length": 0.167,
+          "channels": 159
+        },
+        {
+          "name": "Crouch_Fwd_Loop",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "crouch_idle",
+          "length": 2.933,
+          "channels": 159
+        },
+        {
+          "name": "Crouch_Idle_Loop",
+          "length": 2.933,
+          "channels": 159
+        },
+        {
+          "name": "crouch_walk",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "Death01",
+          "length": 2.4,
+          "channels": 159
+        },
+        {
+          "name": "die",
+          "length": 2.4,
+          "channels": 159
+        },
+        {
+          "name": "hit",
+          "length": 0.333,
+          "channels": 159
+        },
+        {
+          "name": "Hit_Chest",
+          "length": 0.333,
+          "channels": 159
+        },
+        {
+          "name": "idle",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "Idle_Loop",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "Interact",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "interact",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "Jog_Fwd_Loop",
+          "length": 0.933,
+          "channels": 159
+        },
+        {
+          "name": "Pistol_Aim_Neutral",
+          "length": 0.167,
+          "channels": 159
+        },
+        {
+          "name": "Pistol_Reload",
+          "length": 1.667,
+          "channels": 159
+        },
+        {
+          "name": "Pistol_Shoot",
+          "length": 0.633,
+          "channels": 159
+        },
+        {
+          "name": "reload",
+          "length": 1.667,
+          "channels": 159
+        },
+        {
+          "name": "run",
+          "length": 0.933,
+          "channels": 159
+        },
+        {
+          "name": "shoot",
+          "length": 0.633,
+          "channels": 159
+        },
+        {
+          "name": "sprint",
+          "length": 0.667,
+          "channels": 159
+        },
+        {
+          "name": "Sprint_Loop",
+          "length": 0.667,
+          "channels": 159
+        },
+        {
+          "name": "walk",
+          "length": 1.333,
+          "channels": 159
+        },
+        {
+          "name": "Walk_Loop",
+          "length": 1.333,
+          "channels": 159
+        }
+      ],
+      "aabb_size_m": [
+        0.993,
+        1.689,
+        0.426
+      ],
+      "bytes": 24769596
+    },
+    {
+      "file": "models/medic.glb",
+      "ok": true,
+      "mesh_instances": 16,
+      "nodes": 70,
+      "triangles": 43534,
+      "vertices": 30619,
+      "surfaces": 18,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Medic",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Medic",
+        "M_Human_Canvas",
+        "M_Human_Camo_Medic",
+        "M_Human_Vest_Medic",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Medic",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "material_count": 18,
+      "textured_materials": 18,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 40,
+      "images": 32,
+      "skins": 1,
+      "skeletons": 1,
+      "skeleton_bones": 53,
+      "skinned_nodes": 16,
+      "skinned_primitives": 18,
+      "animations": [
+        {
+          "name": "aim",
+          "length": 0.167,
+          "channels": 159
+        },
+        {
+          "name": "crouch_idle",
+          "length": 2.933,
+          "channels": 159
+        },
+        {
+          "name": "crouch_walk",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "die",
+          "length": 2.4,
+          "channels": 159
+        },
+        {
+          "name": "hit",
+          "length": 0.333,
+          "channels": 159
+        },
+        {
+          "name": "idle",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "interact",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "reload",
+          "length": 1.667,
+          "channels": 159
+        },
+        {
+          "name": "run",
+          "length": 0.933,
+          "channels": 159
+        },
+        {
+          "name": "shoot",
+          "length": 0.633,
+          "channels": 159
+        },
+        {
+          "name": "sprint",
+          "length": 0.667,
+          "channels": 159
+        },
+        {
+          "name": "walk",
+          "length": 1.333,
+          "channels": 159
+        }
+      ],
+      "aabb_size_m": [
+        1.002,
+        1.714,
+        0.6
+      ],
+      "bytes": 4038252
+    },
+    {
+      "file": "models/prop_Prop_AmmoBox.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 2604,
+      "vertices": 4007,
+      "surfaces": 1,
+      "materials": [
+        "M_Legacy_Prop_AmmoBox"
+      ],
+      "material_count": 1,
+      "textured_materials": 1,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 3,
+      "images": 3,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.612,
+        0.404,
+        0.429
+      ],
+      "bytes": 322924
+    },
+    {
+      "file": "models/prop_Prop_Sandbag_0_0.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 692,
+      "vertices": 665,
+      "surfaces": 1,
+      "materials": [
+        "M_Legacy_Prop_Sandbag_0_0"
+      ],
+      "material_count": 1,
+      "textured_materials": 1,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 3,
+      "images": 3,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.61,
+        0.197,
+        0.348
+      ],
+      "bytes": 222888
+    },
+    {
+      "file": "models/prop_Prop_Sandbag_0_1.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 1384,
+      "vertices": 1371,
+      "surfaces": 1,
+      "materials": [
+        "M_Legacy_Prop_Sandbag_0_1"
+      ],
+      "material_count": 1,
+      "textured_materials": 1,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 3,
+      "images": 3,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        1.209,
+        0.197,
+        0.371
+      ],
+      "bytes": 276760
+    },
+    {
+      "file": "models/prop_Prop_Sandbag_1_0.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 1948,
+      "vertices": 1852,
+      "surfaces": 1,
+      "materials": [
+        "M_Legacy_Prop_Sandbag_1_0"
+      ],
+      "material_count": 1,
+      "textured_materials": 1,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 3,
+      "images": 3,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        1.209,
+        0.392,
+        0.367
+      ],
+      "bytes": 311632
+    },
+    {
+      "file": "models/prop_Prop_TankTrap.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 716,
+      "vertices": 1224,
+      "surfaces": 1,
+      "materials": [
+        "M_Legacy_Prop_TankTrap"
+      ],
+      "material_count": 1,
+      "textured_materials": 1,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 3,
+      "images": 3,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        1.702,
+        1.29,
+        1.702
+      ],
+      "bytes": 187640
+    },
+    {
+      "file": "models/prop_Prop_WoodCrate.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 4480,
+      "vertices": 7856,
+      "surfaces": 1,
+      "materials": [
+        "M_Legacy_Prop_WoodCrate"
+      ],
+      "material_count": 1,
+      "textured_materials": 1,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 3,
+      "images": 3,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.866,
+        0.649,
+        0.642
+      ],
+      "bytes": 561796
+    },
+    {
+      "file": "models/props/Barrel_01.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 2682,
+      "vertices": 2081,
+      "surfaces": 1,
+      "materials": [
+        "Barrel_01"
+      ],
+      "material_count": 1,
+      "textured_materials": 1,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 3,
+      "images": 3,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.563,
+        0.88,
+        0.563
+      ],
+      "bytes": 293828
+    },
+    {
+      "file": "models/props/ammo_box.glb",
+      "ok": true,
+      "mesh_instances": 5,
+      "nodes": 5,
+      "triangles": 4382,
+      "vertices": 4074,
+      "surfaces": 5,
+      "materials": [
+        "ammo_box"
+      ],
+      "material_count": 1,
+      "textured_materials": 1,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 3,
+      "images": 3,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.087,
+        0.181,
+        0.258
+      ],
+      "bytes": 273688
+    },
+    {
+      "file": "models/props/boulder_01.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 26611,
+      "vertices": 56938,
+      "surfaces": 1,
+      "materials": [
+        "boulder_01"
+      ],
+      "material_count": 1,
+      "textured_materials": 1,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 3,
+      "images": 3,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        1.275,
+        1.01,
+        1.838
+      ],
+      "bytes": 2268856
+    },
+    {
+      "file": "models/props/concrete_road_barrier.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 15999,
+      "vertices": 8782,
+      "surfaces": 1,
+      "materials": [
+        "concrete_road_barrier"
+      ],
+      "material_count": 1,
+      "textured_materials": 1,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 3,
+      "images": 3,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        1.545,
+        0.831,
+        0.639
+      ],
+      "bytes": 567676
+    },
+    {
+      "file": "models/props/concrete_road_barrier_02.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 16000,
+      "vertices": 8565,
+      "surfaces": 1,
+      "materials": [
+        "concrete_road_barrier_02"
+      ],
+      "material_count": 1,
+      "textured_materials": 1,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 3,
+      "images": 3,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        1.565,
+        1.112,
+        0.442
+      ],
+      "bytes": 587064
+    },
+    {
+      "file": "models/props/medical_box.glb",
+      "ok": true,
+      "mesh_instances": 5,
+      "nodes": 5,
+      "triangles": 3718,
+      "vertices": 3411,
+      "surfaces": 5,
+      "materials": [
+        "medical_box"
+      ],
+      "material_count": 1,
+      "textured_materials": 1,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 3,
+      "images": 3,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.525,
+        0.12,
+        0.519
+      ],
+      "bytes": 324864
+    },
+    {
+      "file": "models/props/metal_jerrycan_green.glb",
+      "ok": true,
+      "mesh_instances": 5,
+      "nodes": 5,
+      "triangles": 9636,
+      "vertices": 6762,
+      "surfaces": 5,
+      "materials": [
+        "metal_jerrycan_green"
+      ],
+      "material_count": 1,
+      "textured_materials": 1,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 3,
+      "images": 3,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.35,
+        0.519,
+        0.171
+      ],
+      "bytes": 510728
+    },
+    {
+      "file": "models/props/old_military_crate.glb",
+      "ok": true,
+      "mesh_instances": 10,
+      "nodes": 10,
+      "triangles": 15996,
+      "vertices": 14110,
+      "surfaces": 10,
+      "materials": [
+        "military_crate_m_01"
+      ],
+      "material_count": 1,
+      "textured_materials": 1,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 3,
+      "images": 3,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.933,
+        0.36,
+        0.684
+      ],
+      "bytes": 688804
+    },
+    {
+      "file": "models/props/portable_generator.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 15999,
+      "vertices": 18082,
+      "surfaces": 5,
+      "materials": [
+        "portable_generator",
+        "portable_generator_glass"
+      ],
+      "material_count": 2,
+      "textured_materials": 2,
+      "alpha_modes": [
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 7,
+      "images": 5,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.818,
+        0.586,
+        0.564
+      ],
+      "bytes": 1041056
+    },
+    {
+      "file": "models/props/rock_07.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 14844,
+      "vertices": 7914,
+      "surfaces": 1,
+      "materials": [
+        "rock_07"
+      ],
+      "material_count": 1,
+      "textured_materials": 1,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 3,
+      "images": 3,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.169,
+        0.144,
+        0.32
+      ],
+      "bytes": 615652
+    },
+    {
+      "file": "models/props/rock_09.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 12416,
+      "vertices": 6628,
+      "surfaces": 1,
+      "materials": [
+        "rock_09"
+      ],
+      "material_count": 1,
+      "textured_materials": 1,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 3,
+      "images": 3,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.074,
+        0.033,
+        0.145
+      ],
+      "bytes": 465184
+    },
+    {
+      "file": "models/props/supply_crate.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 8434,
+      "vertices": 14038,
+      "surfaces": 4,
+      "materials": [
+        "M_SupplyCrate_PBR"
+      ],
+      "material_count": 1,
+      "textured_materials": 1,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 3,
+      "images": 3,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        1.252,
+        1.143,
+        0.79
+      ],
+      "bytes": 934304
+    },
+    {
+      "file": "models/props/wooden_military_crate.glb",
+      "ok": true,
+      "mesh_instances": 3,
+      "nodes": 3,
+      "triangles": 15997,
+      "vertices": 13317,
+      "surfaces": 3,
+      "materials": [
+        "wooden_military_crate"
+      ],
+      "material_count": 1,
+      "textured_materials": 1,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 3,
+      "images": 3,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        1.242,
+        0.418,
+        0.731
+      ],
+      "bytes": 733224
+    },
+    {
+      "file": "models/recon.glb",
+      "ok": true,
+      "mesh_instances": 16,
+      "nodes": 70,
+      "triangles": 43534,
+      "vertices": 30619,
+      "surfaces": 18,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Recon",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Recon",
+        "M_Human_Canvas",
+        "M_Human_Camo_Recon",
+        "M_Human_Vest_Recon",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Recon",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "material_count": 18,
+      "textured_materials": 18,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 40,
+      "images": 32,
+      "skins": 1,
+      "skeletons": 1,
+      "skeleton_bones": 53,
+      "skinned_nodes": 16,
+      "skinned_primitives": 18,
+      "animations": [
+        {
+          "name": "aim",
+          "length": 0.167,
+          "channels": 159
+        },
+        {
+          "name": "crouch_idle",
+          "length": 2.933,
+          "channels": 159
+        },
+        {
+          "name": "crouch_walk",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "die",
+          "length": 2.4,
+          "channels": 159
+        },
+        {
+          "name": "hit",
+          "length": 0.333,
+          "channels": 159
+        },
+        {
+          "name": "idle",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "interact",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "reload",
+          "length": 1.667,
+          "channels": 159
+        },
+        {
+          "name": "run",
+          "length": 0.933,
+          "channels": 159
+        },
+        {
+          "name": "shoot",
+          "length": 0.633,
+          "channels": 159
+        },
+        {
+          "name": "sprint",
+          "length": 0.667,
+          "channels": 159
+        },
+        {
+          "name": "walk",
+          "length": 1.333,
+          "channels": 159
+        }
+      ],
+      "aabb_size_m": [
+        1.002,
+        1.714,
+        0.6
+      ],
+      "bytes": 4058456
+    },
+    {
+      "file": "models/sniper.glb",
+      "ok": true,
+      "mesh_instances": 16,
+      "nodes": 70,
+      "triangles": 43534,
+      "vertices": 30619,
+      "surfaces": 18,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Sniper",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Sniper",
+        "M_Human_Canvas",
+        "M_Human_Camo_Sniper",
+        "M_Human_Vest_Sniper",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Sniper",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "material_count": 18,
+      "textured_materials": 18,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 40,
+      "images": 32,
+      "skins": 1,
+      "skeletons": 1,
+      "skeleton_bones": 53,
+      "skinned_nodes": 16,
+      "skinned_primitives": 18,
+      "animations": [
+        {
+          "name": "aim",
+          "length": 0.167,
+          "channels": 159
+        },
+        {
+          "name": "crouch_idle",
+          "length": 2.933,
+          "channels": 159
+        },
+        {
+          "name": "crouch_walk",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "die",
+          "length": 2.4,
+          "channels": 159
+        },
+        {
+          "name": "hit",
+          "length": 0.333,
+          "channels": 159
+        },
+        {
+          "name": "idle",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "interact",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "reload",
+          "length": 1.667,
+          "channels": 159
+        },
+        {
+          "name": "run",
+          "length": 0.933,
+          "channels": 159
+        },
+        {
+          "name": "shoot",
+          "length": 0.633,
+          "channels": 159
+        },
+        {
+          "name": "sprint",
+          "length": 0.667,
+          "channels": 159
+        },
+        {
+          "name": "walk",
+          "length": 1.333,
+          "channels": 159
+        }
+      ],
+      "aabb_size_m": [
+        1.002,
+        1.714,
+        0.6
+      ],
+      "bytes": 3987284
+    },
+    {
+      "file": "models/soldier.glb",
+      "ok": true,
+      "mesh_instances": 16,
+      "nodes": 70,
+      "triangles": 43534,
+      "vertices": 30619,
+      "surfaces": 18,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch",
+        "M_Human_Canvas",
+        "M_Human_Camo",
+        "M_Human_Vest",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "material_count": 18,
+      "textured_materials": 18,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 40,
+      "images": 32,
+      "skins": 1,
+      "skeletons": 1,
+      "skeleton_bones": 53,
+      "skinned_nodes": 16,
+      "skinned_primitives": 18,
+      "animations": [
+        {
+          "name": "aim",
+          "length": 0.167,
+          "channels": 159
+        },
+        {
+          "name": "crouch_idle",
+          "length": 2.933,
+          "channels": 159
+        },
+        {
+          "name": "crouch_walk",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "die",
+          "length": 2.4,
+          "channels": 159
+        },
+        {
+          "name": "hit",
+          "length": 0.333,
+          "channels": 159
+        },
+        {
+          "name": "idle",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "interact",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "reload",
+          "length": 1.667,
+          "channels": 159
+        },
+        {
+          "name": "run",
+          "length": 0.933,
+          "channels": 159
+        },
+        {
+          "name": "shoot",
+          "length": 0.633,
+          "channels": 159
+        },
+        {
+          "name": "sprint",
+          "length": 0.667,
+          "channels": 159
+        },
+        {
+          "name": "walk",
+          "length": 1.333,
+          "channels": 159
+        }
+      ],
+      "aabb_size_m": [
+        1.002,
+        1.714,
+        0.6
+      ],
+      "bytes": 3992872
+    },
+    {
+      "file": "models/vehicles/ammo_truck.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 10232,
+      "vertices": 16420,
+      "surfaces": 13,
+      "materials": [
+        "M_VehGunmetal",
+        "M_VehTan",
+        "M_VehGlass",
+        "M_TeamAccent",
+        "M_VehSteel",
+        "M_VehLamp",
+        "M_VehAmber",
+        "M_VehOlive",
+        "M_VehHazard",
+        "M_VehCamoWoodland",
+        "M_VehYellow",
+        "M_VehCanvas",
+        "M_VehRubber"
+      ],
+      "material_count": 13,
+      "textured_materials": 8,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 24,
+      "images": 24,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        2.95,
+        3.992,
+        8.172
+      ],
+      "bytes": 1226240
+    },
+    {
+      "file": "models/vehicles/apc_stryker.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 9412,
+      "vertices": 13912,
+      "surfaces": 7,
+      "materials": [
+        "M_VehTan",
+        "M_VehRubber",
+        "M_VehGunmetal",
+        "M_VehGlass",
+        "M_VehLamp",
+        "M_VehOlive",
+        "M_TeamAccent"
+      ],
+      "material_count": 7,
+      "textured_materials": 3,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 9,
+      "images": 9,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        3.06,
+        3.893,
+        7.17
+      ],
+      "bytes": 849200
+    },
+    {
+      "file": "models/vehicles/attack_heli.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 11040,
+      "vertices": 15815,
+      "surfaces": 7,
+      "materials": [
+        "M_VehCamoDark",
+        "M_VehGlass",
+        "M_VehGunmetal",
+        "M_VehDarkVoid",
+        "M_VehOlive",
+        "M_VehRubber",
+        "M_TeamAccent"
+      ],
+      "material_count": 7,
+      "textured_materials": 3,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 9,
+      "images": 9,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        13.65,
+        4.889,
+        16.639
+      ],
+      "bytes": 939032
+    },
+    {
+      "file": "models/vehicles/bmpt.glb",
+      "ok": true,
+      "mesh_instances": 32,
+      "nodes": 83,
+      "triangles": 39024,
+      "vertices": 64692,
+      "surfaces": 32,
+      "materials": [
+        "BMPT_2",
+        "BMPT",
+        "Chenille_Droite.028",
+        "Chenille_Gauche.028",
+        "T90M"
+      ],
+      "material_count": 5,
+      "textured_materials": 5,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 13,
+      "images": 13,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        6.879,
+        4.25,
+        3.508
+      ],
+      "bytes": 10278948
+    },
+    {
+      "file": "models/vehicles/excavator.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 12492,
+      "vertices": 19194,
+      "surfaces": 8,
+      "materials": [
+        "M_VehGunmetal",
+        "M_VehRubber",
+        "M_VehYellow",
+        "M_VehHazard",
+        "M_VehGlass",
+        "M_VehSteel",
+        "M_VehLamp",
+        "M_TeamAccent"
+      ],
+      "material_count": 8,
+      "textured_materials": 4,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 12,
+      "images": 12,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        2.6,
+        4.048,
+        8.139
+      ],
+      "bytes": 1189500
+    },
+    {
+      "file": "models/vehicles/howitzer_d30.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 8267,
+      "vertices": 23270,
+      "surfaces": 1,
+      "materials": [
+        "Material_4800"
+      ],
+      "material_count": 1,
+      "textured_materials": 1,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 1,
+      "images": 1,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        4.884,
+        1.597,
+        5.4
+      ],
+      "bytes": 1203188
+    },
+    {
+      "file": "models/vehicles/ifv_bradley.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 13896,
+      "vertices": 19960,
+      "surfaces": 8,
+      "materials": [
+        "M_VehGunmetal",
+        "M_VehCamoDesert",
+        "M_VehRubber",
+        "M_VehGlass",
+        "M_VehSteel",
+        "M_VehDarkVoid",
+        "M_VehLamp",
+        "M_TeamAccent"
+      ],
+      "material_count": 8,
+      "textured_materials": 3,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 9,
+      "images": 9,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        3.47,
+        4.102,
+        6.675
+      ],
+      "bytes": 1139500
+    },
+    {
+      "file": "models/vehicles/laser_aa.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 14848,
+      "vertices": 21715,
+      "surfaces": 13,
+      "materials": [
+        "M_VehGunmetal",
+        "M_VehGray",
+        "M_VehGlass",
+        "M_TeamAccent",
+        "M_VehSteel",
+        "M_VehLamp",
+        "M_VehAmber",
+        "M_VehHazard",
+        "M_VehRubber",
+        "M_VehOlive",
+        "M_VehLaserLens",
+        "M_VehLaserCore",
+        "M_VehWhite"
+      ],
+      "material_count": 13,
+      "textured_materials": 6,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 18,
+      "images": 18,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        3.0,
+        3.592,
+        7.567
+      ],
+      "bytes": 1396480
+    },
+    {
+      "file": "models/vehicles/mbt_leopard.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 19016,
+      "vertices": 27149,
+      "surfaces": 8,
+      "materials": [
+        "M_VehGunmetal",
+        "M_VehCamoWoodland",
+        "M_VehRubber",
+        "M_VehLamp",
+        "M_VehOlive",
+        "M_VehDarkVoid",
+        "M_VehGlass",
+        "M_TeamAccent"
+      ],
+      "material_count": 8,
+      "textured_materials": 3,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 9,
+      "images": 9,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        3.81,
+        4.252,
+        10.112
+      ],
+      "bytes": 1526112
+    },
+    {
+      "file": "models/vehicles/mlrs_himars.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 23619,
+      "vertices": 36540,
+      "surfaces": 3,
+      "materials": [
+        "LMTV_1.002",
+        "Wheel.010",
+        "Himars"
+      ],
+      "material_count": 3,
+      "textured_materials": 3,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 9,
+      "images": 9,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        2.573,
+        2.475,
+        7.0
+      ],
+      "bytes": 3241476
+    },
+    {
+      "file": "models/vehicles/spaag_gepard.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 17544,
+      "vertices": 24566,
+      "surfaces": 9,
+      "materials": [
+        "M_VehGunmetal",
+        "M_VehCamoWoodland",
+        "M_VehRubber",
+        "M_VehSteel",
+        "M_VehDarkVoid",
+        "M_VehWhite",
+        "M_VehGlass",
+        "M_TeamAccent",
+        "M_VehLamp"
+      ],
+      "material_count": 9,
+      "textured_materials": 4,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 12,
+      "images": 12,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        3.68,
+        3.902,
+        7.29
+      ],
+      "bytes": 1426648
+    },
+    {
+      "file": "models/vehicles/spaag_pantsir.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 31723,
+      "vertices": 67854,
+      "surfaces": 4,
+      "materials": [
+        "Int.008",
+        "Pantsir",
+        "Wheel.014",
+        "Vitre.062"
+      ],
+      "material_count": 4,
+      "textured_materials": 4,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 12,
+      "images": 12,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        2.429,
+        4.197,
+        8
+      ],
+      "bytes": 5523568
+    },
+    {
+      "file": "models/vehicles/supply_truck.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 10440,
+      "vertices": 16352,
+      "surfaces": 10,
+      "materials": [
+        "M_VehGunmetal",
+        "M_VehOlive",
+        "M_VehGlass",
+        "M_TeamAccent",
+        "M_VehSteel",
+        "M_VehLamp",
+        "M_VehAmber",
+        "M_VehCanvas",
+        "M_VehRubber",
+        "M_VehCamoWoodland"
+      ],
+      "material_count": 10,
+      "textured_materials": 5,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 15,
+      "images": 15,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        2.95,
+        4.092,
+        7.317
+      ],
+      "bytes": 1046952
+    },
+    {
+      "file": "models/vehicles/t64.glb",
+      "ok": true,
+      "mesh_instances": 5,
+      "nodes": 7,
+      "triangles": 41648,
+      "vertices": 45108,
+      "surfaces": 5,
+      "materials": [
+        "T_64Wheels_248",
+        "T_64Hull_999",
+        "T_64Tracks_392",
+        "T_64Cannon_978",
+        "T_64Turret_69"
+      ],
+      "material_count": 5,
+      "textured_materials": 5,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 5,
+      "images": 5,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        3.293,
+        1.757,
+        8.13
+      ],
+      "bytes": 1882112
+    },
+    {
+      "file": "models/vehicles/utility_heli.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 5400,
+      "vertices": 8668,
+      "surfaces": 6,
+      "materials": [
+        "M_VehOlive",
+        "M_VehGlass",
+        "M_VehGunmetal",
+        "M_VehDarkVoid",
+        "M_VehRubber",
+        "M_TeamAccent"
+      ],
+      "material_count": 6,
+      "textured_materials": 2,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 6,
+      "images": 6,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        13.9,
+        4.916,
+        15.356
+      ],
+      "bytes": 527200
+    },
+    {
+      "file": "models/weapons/atgm_launcher.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 2900,
+      "vertices": 4196,
+      "surfaces": 7,
+      "materials": [
+        "M_WpnOlive",
+        "M_WpnRubber",
+        "M_WpnYellow",
+        "M_WpnSteel",
+        "M_WpnGlass",
+        "M_WpnGunmetal",
+        "M_WpnWhite"
+      ],
+      "material_count": 7,
+      "textured_materials": 5,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 15,
+      "images": 15,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.209,
+        0.636,
+        1.535
+      ],
+      "bytes": 426612
+    },
+    {
+      "file": "models/weapons/grenade.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 1466,
+      "vertices": 1601,
+      "surfaces": 5,
+      "materials": [
+        "M_WpnOlive",
+        "M_WpnDark",
+        "M_WpnGunmetal",
+        "M_WpnSteel",
+        "M_WpnYellow"
+      ],
+      "material_count": 5,
+      "textured_materials": 4,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 12,
+      "images": 12,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.094,
+        0.165,
+        0.106
+      ],
+      "bytes": 242200
+    },
+    {
+      "file": "models/weapons/mg.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 3064,
+      "vertices": 5010,
+      "surfaces": 5,
+      "materials": [
+        "M_WpnGunmetal",
+        "M_WpnOlive",
+        "M_WpnDark",
+        "M_WpnRubber",
+        "M_WpnBrass"
+      ],
+      "material_count": 5,
+      "textured_materials": 2,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 6,
+      "images": 6,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.61,
+        0.431,
+        1.775
+      ],
+      "bytes": 336416
+    },
+    {
+      "file": "models/weapons/mortar.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 3848,
+      "vertices": 5622,
+      "surfaces": 6,
+      "materials": [
+        "M_WpnGunmetal",
+        "M_WpnOlive",
+        "M_WpnGlass",
+        "M_WpnRubber",
+        "M_WpnYellow",
+        "M_WpnWood"
+      ],
+      "material_count": 6,
+      "textured_materials": 4,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 12,
+      "images": 12,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        1.215,
+        1.443,
+        0.903
+      ],
+      "bytes": 464560
+    },
+    {
+      "file": "models/weapons/pistol.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 120,
+      "vertices": 228,
+      "surfaces": 3,
+      "materials": [
+        "M_Gun_Gunmetal",
+        "M_Gun_Painted",
+        "M_Gun_Nylon"
+      ],
+      "material_count": 3,
+      "textured_materials": 3,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 9,
+      "images": 9,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.223,
+        0.194,
+        0.028
+      ],
+      "bytes": 1062160
+    },
+    {
+      "file": "models/weapons/rifle.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 252,
+      "vertices": 456,
+      "surfaces": 4,
+      "materials": [
+        "M_Gun_Gunmetal",
+        "M_Gun_Painted",
+        "M_Gun_Nylon",
+        "M_Gun_Leather"
+      ],
+      "material_count": 4,
+      "textured_materials": 4,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 12,
+      "images": 12,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.719,
+        0.273,
+        0.06
+      ],
+      "bytes": 1328064
+    },
+    {
+      "file": "models/weapons/rpg.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 2828,
+      "vertices": 3847,
+      "surfaces": 6,
+      "materials": [
+        "M_WpnOlive",
+        "M_WpnWoodLight",
+        "M_WpnGunmetal",
+        "M_WpnSteel",
+        "M_WpnYellow",
+        "M_WpnRubber"
+      ],
+      "material_count": 6,
+      "textured_materials": 5,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 15,
+      "images": 15,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.145,
+        0.269,
+        1.78
+      ],
+      "bytes": 398064
+    },
+    {
+      "file": "models/weapons/sniper.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 388,
+      "vertices": 672,
+      "surfaces": 4,
+      "materials": [
+        "M_Gun_Gunmetal",
+        "M_Gun_Painted",
+        "M_Gun_Nylon",
+        "M_Gun_Leather"
+      ],
+      "material_count": 4,
+      "textured_materials": 4,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 12,
+      "images": 12,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        1.008,
+        0.251,
+        0.076
+      ],
+      "bytes": 1335804
+    },
+    {
+      "file": "models/worker.glb",
+      "ok": true,
+      "mesh_instances": 16,
+      "nodes": 70,
+      "triangles": 43534,
+      "vertices": 30619,
+      "surfaces": 18,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Worker",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Worker",
+        "M_Human_Canvas",
+        "M_Human_Camo_Worker",
+        "M_Human_Vest_Worker",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Worker",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "material_count": 18,
+      "textured_materials": 18,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 38,
+      "images": 30,
+      "skins": 1,
+      "skeletons": 1,
+      "skeleton_bones": 53,
+      "skinned_nodes": 16,
+      "skinned_primitives": 18,
+      "animations": [
+        {
+          "name": "aim",
+          "length": 0.167,
+          "channels": 159
+        },
+        {
+          "name": "crouch_idle",
+          "length": 2.933,
+          "channels": 159
+        },
+        {
+          "name": "crouch_walk",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "die",
+          "length": 2.4,
+          "channels": 159
+        },
+        {
+          "name": "hit",
+          "length": 0.333,
+          "channels": 159
+        },
+        {
+          "name": "idle",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "interact",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "reload",
+          "length": 1.667,
+          "channels": 159
+        },
+        {
+          "name": "run",
+          "length": 0.933,
+          "channels": 159
+        },
+        {
+          "name": "shoot",
+          "length": 0.633,
+          "channels": 159
+        },
+        {
+          "name": "sprint",
+          "length": 0.667,
+          "channels": 159
+        },
+        {
+          "name": "walk",
+          "length": 1.333,
+          "channels": 159
+        }
+      ],
+      "aabb_size_m": [
+        1.002,
+        1.714,
+        0.6
+      ],
+      "bytes": 3951680
+    },
+    {
+      "file": "pipeline/SM_SupplyCrate.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 8434,
+      "vertices": 14038,
+      "surfaces": 4,
+      "materials": [
+        "M_SupplyCrate_PBR"
+      ],
+      "material_count": 1,
+      "textured_materials": 1,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 3,
+      "images": 3,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        1.252,
+        1.143,
+        0.79
+      ],
+      "bytes": 3069216
+    },
+    {
+      "file": "pipeline/buildings/SM_field_outpost.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 8531,
+      "vertices": 15284,
+      "surfaces": 37,
+      "materials": [
+        "M_CollisionProxy",
+        "M_BldWoodDark",
+        "M_BldConcrete",
+        "M_BldWood",
+        "M_BldSandbag",
+        "M_BldCamoNet",
+        "M_BldGunmetal",
+        "M_BldLamp",
+        "M_BldOlive",
+        "M_BldYellow",
+        "M_BldRedLight",
+        "M_BldSteel",
+        "M_TeamAccent"
+      ],
+      "material_count": 13,
+      "textured_materials": 9,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 25,
+      "images": 25,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        4.604,
+        5.05,
+        3.503
+      ],
+      "bytes": 1309260
+    },
+    {
+      "file": "pipeline/buildings/SM_helipad.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 10962,
+      "vertices": 16983,
+      "surfaces": 55,
+      "materials": [
+        "M_CollisionProxy",
+        "M_BldConcrete",
+        "M_BldConcreteDark",
+        "M_BldYellow",
+        "M_BldWhite",
+        "M_BldGunmetal",
+        "M_BldGreenLight",
+        "M_BldLamp",
+        "M_BldHazard",
+        "M_BldSteel",
+        "M_BldGlass",
+        "M_BldOlive",
+        "M_TeamAccent",
+        "M_BldRedLight",
+        "M_BldSandbag",
+        "M_BldFlagOrange",
+        "M_BldTan",
+        "M_BldDark",
+        "M_BldWood"
+      ],
+      "material_count": 19,
+      "textured_materials": 12,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 36,
+      "images": 30,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        9.388,
+        4.9,
+        9.685
+      ],
+      "bytes": 1408308
+    },
+    {
+      "file": "pipeline/buildings/SM_medical_tent.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 4458,
+      "vertices": 8768,
+      "surfaces": 37,
+      "materials": [
+        "M_CollisionProxy",
+        "M_BldCanvasWhite",
+        "M_BldSandbag",
+        "M_BldWoodDark",
+        "M_BldRust",
+        "M_BldWhite",
+        "M_BldRed",
+        "M_BldDark",
+        "M_BldCanvasGreen",
+        "M_BldSteel",
+        "M_BldGunmetal",
+        "M_BldWood",
+        "M_BldLamp"
+      ],
+      "material_count": 13,
+      "textured_materials": 10,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 30,
+      "images": 30,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        8.743,
+        3.922,
+        6.349
+      ],
+      "bytes": 992844
+    },
+    {
+      "file": "pipeline/buildings/SM_outpost.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 21242,
+      "vertices": 40411,
+      "surfaces": 55,
+      "materials": [
+        "M_CollisionProxy",
+        "M_BldConcrete",
+        "M_BldHesco",
+        "M_BldGunmetal",
+        "M_BldSteel",
+        "M_TeamAccent",
+        "M_BldHazard",
+        "M_BldYellow",
+        "M_BldGlass",
+        "M_BldOlive",
+        "M_BldSandbag",
+        "M_BldWhite",
+        "M_BldRedLight",
+        "M_BldWood",
+        "M_BldLamp",
+        "M_BldCanvasGreen",
+        "M_BldDark",
+        "M_BldWoodDark",
+        "M_BldRust"
+      ],
+      "material_count": 19,
+      "textured_materials": 13,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 39,
+      "images": 36,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        11.8,
+        8.66,
+        11.8
+      ],
+      "bytes": 2697932
+    },
+    {
+      "file": "pipeline/buildings/SM_research.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 12708,
+      "vertices": 20870,
+      "surfaces": 43,
+      "materials": [
+        "M_CollisionProxy",
+        "M_BldConcrete",
+        "M_BldConcreteDark",
+        "M_BldGlass",
+        "M_BldSteel",
+        "M_BldGunmetal",
+        "M_BldHazard",
+        "M_TeamAccent",
+        "M_BldWhite",
+        "M_BldRedLight",
+        "M_BldOlive",
+        "M_BldTan",
+        "M_BldSandbag",
+        "M_BldWood",
+        "M_BldYellow"
+      ],
+      "material_count": 15,
+      "textured_materials": 11,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 33,
+      "images": 30,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        11.516,
+        10.655,
+        9.19
+      ],
+      "bytes": 1593500
+    },
+    {
+      "file": "pipeline/characters/SM_Human_Soldier_Collision.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 256,
+      "vertices": 544,
+      "surfaces": 1,
+      "materials": [
+        "M_CollisionProxy"
+      ],
+      "material_count": 1,
+      "textured_materials": 0,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 0,
+      "images": 0,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.6,
+        1.72,
+        0.6
+      ],
+      "bytes": 15708
+    },
+    {
+      "file": "pipeline/characters/SM_Human_Soldier_LOD0.glb",
+      "ok": true,
+      "mesh_instances": 16,
+      "nodes": 70,
+      "triangles": 43534,
+      "vertices": 30619,
+      "surfaces": 18,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch",
+        "M_Human_Canvas",
+        "M_Human_Camo",
+        "M_Human_Vest",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "material_count": 18,
+      "textured_materials": 18,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 40,
+      "images": 32,
+      "skins": 1,
+      "skeletons": 1,
+      "skeleton_bones": 53,
+      "skinned_nodes": 16,
+      "skinned_primitives": 18,
+      "animations": [
+        {
+          "name": "aim",
+          "length": 0.167,
+          "channels": 159
+        },
+        {
+          "name": "crouch_idle",
+          "length": 2.933,
+          "channels": 159
+        },
+        {
+          "name": "crouch_walk",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "die",
+          "length": 2.4,
+          "channels": 159
+        },
+        {
+          "name": "hit",
+          "length": 0.333,
+          "channels": 159
+        },
+        {
+          "name": "idle",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "interact",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "reload",
+          "length": 1.667,
+          "channels": 159
+        },
+        {
+          "name": "run",
+          "length": 0.933,
+          "channels": 159
+        },
+        {
+          "name": "shoot",
+          "length": 0.633,
+          "channels": 159
+        },
+        {
+          "name": "sprint",
+          "length": 0.667,
+          "channels": 159
+        },
+        {
+          "name": "walk",
+          "length": 1.333,
+          "channels": 159
+        }
+      ],
+      "aabb_size_m": [
+        1.002,
+        1.714,
+        0.6
+      ],
+      "bytes": 13498852
+    },
+    {
+      "file": "pipeline/characters/SM_Human_Soldier_LOD1.glb",
+      "ok": true,
+      "mesh_instances": 16,
+      "nodes": 70,
+      "triangles": 23064,
+      "vertices": 18789,
+      "surfaces": 18,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch",
+        "M_Human_Canvas",
+        "M_Human_Camo",
+        "M_Human_Vest",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "material_count": 18,
+      "textured_materials": 18,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 40,
+      "images": 32,
+      "skins": 1,
+      "skeletons": 1,
+      "skeleton_bones": 53,
+      "skinned_nodes": 16,
+      "skinned_primitives": 18,
+      "animations": [
+        {
+          "name": "aim",
+          "length": 0.167,
+          "channels": 159
+        },
+        {
+          "name": "crouch_idle",
+          "length": 2.917,
+          "channels": 159
+        },
+        {
+          "name": "crouch_walk",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "die",
+          "length": 2.375,
+          "channels": 159
+        },
+        {
+          "name": "hit",
+          "length": 0.333,
+          "channels": 159
+        },
+        {
+          "name": "idle",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "interact",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "reload",
+          "length": 1.667,
+          "channels": 159
+        },
+        {
+          "name": "run",
+          "length": 0.917,
+          "channels": 159
+        },
+        {
+          "name": "shoot",
+          "length": 0.625,
+          "channels": 159
+        },
+        {
+          "name": "sprint",
+          "length": 0.667,
+          "channels": 159
+        },
+        {
+          "name": "walk",
+          "length": 1.333,
+          "channels": 159
+        }
+      ],
+      "aabb_size_m": [
+        1.002,
+        1.714,
+        0.6
+      ],
+      "bytes": 12692172
+    },
+    {
+      "file": "pipeline/characters/SM_Human_Soldier_LOD2.glb",
+      "ok": true,
+      "mesh_instances": 16,
+      "nodes": 70,
+      "triangles": 10781,
+      "vertices": 9380,
+      "surfaces": 18,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch",
+        "M_Human_Canvas",
+        "M_Human_Camo",
+        "M_Human_Vest",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "material_count": 18,
+      "textured_materials": 18,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 40,
+      "images": 32,
+      "skins": 1,
+      "skeletons": 1,
+      "skeleton_bones": 53,
+      "skinned_nodes": 16,
+      "skinned_primitives": 18,
+      "animations": [
+        {
+          "name": "aim",
+          "length": 0.167,
+          "channels": 159
+        },
+        {
+          "name": "crouch_idle",
+          "length": 2.917,
+          "channels": 159
+        },
+        {
+          "name": "crouch_walk",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "die",
+          "length": 2.375,
+          "channels": 159
+        },
+        {
+          "name": "hit",
+          "length": 0.333,
+          "channels": 159
+        },
+        {
+          "name": "idle",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "interact",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "reload",
+          "length": 1.667,
+          "channels": 159
+        },
+        {
+          "name": "run",
+          "length": 0.917,
+          "channels": 159
+        },
+        {
+          "name": "shoot",
+          "length": 0.625,
+          "channels": 159
+        },
+        {
+          "name": "sprint",
+          "length": 0.667,
+          "channels": 159
+        },
+        {
+          "name": "walk",
+          "length": 1.333,
+          "channels": 159
+        }
+      ],
+      "aabb_size_m": [
+        1.002,
+        1.715,
+        0.6
+      ],
+      "bytes": 12129140
+    },
+    {
+      "file": "pipeline/characters/gunner/SM_Human_Gunner_Collision.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 256,
+      "vertices": 544,
+      "surfaces": 1,
+      "materials": [
+        "M_CollisionProxy"
+      ],
+      "material_count": 1,
+      "textured_materials": 0,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 0,
+      "images": 0,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.6,
+        1.72,
+        0.6
+      ],
+      "bytes": 15708
+    },
+    {
+      "file": "pipeline/characters/gunner/SM_Human_Gunner_LOD0.glb",
+      "ok": true,
+      "mesh_instances": 16,
+      "nodes": 70,
+      "triangles": 43534,
+      "vertices": 30619,
+      "surfaces": 18,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Gunner",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Gunner",
+        "M_Human_Canvas",
+        "M_Human_Camo_Gunner",
+        "M_Human_Vest_Gunner",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Gunner",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "material_count": 18,
+      "textured_materials": 18,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 40,
+      "images": 32,
+      "skins": 1,
+      "skeletons": 1,
+      "skeleton_bones": 53,
+      "skinned_nodes": 16,
+      "skinned_primitives": 18,
+      "animations": [
+        {
+          "name": "aim",
+          "length": 0.167,
+          "channels": 159
+        },
+        {
+          "name": "crouch_idle",
+          "length": 2.933,
+          "channels": 159
+        },
+        {
+          "name": "crouch_walk",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "die",
+          "length": 2.4,
+          "channels": 159
+        },
+        {
+          "name": "hit",
+          "length": 0.333,
+          "channels": 159
+        },
+        {
+          "name": "idle",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "interact",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "reload",
+          "length": 1.667,
+          "channels": 159
+        },
+        {
+          "name": "run",
+          "length": 0.933,
+          "channels": 159
+        },
+        {
+          "name": "shoot",
+          "length": 0.633,
+          "channels": 159
+        },
+        {
+          "name": "sprint",
+          "length": 0.667,
+          "channels": 159
+        },
+        {
+          "name": "walk",
+          "length": 1.333,
+          "channels": 159
+        }
+      ],
+      "aabb_size_m": [
+        1.002,
+        1.714,
+        0.6
+      ],
+      "bytes": 13876956
+    },
+    {
+      "file": "pipeline/characters/gunner/SM_Human_Gunner_LOD1.glb",
+      "ok": true,
+      "mesh_instances": 16,
+      "nodes": 70,
+      "triangles": 23064,
+      "vertices": 18789,
+      "surfaces": 18,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Gunner",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Gunner",
+        "M_Human_Canvas",
+        "M_Human_Camo_Gunner",
+        "M_Human_Vest_Gunner",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Gunner",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "material_count": 18,
+      "textured_materials": 18,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 40,
+      "images": 32,
+      "skins": 1,
+      "skeletons": 1,
+      "skeleton_bones": 53,
+      "skinned_nodes": 16,
+      "skinned_primitives": 18,
+      "animations": [
+        {
+          "name": "aim",
+          "length": 0.167,
+          "channels": 159
+        },
+        {
+          "name": "crouch_idle",
+          "length": 2.917,
+          "channels": 159
+        },
+        {
+          "name": "crouch_walk",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "die",
+          "length": 2.375,
+          "channels": 159
+        },
+        {
+          "name": "hit",
+          "length": 0.333,
+          "channels": 159
+        },
+        {
+          "name": "idle",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "interact",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "reload",
+          "length": 1.667,
+          "channels": 159
+        },
+        {
+          "name": "run",
+          "length": 0.917,
+          "channels": 159
+        },
+        {
+          "name": "shoot",
+          "length": 0.625,
+          "channels": 159
+        },
+        {
+          "name": "sprint",
+          "length": 0.667,
+          "channels": 159
+        },
+        {
+          "name": "walk",
+          "length": 1.333,
+          "channels": 159
+        }
+      ],
+      "aabb_size_m": [
+        1.002,
+        1.714,
+        0.6
+      ],
+      "bytes": 13070280
+    },
+    {
+      "file": "pipeline/characters/gunner/SM_Human_Gunner_LOD2.glb",
+      "ok": true,
+      "mesh_instances": 16,
+      "nodes": 70,
+      "triangles": 10781,
+      "vertices": 9380,
+      "surfaces": 18,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Gunner",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Gunner",
+        "M_Human_Canvas",
+        "M_Human_Camo_Gunner",
+        "M_Human_Vest_Gunner",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Gunner",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "material_count": 18,
+      "textured_materials": 18,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 40,
+      "images": 32,
+      "skins": 1,
+      "skeletons": 1,
+      "skeleton_bones": 53,
+      "skinned_nodes": 16,
+      "skinned_primitives": 18,
+      "animations": [
+        {
+          "name": "aim",
+          "length": 0.167,
+          "channels": 159
+        },
+        {
+          "name": "crouch_idle",
+          "length": 2.917,
+          "channels": 159
+        },
+        {
+          "name": "crouch_walk",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "die",
+          "length": 2.375,
+          "channels": 159
+        },
+        {
+          "name": "hit",
+          "length": 0.333,
+          "channels": 159
+        },
+        {
+          "name": "idle",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "interact",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "reload",
+          "length": 1.667,
+          "channels": 159
+        },
+        {
+          "name": "run",
+          "length": 0.917,
+          "channels": 159
+        },
+        {
+          "name": "shoot",
+          "length": 0.625,
+          "channels": 159
+        },
+        {
+          "name": "sprint",
+          "length": 0.667,
+          "channels": 159
+        },
+        {
+          "name": "walk",
+          "length": 1.333,
+          "channels": 159
+        }
+      ],
+      "aabb_size_m": [
+        1.002,
+        1.715,
+        0.6
+      ],
+      "bytes": 12507252
+    },
+    {
+      "file": "pipeline/characters/medic/SM_Human_Medic_Collision.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 256,
+      "vertices": 544,
+      "surfaces": 1,
+      "materials": [
+        "M_CollisionProxy"
+      ],
+      "material_count": 1,
+      "textured_materials": 0,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 0,
+      "images": 0,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.6,
+        1.72,
+        0.6
+      ],
+      "bytes": 15708
+    },
+    {
+      "file": "pipeline/characters/medic/SM_Human_Medic_LOD0.glb",
+      "ok": true,
+      "mesh_instances": 16,
+      "nodes": 70,
+      "triangles": 43534,
+      "vertices": 30619,
+      "surfaces": 18,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Medic",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Medic",
+        "M_Human_Canvas",
+        "M_Human_Camo_Medic",
+        "M_Human_Vest_Medic",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Medic",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "material_count": 18,
+      "textured_materials": 18,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 40,
+      "images": 32,
+      "skins": 1,
+      "skeletons": 1,
+      "skeleton_bones": 53,
+      "skinned_nodes": 16,
+      "skinned_primitives": 18,
+      "animations": [
+        {
+          "name": "aim",
+          "length": 0.167,
+          "channels": 159
+        },
+        {
+          "name": "crouch_idle",
+          "length": 2.933,
+          "channels": 159
+        },
+        {
+          "name": "crouch_walk",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "die",
+          "length": 2.4,
+          "channels": 159
+        },
+        {
+          "name": "hit",
+          "length": 0.333,
+          "channels": 159
+        },
+        {
+          "name": "idle",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "interact",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "reload",
+          "length": 1.667,
+          "channels": 159
+        },
+        {
+          "name": "run",
+          "length": 0.933,
+          "channels": 159
+        },
+        {
+          "name": "shoot",
+          "length": 0.633,
+          "channels": 159
+        },
+        {
+          "name": "sprint",
+          "length": 0.667,
+          "channels": 159
+        },
+        {
+          "name": "walk",
+          "length": 1.333,
+          "channels": 159
+        }
+      ],
+      "aabb_size_m": [
+        1.002,
+        1.714,
+        0.6
+      ],
+      "bytes": 14077616
+    },
+    {
+      "file": "pipeline/characters/medic/SM_Human_Medic_LOD1.glb",
+      "ok": true,
+      "mesh_instances": 16,
+      "nodes": 70,
+      "triangles": 23064,
+      "vertices": 18789,
+      "surfaces": 18,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Medic",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Medic",
+        "M_Human_Canvas",
+        "M_Human_Camo_Medic",
+        "M_Human_Vest_Medic",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Medic",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "material_count": 18,
+      "textured_materials": 18,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 40,
+      "images": 32,
+      "skins": 1,
+      "skeletons": 1,
+      "skeleton_bones": 53,
+      "skinned_nodes": 16,
+      "skinned_primitives": 18,
+      "animations": [
+        {
+          "name": "aim",
+          "length": 0.167,
+          "channels": 159
+        },
+        {
+          "name": "crouch_idle",
+          "length": 2.917,
+          "channels": 159
+        },
+        {
+          "name": "crouch_walk",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "die",
+          "length": 2.375,
+          "channels": 159
+        },
+        {
+          "name": "hit",
+          "length": 0.333,
+          "channels": 159
+        },
+        {
+          "name": "idle",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "interact",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "reload",
+          "length": 1.667,
+          "channels": 159
+        },
+        {
+          "name": "run",
+          "length": 0.917,
+          "channels": 159
+        },
+        {
+          "name": "shoot",
+          "length": 0.625,
+          "channels": 159
+        },
+        {
+          "name": "sprint",
+          "length": 0.667,
+          "channels": 159
+        },
+        {
+          "name": "walk",
+          "length": 1.333,
+          "channels": 159
+        }
+      ],
+      "aabb_size_m": [
+        1.002,
+        1.714,
+        0.6
+      ],
+      "bytes": 13270940
+    },
+    {
+      "file": "pipeline/characters/medic/SM_Human_Medic_LOD2.glb",
+      "ok": true,
+      "mesh_instances": 16,
+      "nodes": 70,
+      "triangles": 10781,
+      "vertices": 9380,
+      "surfaces": 18,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Medic",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Medic",
+        "M_Human_Canvas",
+        "M_Human_Camo_Medic",
+        "M_Human_Vest_Medic",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Medic",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "material_count": 18,
+      "textured_materials": 18,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 40,
+      "images": 32,
+      "skins": 1,
+      "skeletons": 1,
+      "skeleton_bones": 53,
+      "skinned_nodes": 16,
+      "skinned_primitives": 18,
+      "animations": [
+        {
+          "name": "aim",
+          "length": 0.167,
+          "channels": 159
+        },
+        {
+          "name": "crouch_idle",
+          "length": 2.917,
+          "channels": 159
+        },
+        {
+          "name": "crouch_walk",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "die",
+          "length": 2.375,
+          "channels": 159
+        },
+        {
+          "name": "hit",
+          "length": 0.333,
+          "channels": 159
+        },
+        {
+          "name": "idle",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "interact",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "reload",
+          "length": 1.667,
+          "channels": 159
+        },
+        {
+          "name": "run",
+          "length": 0.917,
+          "channels": 159
+        },
+        {
+          "name": "shoot",
+          "length": 0.625,
+          "channels": 159
+        },
+        {
+          "name": "sprint",
+          "length": 0.667,
+          "channels": 159
+        },
+        {
+          "name": "walk",
+          "length": 1.333,
+          "channels": 159
+        }
+      ],
+      "aabb_size_m": [
+        1.002,
+        1.715,
+        0.6
+      ],
+      "bytes": 12707912
+    },
+    {
+      "file": "pipeline/characters/recon/SM_Human_Recon_Collision.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 256,
+      "vertices": 544,
+      "surfaces": 1,
+      "materials": [
+        "M_CollisionProxy"
+      ],
+      "material_count": 1,
+      "textured_materials": 0,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 0,
+      "images": 0,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.6,
+        1.72,
+        0.6
+      ],
+      "bytes": 15708
+    },
+    {
+      "file": "pipeline/characters/recon/SM_Human_Recon_LOD0.glb",
+      "ok": true,
+      "mesh_instances": 16,
+      "nodes": 70,
+      "triangles": 43534,
+      "vertices": 30619,
+      "surfaces": 18,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Recon",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Recon",
+        "M_Human_Canvas",
+        "M_Human_Camo_Recon",
+        "M_Human_Vest_Recon",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Recon",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "material_count": 18,
+      "textured_materials": 18,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 40,
+      "images": 32,
+      "skins": 1,
+      "skeletons": 1,
+      "skeleton_bones": 53,
+      "skinned_nodes": 16,
+      "skinned_primitives": 18,
+      "animations": [
+        {
+          "name": "aim",
+          "length": 0.167,
+          "channels": 159
+        },
+        {
+          "name": "crouch_idle",
+          "length": 2.933,
+          "channels": 159
+        },
+        {
+          "name": "crouch_walk",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "die",
+          "length": 2.4,
+          "channels": 159
+        },
+        {
+          "name": "hit",
+          "length": 0.333,
+          "channels": 159
+        },
+        {
+          "name": "idle",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "interact",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "reload",
+          "length": 1.667,
+          "channels": 159
+        },
+        {
+          "name": "run",
+          "length": 0.933,
+          "channels": 159
+        },
+        {
+          "name": "shoot",
+          "length": 0.633,
+          "channels": 159
+        },
+        {
+          "name": "sprint",
+          "length": 0.667,
+          "channels": 159
+        },
+        {
+          "name": "walk",
+          "length": 1.333,
+          "channels": 159
+        }
+      ],
+      "aabb_size_m": [
+        1.002,
+        1.714,
+        0.6
+      ],
+      "bytes": 14162468
+    },
+    {
+      "file": "pipeline/characters/recon/SM_Human_Recon_LOD1.glb",
+      "ok": true,
+      "mesh_instances": 16,
+      "nodes": 70,
+      "triangles": 23064,
+      "vertices": 18789,
+      "surfaces": 18,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Recon",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Recon",
+        "M_Human_Canvas",
+        "M_Human_Camo_Recon",
+        "M_Human_Vest_Recon",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Recon",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "material_count": 18,
+      "textured_materials": 18,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 40,
+      "images": 32,
+      "skins": 1,
+      "skeletons": 1,
+      "skeleton_bones": 53,
+      "skinned_nodes": 16,
+      "skinned_primitives": 18,
+      "animations": [
+        {
+          "name": "aim",
+          "length": 0.167,
+          "channels": 159
+        },
+        {
+          "name": "crouch_idle",
+          "length": 2.917,
+          "channels": 159
+        },
+        {
+          "name": "crouch_walk",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "die",
+          "length": 2.375,
+          "channels": 159
+        },
+        {
+          "name": "hit",
+          "length": 0.333,
+          "channels": 159
+        },
+        {
+          "name": "idle",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "interact",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "reload",
+          "length": 1.667,
+          "channels": 159
+        },
+        {
+          "name": "run",
+          "length": 0.917,
+          "channels": 159
+        },
+        {
+          "name": "shoot",
+          "length": 0.625,
+          "channels": 159
+        },
+        {
+          "name": "sprint",
+          "length": 0.667,
+          "channels": 159
+        },
+        {
+          "name": "walk",
+          "length": 1.333,
+          "channels": 159
+        }
+      ],
+      "aabb_size_m": [
+        1.002,
+        1.714,
+        0.6
+      ],
+      "bytes": 13355792
+    },
+    {
+      "file": "pipeline/characters/recon/SM_Human_Recon_LOD2.glb",
+      "ok": true,
+      "mesh_instances": 16,
+      "nodes": 70,
+      "triangles": 10781,
+      "vertices": 9380,
+      "surfaces": 18,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Recon",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Recon",
+        "M_Human_Canvas",
+        "M_Human_Camo_Recon",
+        "M_Human_Vest_Recon",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Recon",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "material_count": 18,
+      "textured_materials": 18,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 40,
+      "images": 32,
+      "skins": 1,
+      "skeletons": 1,
+      "skeleton_bones": 53,
+      "skinned_nodes": 16,
+      "skinned_primitives": 18,
+      "animations": [
+        {
+          "name": "aim",
+          "length": 0.167,
+          "channels": 159
+        },
+        {
+          "name": "crouch_idle",
+          "length": 2.917,
+          "channels": 159
+        },
+        {
+          "name": "crouch_walk",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "die",
+          "length": 2.375,
+          "channels": 159
+        },
+        {
+          "name": "hit",
+          "length": 0.333,
+          "channels": 159
+        },
+        {
+          "name": "idle",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "interact",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "reload",
+          "length": 1.667,
+          "channels": 159
+        },
+        {
+          "name": "run",
+          "length": 0.917,
+          "channels": 159
+        },
+        {
+          "name": "shoot",
+          "length": 0.625,
+          "channels": 159
+        },
+        {
+          "name": "sprint",
+          "length": 0.667,
+          "channels": 159
+        },
+        {
+          "name": "walk",
+          "length": 1.333,
+          "channels": 159
+        }
+      ],
+      "aabb_size_m": [
+        1.002,
+        1.715,
+        0.6
+      ],
+      "bytes": 12792764
+    },
+    {
+      "file": "pipeline/characters/sniper/SM_Human_Sniper_Collision.glb",
+      "ok": true,
+      "mesh_instances": 1,
+      "nodes": 1,
+      "triangles": 256,
+      "vertices": 544,
+      "surfaces": 1,
+      "materials": [
+        "M_CollisionProxy"
+      ],
+      "material_count": 1,
+      "textured_materials": 0,
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "textures": 0,
+      "images": 0,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.6,
+        1.72,
+        0.6
+      ],
+      "bytes": 15708
+    },
+    {
+      "file": "pipeline/characters/sniper/SM_Human_Sniper_LOD0.glb",
+      "ok": true,
+      "mesh_instances": 16,
+      "nodes": 70,
+      "triangles": 43534,
+      "vertices": 30619,
+      "surfaces": 18,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Sniper",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Sniper",
+        "M_Human_Canvas",
+        "M_Human_Camo_Sniper",
+        "M_Human_Vest_Sniper",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Sniper",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "material_count": 18,
+      "textured_materials": 18,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 40,
+      "images": 32,
+      "skins": 1,
+      "skeletons": 1,
+      "skeleton_bones": 53,
+      "skinned_nodes": 16,
+      "skinned_primitives": 18,
+      "animations": [
+        {
+          "name": "aim",
+          "length": 0.167,
+          "channels": 159
+        },
+        {
+          "name": "crouch_idle",
+          "length": 2.933,
+          "channels": 159
+        },
+        {
+          "name": "crouch_walk",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "die",
+          "length": 2.4,
+          "channels": 159
+        },
+        {
+          "name": "hit",
+          "length": 0.333,
+          "channels": 159
+        },
+        {
+          "name": "idle",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "interact",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "reload",
+          "length": 1.667,
+          "channels": 159
+        },
+        {
+          "name": "run",
+          "length": 0.933,
+          "channels": 159
+        },
+        {
+          "name": "shoot",
+          "length": 0.633,
+          "channels": 159
+        },
+        {
+          "name": "sprint",
+          "length": 0.667,
+          "channels": 159
+        },
+        {
+          "name": "walk",
+          "length": 1.333,
+          "channels": 159
+        }
+      ],
+      "aabb_size_m": [
+        1.002,
+        1.714,
+        0.6
+      ],
+      "bytes": 13747720
+    },
+    {
+      "file": "pipeline/characters/sniper/SM_Human_Sniper_LOD1.glb",
+      "ok": true,
+      "mesh_instances": 16,
+      "nodes": 70,
+      "triangles": 23064,
+      "vertices": 18789,
+      "surfaces": 18,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Sniper",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Sniper",
+        "M_Human_Canvas",
+        "M_Human_Camo_Sniper",
+        "M_Human_Vest_Sniper",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Sniper",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "material_count": 18,
+      "textured_materials": 18,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 40,
+      "images": 32,
+      "skins": 1,
+      "skeletons": 1,
+      "skeleton_bones": 53,
+      "skinned_nodes": 16,
+      "skinned_primitives": 18,
+      "animations": [
+        {
+          "name": "aim",
+          "length": 0.167,
+          "channels": 159
+        },
+        {
+          "name": "crouch_idle",
+          "length": 2.917,
+          "channels": 159
+        },
+        {
+          "name": "crouch_walk",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "die",
+          "length": 2.375,
+          "channels": 159
+        },
+        {
+          "name": "hit",
+          "length": 0.333,
+          "channels": 159
+        },
+        {
+          "name": "idle",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "interact",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "reload",
+          "length": 1.667,
+          "channels": 159
+        },
+        {
+          "name": "run",
+          "length": 0.917,
+          "channels": 159
+        },
+        {
+          "name": "shoot",
+          "length": 0.625,
+          "channels": 159
+        },
+        {
+          "name": "sprint",
+          "length": 0.667,
+          "channels": 159
+        },
+        {
+          "name": "walk",
+          "length": 1.333,
+          "channels": 159
+        }
+      ],
+      "aabb_size_m": [
+        1.002,
+        1.714,
+        0.6
+      ],
+      "bytes": 12941040
+    },
+    {
+      "file": "pipeline/characters/sniper/SM_Human_Sniper_LOD2.glb",
+      "ok": true,
+      "mesh_instances": 16,
+      "nodes": 70,
+      "triangles": 10781,
+      "vertices": 9380,
+      "surfaces": 18,
+      "materials": [
+        "M_Human_Cloth",
+        "M_Human_Helmet_Sniper",
+        "M_Human_Leather",
+        "M_Human_Metal",
+        "M_Human_Nylon",
+        "M_Human_Patch_Sniper",
+        "M_Human_Canvas",
+        "M_Human_Camo_Sniper",
+        "M_Human_Vest_Sniper",
+        "M_Human_Skin",
+        "M_Human_Lips",
+        "M_Human_Ears",
+        "M_Human_Brow",
+        "M_Human_Lashes",
+        "M_Human_Eye",
+        "M_Human_Worksuit_Sniper",
+        "M_Human_Boots",
+        "M_Human_Hair"
+      ],
+      "material_count": 18,
+      "textured_materials": 18,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 40,
+      "images": 32,
+      "skins": 1,
+      "skeletons": 1,
+      "skeleton_bones": 53,
+      "skinned_nodes": 16,
+      "skinned_primitives": 18,
+      "animations": [
+        {
+          "name": "aim",
+          "length": 0.167,
+          "channels": 159
+        },
+        {
+          "name": "crouch_idle",
+          "length": 2.917,
+          "channels": 159
+        },
+        {
+          "name": "crouch_walk",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "die",
+          "length": 2.375,
+          "channels": 159
+        },
+        {
+          "name": "hit",
+          "length": 0.333,
+          "channels": 159
+        },
+        {
+          "name": "idle",
+          "length": 2.5,
+          "channels": 159
+        },
+        {
+          "name": "interact",
+          "length": 2.0,
+          "channels": 159
+        },
+        {
+          "name": "reload",
+          "length": 1.667,
+          "channels": 159
+        },
+        {
+          "name": "run",
+          "length": 0.917,
+          "channels": 159
+        },
+        {
+          "name": "shoot",
+          "length": 0.625,
+          "channels": 159
+        },
+        {
+          "name": "sprint",
+          "length": 0.667,
+          "channels": 159
+        },
+        {
+          "name": "walk",
+          "length": 1.333,
+          "channels": 159
+        }
+      ],
+      "aabb_size_m": [
+        1.002,
+        1.715,
+        0.6
+      ],
+      "bytes": 12378012
+    },
+    {
+      "file": "pipeline/fortifications/SM_barbed_wire.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 7012,
+      "vertices": 10372,
+      "surfaces": 13,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FortWood",
+        "M_FortWoodDark",
+        "M_FortRust",
+        "M_FortGunmetal"
+      ],
+      "material_count": 5,
+      "textured_materials": 4,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 12,
+      "images": 12,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        3.165,
+        1.463,
+        0.766
+      ],
+      "bytes": 707276
+    },
+    {
+      "file": "pipeline/fortifications/SM_bunker.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 2905,
+      "vertices": 4811,
+      "surfaces": 34,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FortEarth",
+        "M_DarkVoid",
+        "M_FortWoodDark",
+        "M_FortWood",
+        "M_Sandbag",
+        "M_FortSteel",
+        "M_FortHazard",
+        "M_FortGunmetal",
+        "M_FortYellow",
+        "M_CamoNet",
+        "M_FortOlive"
+      ],
+      "material_count": 12,
+      "textured_materials": 10,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND",
+        "OPAQUE"
+      ],
+      "textures": 28,
+      "images": 28,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        4.913,
+        3.91,
+        3.93
+      ],
+      "bytes": 838904
+    },
+    {
+      "file": "pipeline/fortifications/SM_camo_net.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 3022,
+      "vertices": 2744,
+      "surfaces": 16,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FortWood",
+        "M_FortWoodDark",
+        "M_Sandbag",
+        "M_FortRust",
+        "M_CamoNet"
+      ],
+      "material_count": 6,
+      "textured_materials": 5,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 13,
+      "images": 13,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        5.06,
+        2.125,
+        3.656
+      ],
+      "bytes": 504820
+    },
+    {
+      "file": "pipeline/fortifications/SM_concrete_bunker.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 3929,
+      "vertices": 7383,
+      "surfaces": 28,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FortConcrete",
+        "M_FortConcreteDark",
+        "M_DarkVoid",
+        "M_FortSteel",
+        "M_FortHazard",
+        "M_FortGunmetal",
+        "M_FortYellow",
+        "M_Sandbag",
+        "M_FortOlive"
+      ],
+      "material_count": 10,
+      "textured_materials": 8,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 24,
+      "images": 21,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        5.285,
+        4.63,
+        5.271
+      ],
+      "bytes": 739780
+    },
+    {
+      "file": "pipeline/fortifications/SM_concrete_wall.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 1708,
+      "vertices": 2936,
+      "surfaces": 16,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FortConcrete",
+        "M_FortConcreteDark",
+        "M_DarkVoid",
+        "M_FortRust",
+        "M_FortHazard"
+      ],
+      "material_count": 6,
+      "textured_materials": 4,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 12,
+      "images": 9,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        4.28,
+        2.661,
+        0.64
+      ],
+      "bytes": 306352
+    },
+    {
+      "file": "pipeline/fortifications/SM_landmine.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 6368,
+      "vertices": 9072,
+      "surfaces": 13,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FortOlive",
+        "M_FortYellow",
+        "M_FortGunmetal",
+        "M_FortRust"
+      ],
+      "material_count": 5,
+      "textured_materials": 4,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 12,
+      "images": 12,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        1.108,
+        0.35,
+        0.381
+      ],
+      "bytes": 665268
+    },
+    {
+      "file": "pipeline/fortifications/SM_mg_nest.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 5836,
+      "vertices": 11488,
+      "surfaces": 22,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FortWood",
+        "M_FortWoodDark",
+        "M_Sandbag",
+        "M_FortGunmetal",
+        "M_FortOlive",
+        "M_FortYellow",
+        "M_DarkVoid"
+      ],
+      "material_count": 8,
+      "textured_materials": 6,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 18,
+      "images": 18,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        2.949,
+        1.23,
+        2.988
+      ],
+      "bytes": 894272
+    },
+    {
+      "file": "pipeline/fortifications/SM_tank_trench.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 7864,
+      "vertices": 16228,
+      "surfaces": 16,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FortEarth",
+        "M_FortWood",
+        "M_FortWoodDark",
+        "M_Sandbag",
+        "M_FortGunmetal"
+      ],
+      "material_count": 6,
+      "textured_materials": 5,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 15,
+      "images": 15,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        6.522,
+        1.92,
+        3.8
+      ],
+      "bytes": 1050792
+    },
+    {
+      "file": "pipeline/fx_support/SM_Fx_AirstrikeBeacon.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 3342,
+      "vertices": 4434,
+      "surfaces": 19,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FxHazard",
+        "M_FxOlive",
+        "M_FxSteel",
+        "M_FxYellow",
+        "M_FxRedGlow",
+        "M_FxRedSmoke"
+      ],
+      "material_count": 7,
+      "textured_materials": 5,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 13,
+      "images": 13,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        1.536,
+        2.374,
+        1.478
+      ],
+      "bytes": 1697968
+    },
+    {
+      "file": "pipeline/fx_support/SM_Fx_ExplosionHD.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 1392,
+      "vertices": 2967,
+      "surfaces": 19,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FxShockwave",
+        "M_FxScorch",
+        "M_FxFlare",
+        "M_FxSmokeDark",
+        "M_FxDebris",
+        "M_FxRedGlow"
+      ],
+      "material_count": 7,
+      "textured_materials": 4,
+      "alpha_modes": [
+        "OPAQUE",
+        "BLEND",
+        "BLEND",
+        "BLEND",
+        "BLEND",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 7,
+      "images": 6,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        3.623,
+        3.175,
+        3.745
+      ],
+      "bytes": 892808
+    },
+    {
+      "file": "pipeline/fx_support/SM_Fx_ShockwaveRing.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 516,
+      "vertices": 1215,
+      "surfaces": 13,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FxShockwave",
+        "M_FxScorch",
+        "M_FxDust",
+        "M_FxDebris"
+      ],
+      "material_count": 5,
+      "textured_materials": 3,
+      "alpha_modes": [
+        "OPAQUE",
+        "BLEND",
+        "BLEND",
+        "BLEND",
+        "OPAQUE"
+      ],
+      "textures": 5,
+      "images": 5,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        3.4,
+        1.292,
+        3.4
+      ],
+      "bytes": 705740
+    },
+    {
+      "file": "pipeline/fx_support/SM_Fx_SmokeScreen.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 2280,
+      "vertices": 3168,
+      "surfaces": 10,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FxOlive",
+        "M_FxYellow",
+        "M_FxSmokeCard"
+      ],
+      "material_count": 4,
+      "textured_materials": 3,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "BLEND"
+      ],
+      "textures": 7,
+      "images": 7,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        4.792,
+        2.404,
+        1.836
+      ],
+      "bytes": 1011880
+    },
+    {
+      "file": "pipeline/vehicles/SM_Vehicle_Howitzer_D30.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 14065,
+      "vertices": 39457,
+      "surfaces": 4,
+      "materials": [
+        "M_CollisionProxy",
+        "Material_4800"
+      ],
+      "material_count": 2,
+      "textured_materials": 1,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 1,
+      "images": 1,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        4.884,
+        1.597,
+        5.409
+      ],
+      "bytes": 2792016
+    },
+    {
+      "file": "pipeline/vehicles/SM_Vehicle_MLRS_HIMARS.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 40163,
+      "vertices": 69324,
+      "surfaces": 10,
+      "materials": [
+        "M_CollisionProxy",
+        "LMTV_1.002",
+        "Wheel.010",
+        "Himars"
+      ],
+      "material_count": 4,
+      "textured_materials": 3,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 9,
+      "images": 9,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        2.58,
+        2.518,
+        7.001
+      ],
+      "bytes": 11473964
+    },
+    {
+      "file": "pipeline/vehicles/SM_Vehicle_SPAAG_Pantsir.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 53940,
+      "vertices": 118298,
+      "surfaces": 13,
+      "materials": [
+        "M_CollisionProxy",
+        "Int.008",
+        "Pantsir",
+        "Wheel.014",
+        "Vitre.062"
+      ],
+      "material_count": 5,
+      "textured_materials": 4,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 12,
+      "images": 12,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        2.429,
+        4.204,
+        8.0
+      ],
+      "bytes": 13851368
+    },
+    {
+      "file": "pipeline/vehicles/SM_ammo_truck.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 16411,
+      "vertices": 27892,
+      "surfaces": 40,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehGunmetal",
+        "M_VehTan",
+        "M_VehGlass",
+        "M_TeamAccent",
+        "M_VehSteel",
+        "M_VehLamp",
+        "M_VehAmber",
+        "M_VehOlive",
+        "M_VehHazard",
+        "M_VehCamoWoodland",
+        "M_VehYellow",
+        "M_VehCanvas",
+        "M_VehRubber"
+      ],
+      "material_count": 14,
+      "textured_materials": 8,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 24,
+      "images": 24,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        2.95,
+        4.002,
+        8.182
+      ],
+      "bytes": 1867800
+    },
+    {
+      "file": "pipeline/vehicles/SM_apc_stryker.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 15098,
+      "vertices": 23526,
+      "surfaces": 22,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehTan",
+        "M_VehRubber",
+        "M_VehGunmetal",
+        "M_VehGlass",
+        "M_VehLamp",
+        "M_VehOlive",
+        "M_TeamAccent"
+      ],
+      "material_count": 8,
+      "textured_materials": 3,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 9,
+      "images": 9,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        3.06,
+        3.903,
+        7.17
+      ],
+      "bytes": 1365656
+    },
+    {
+      "file": "pipeline/vehicles/SM_attack_heli.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 17755,
+      "vertices": 27467,
+      "surfaces": 22,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehCamoDark",
+        "M_VehGlass",
+        "M_VehGunmetal",
+        "M_VehDarkVoid",
+        "M_VehOlive",
+        "M_VehRubber",
+        "M_TeamAccent"
+      ],
+      "material_count": 8,
+      "textured_materials": 3,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 9,
+      "images": 9,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        13.65,
+        4.889,
+        16.639
+      ],
+      "bytes": 1559772
+    },
+    {
+      "file": "pipeline/vehicles/SM_excavator.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 20092,
+      "vertices": 32844,
+      "surfaces": 25,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehGunmetal",
+        "M_VehRubber",
+        "M_VehYellow",
+        "M_VehHazard",
+        "M_VehGlass",
+        "M_VehSteel",
+        "M_VehLamp",
+        "M_TeamAccent"
+      ],
+      "material_count": 9,
+      "textured_materials": 4,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 12,
+      "images": 12,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        2.6,
+        4.048,
+        8.139
+      ],
+      "bytes": 1915192
+    },
+    {
+      "file": "pipeline/vehicles/SM_ifv_bradley.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 22347,
+      "vertices": 33809,
+      "surfaces": 25,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehGunmetal",
+        "M_VehCamoDesert",
+        "M_VehRubber",
+        "M_VehGlass",
+        "M_VehSteel",
+        "M_VehDarkVoid",
+        "M_VehLamp",
+        "M_TeamAccent"
+      ],
+      "material_count": 9,
+      "textured_materials": 3,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 9,
+      "images": 9,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        3.47,
+        4.102,
+        6.675
+      ],
+      "bytes": 1877244
+    },
+    {
+      "file": "pipeline/vehicles/SM_laser_aa.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 23855,
+      "vertices": 36422,
+      "surfaces": 40,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehGunmetal",
+        "M_VehGray",
+        "M_VehGlass",
+        "M_TeamAccent",
+        "M_VehSteel",
+        "M_VehLamp",
+        "M_VehAmber",
+        "M_VehHazard",
+        "M_VehRubber",
+        "M_VehOlive",
+        "M_VehLaserLens",
+        "M_VehLaserCore",
+        "M_VehWhite"
+      ],
+      "material_count": 14,
+      "textured_materials": 6,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 18,
+      "images": 18,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        3.0,
+        3.602,
+        7.568
+      ],
+      "bytes": 2197000
+    },
+    {
+      "file": "pipeline/vehicles/SM_mbt_leopard.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 30579,
+      "vertices": 46067,
+      "surfaces": 25,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehGunmetal",
+        "M_VehCamoWoodland",
+        "M_VehRubber",
+        "M_VehLamp",
+        "M_VehOlive",
+        "M_VehDarkVoid",
+        "M_VehGlass",
+        "M_TeamAccent"
+      ],
+      "material_count": 9,
+      "textured_materials": 3,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 9,
+      "images": 9,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        3.81,
+        4.253,
+        10.112
+      ],
+      "bytes": 2526608
+    },
+    {
+      "file": "pipeline/vehicles/SM_spaag_gepard.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 28216,
+      "vertices": 41799,
+      "surfaces": 28,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehGunmetal",
+        "M_VehCamoWoodland",
+        "M_VehRubber",
+        "M_VehSteel",
+        "M_VehDarkVoid",
+        "M_VehWhite",
+        "M_VehGlass",
+        "M_TeamAccent",
+        "M_VehLamp"
+      ],
+      "material_count": 10,
+      "textured_materials": 4,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 12,
+      "images": 12,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        3.68,
+        3.902,
+        7.29
+      ],
+      "bytes": 2344424
+    },
+    {
+      "file": "pipeline/vehicles/SM_supply_truck.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 16758,
+      "vertices": 27127,
+      "surfaces": 31,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehGunmetal",
+        "M_VehOlive",
+        "M_VehGlass",
+        "M_TeamAccent",
+        "M_VehSteel",
+        "M_VehLamp",
+        "M_VehAmber",
+        "M_VehCanvas",
+        "M_VehRubber",
+        "M_VehCamoWoodland"
+      ],
+      "material_count": 11,
+      "textured_materials": 5,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 15,
+      "images": 15,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        2.95,
+        4.102,
+        7.319
+      ],
+      "bytes": 1643180
+    },
+    {
+      "file": "pipeline/vehicles/SM_utility_heli.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 8682,
+      "vertices": 14540,
+      "surfaces": 19,
+      "materials": [
+        "M_CollisionProxy",
+        "M_VehOlive",
+        "M_VehGlass",
+        "M_VehGunmetal",
+        "M_VehDarkVoid",
+        "M_VehRubber",
+        "M_TeamAccent"
+      ],
+      "material_count": 7,
+      "textured_materials": 2,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 6,
+      "images": 6,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        13.9,
+        4.917,
+        15.356
+      ],
+      "bytes": 844928
+    },
+    {
+      "file": "pipeline/weapons/SM_Weapon_ATGM.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 4679,
+      "vertices": 7341,
+      "surfaces": 22,
+      "materials": [
+        "M_CollisionProxy",
+        "M_WpnOlive",
+        "M_WpnRubber",
+        "M_WpnYellow",
+        "M_WpnSteel",
+        "M_WpnGlass",
+        "M_WpnGunmetal",
+        "M_WpnWhite"
+      ],
+      "material_count": 8,
+      "textured_materials": 5,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 15,
+      "images": 15,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.209,
+        0.636,
+        1.537
+      ],
+      "bytes": 616288
+    },
+    {
+      "file": "pipeline/weapons/SM_Weapon_Grenade.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 2369,
+      "vertices": 2919,
+      "surfaces": 16,
+      "materials": [
+        "M_CollisionProxy",
+        "M_WpnOlive",
+        "M_WpnDark",
+        "M_WpnGunmetal",
+        "M_WpnSteel",
+        "M_WpnYellow"
+      ],
+      "material_count": 6,
+      "textured_materials": 4,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 12,
+      "images": 12,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.094,
+        0.165,
+        0.108
+      ],
+      "bytes": 332952
+    },
+    {
+      "file": "pipeline/weapons/SM_Weapon_MG.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 4942,
+      "vertices": 8690,
+      "surfaces": 16,
+      "materials": [
+        "M_CollisionProxy",
+        "M_WpnGunmetal",
+        "M_WpnOlive",
+        "M_WpnDark",
+        "M_WpnRubber",
+        "M_WpnBrass"
+      ],
+      "material_count": 6,
+      "textured_materials": 2,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 6,
+      "images": 6,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.61,
+        0.432,
+        1.775
+      ],
+      "bytes": 539240
+    },
+    {
+      "file": "pipeline/weapons/SM_Weapon_Mortar.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 6199,
+      "vertices": 9657,
+      "surfaces": 19,
+      "materials": [
+        "M_CollisionProxy",
+        "M_WpnGunmetal",
+        "M_WpnOlive",
+        "M_WpnGlass",
+        "M_WpnRubber",
+        "M_WpnYellow",
+        "M_WpnWood"
+      ],
+      "material_count": 7,
+      "textured_materials": 4,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 12,
+      "images": 12,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        1.216,
+        1.445,
+        0.903
+      ],
+      "bytes": 693868
+    },
+    {
+      "file": "pipeline/weapons/SM_Weapon_RPG.glb",
+      "ok": true,
+      "mesh_instances": 4,
+      "nodes": 4,
+      "triangles": 4562,
+      "vertices": 6757,
+      "surfaces": 19,
+      "materials": [
+        "M_CollisionProxy",
+        "M_WpnOlive",
+        "M_WpnWoodLight",
+        "M_WpnGunmetal",
+        "M_WpnSteel",
+        "M_WpnYellow",
+        "M_WpnRubber"
+      ],
+      "material_count": 7,
+      "textured_materials": 5,
+      "alpha_modes": [
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE",
+        "OPAQUE"
+      ],
+      "textures": 15,
+      "images": 15,
+      "skins": 0,
+      "skeletons": 0,
+      "skeleton_bones": 0,
+      "skinned_nodes": 0,
+      "skinned_primitives": 0,
+      "animations": [],
+      "aabb_size_m": [
+        0.147,
+        0.269,
+        1.781
+      ],
+      "bytes": 573564
+    }
+  ]
+}

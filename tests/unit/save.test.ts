@@ -1,7 +1,7 @@
 // 单元测试：存档往返（序列化 -> 反序列化 -> 状态一致）。
 import { describe, it, expect } from 'vitest';
 import { World, spawnEntity, spawnResource } from '../../src/renderer/game/core/World';
-import { serialize, deserialize } from '../../src/renderer/game/save/SnapshotSerializer';
+import { serialize, deserialize, parseSnapshot } from '../../src/renderer/game/save/SnapshotSerializer';
 import { EntityKind, Team, ResourceKind } from '../../src/renderer/game/core/Types';
 import type { UnitDef } from '../../src/renderer/game/data/DataTypes';
 
@@ -21,8 +21,16 @@ describe('存档往返', () => {
     w.transform.px[id] = 30; w.health.hp[id] = 55;
     w.resource.amount[r] = 123;
     w.player.crystal = 777;
+    // 生产队列与英雄弹药/换弹计时也要往返一致。
+    w.production.queueLen[id] = 2;
+    w.production.queue[id * 8] = EntityKind.Soldier;
+    w.production.queue[id * 8 + 1] = EntityKind.Worker;
+    w.production.timer[id] = 1.25;
+    w.hero.ammo[id] = 7; w.hero.reloadTimer[id] = 0.5; w.hero.skillQ[id] = 3;
     const snap = serialize(w, 12.34, 56);
     const json = JSON.parse(JSON.stringify(snap));
+    // 读档校验管道应接受自产快照。
+    expect(parseSnapshot(JSON.stringify(snap))).not.toBeNull();
 
     const w2 = new World();
     w2.unitDefs = [fakeDef];
@@ -32,6 +40,13 @@ describe('存档往返', () => {
     expect(w2.health.hp[id]).toBeCloseTo(55, 3);
     expect(w2.resource.amount[r]).toBeCloseTo(123, 3);
     expect(w2.player.crystal).toBe(777);
+    expect(w2.production.queueLen[id]).toBe(2);
+    expect(w2.production.queue[id * 8]).toBe(EntityKind.Soldier);
+    expect(w2.production.queue[id * 8 + 1]).toBe(EntityKind.Worker);
+    expect(w2.production.timer[id]).toBeCloseTo(1.25, 5);
+    expect(w2.hero.ammo[id]).toBe(7);
+    expect(w2.hero.reloadTimer[id]).toBeCloseTo(0.5, 5);
+    expect(w2.hero.skillQ[id]).toBeCloseTo(3, 5);
     expect(w2.rng.getState()).toEqual(snap.seed);
   });
 

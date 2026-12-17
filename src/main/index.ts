@@ -1,7 +1,7 @@
 // Electron 主进程：BrowserWindow（1600x900，最小 1280x720）、菜单、全屏 F11、单实例锁、安全配置。
 import { app, BrowserWindow, Menu, ipcMain, shell } from 'electron';
 import { join, resolve } from 'node:path';
-import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync, unlinkSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync, unlinkSync, appendFileSync } from 'node:fs';
 
 const isDev = !!process.env['VITE_DEV_SERVER_URL'];
 // 测试环境可通过 RTS_USER_DATA 把 userData 指向可写目录（避免受限环境下 AppData 权限问题）。
@@ -9,12 +9,16 @@ const userDataOverride = process.env['RTS_USER_DATA'];
 if (userDataOverride) app.setPath('userData', userDataOverride);
 const userData = app.getPath('userData');
 const savesDir = join(userData, 'saves');
+const logsDir = join(userData, 'logs');
+const logPath = join(logsDir, 'renderer.log');
 const settingsPath = join(userData, 'settings.json');
 const SAVE_NAME_RE = /^[A-Za-z0-9_-]{1,64}$/;
 
 // 目录创建失败不应阻止应用启动（只读环境下退化为内存存档）。
 try { if (!existsSync(savesDir)) mkdirSync(savesDir, { recursive: true }); }
 catch (e) { console.warn('无法创建存档目录，存档功能将不可用:', e); }
+try { if (!existsSync(logsDir)) mkdirSync(logsDir, { recursive: true }); }
+catch (e) { console.warn('无法创建日志目录:', e); }
 
 let mainWindow: BrowserWindow | null = null;
 let pendingSettings: Record<string, unknown> | null = null;
@@ -114,22 +118,60 @@ ipcMain.handle('save:delete', (_e, name: string) => {
   try { unlinkSync(p); return true; } catch { return false; }
 });
 
-// IPC：设置
+// IPC：设置（主进程也做白名单校验，渲染进程被攻破时不能写入任意字段/超大文件）
+function sanitizeSettings(raw: unknown): Record<string, unknown> | null {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return null;
+  const r = raw as Record<string, unknown>;
+  const quality = r['quality'] === 'low' || r['quality'] === 'high' ? r['quality'] : 'medium';
+  const language = r['language'] === 'en' ? 'en' : 'zh';
+  const difficulty = r['difficulty'] === 'easy' || r['difficulty'] === 'hard' ? r['difficulty'] : 'normal';
+  const volumeRaw = typeof r['volume'] === 'number' ? r['volume'] : 0.5;
+  const volume = Number.isFinite(volumeRaw) ? Math.max(0, Math.min(1, volumeRaw)) : 0.5;
+  const faction = typeof r['faction'] === 'string' && /^[A-Za-z0-9_-]{1,32}$/.test(r['faction']) ? r['faction'] : 'alliance';
+  const mapId = typeof r['mapId'] === 'string' && /^[A-Za-z0-9_-]{1,32}$/.test(r['mapId']) ? r['mapId'] : 'arena01';
+  return { quality, language, difficulty, volume, faction, mapId };
+}
+
 ipcMain.handle('settings:get', () => {
   if (!existsSync(settingsPath)) return {};
-  try { return JSON.parse(readFileSync(settingsPath, 'utf8')) as Record<string, unknown>; }
+  try { return sanitizeSettings(JSON.parse(readFileSync(settingsPath, 'utf8'))) ?? {}; }
   catch { return {}; }
 });
-ipcMain.handle('settings:set', (_e, settings: Record<string, unknown>) => {
-  if (!settings || typeof settings !== 'object') return false;
-  pendingSettings = settings;
-  try { writeFileSync(settingsPath, JSON.stringify(settings)); return true; } catch { return false; }
+ipcMain.handle('settings:set', (_e, settings: unknown) => {
+  const clean = sanitizeSettings(settings);
+  if (!clean) return false;
+  pendingSettings = clean;
+  try { writeFileSync(settingsPath, JSON.stringify(clean)); return true; } catch { return false; }
+});
+
+function stripControlChars(text: string): string {
+  let out = '';
+  for (let i = 0; i < text.length; i++) {
+    const code = text.charCodeAt(i);
+    // 保留制表/换行与可打印字符，过滤其余控制字符
+    if (code === 9 || code === 10 || (code >= 32 && code !== 127)) out += text[i];
+  }
+  return out;
+}
+
+// IPC：渲染进程日志（限长 + 去除控制字符，写入 userData/logs/renderer.log）
+ipcMain.handle('log:write', (_e, message: unknown) => {
+  if (typeof message !== 'string' || message.length === 0 || message.length > 8192) return false;
+  const line = stripControlChars(message);
+  try {
+    if (!existsSync(logsDir)) mkdirSync(logsDir, { recursive: true });
+    appendFileSync(logPath, `[${new Date().toISOString()}] ${line}\n`, 'utf8');
+    return true;
+  } catch { return false; }
 });
 
 // IPC：应用
 ipcMain.handle('app:version', () => app.getVersion());
 ipcMain.on('app:quit', () => app.quit());
-ipcMain.on('app:open-logs', () => { void shell.openPath(join(userData, 'logs')); });
+ipcMain.on('app:open-logs', () => {
+  try { if (!existsSync(logsDir)) mkdirSync(logsDir, { recursive: true }); } catch { /* ignore */ }
+  void shell.openPath(logsDir);
+});
 
 // 阻止外部导航
 app.on('web-contents-created', (_e, contents) => {

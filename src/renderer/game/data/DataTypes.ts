@@ -27,6 +27,11 @@ export interface UnitDef {
   buildTime: number;
   shield?: number;
   ammo?: number;
+  /** 医疗帐篷/医疗兵/支援单位：每秒为半径内友军步兵（或全部友军）恢复的生命值。 */
+  heal?: number;
+  /** 设施/支援载具被动产出：每秒晶体 / 能源（研究所、补给车、掘进机等）。 */
+  incomeCrystal?: number;
+  incomeEnergy?: number;
   color: number;
 }
 

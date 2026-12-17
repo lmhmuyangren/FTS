@@ -2,7 +2,9 @@
 import type { SimContext } from './SimContext';
 import { EntityId, Team } from '../core/Types';
 import { EntityKind, UnitState } from '../core/Types';
+// Team/EntityKind 用于基地判负与英雄护盾；UnitState 保留给扩展状态。
 import { Config } from '../core/Config';
+import { isTargetableKind } from '../core/Kinds';
 
 export function healthSystem(ctx: SimContext): void {
   const { world, fx } = ctx;
@@ -10,6 +12,9 @@ export function healthSystem(ctx: SimContext): void {
   const dt = Config.FIXED_DT;
   for (let id = 0; id < Config.MAX_ENTITIES; id++) {
     if (!world.entities.isAlive(id)) continue;
+    // 投射物 / 装饰 / 资源没有生命值槽（hp 恒为 0），不能按「hp<=0 即死亡」处理：
+    // 否则战斗系统刚生成的手雷/炮弹投射物会在同一 tick 被本系统销毁，投射物武器全部失效。
+    if (!isTargetableKind(unit.kind[id]!)) continue;
     // 英雄复活倒计时（阵亡实体已被移除，用 respawn 列表另述；此处处理护盾恢复）
     if (unit.kind[id] === EntityKind.Hero && health.hp[id]! > 0 && hero.shield[id]! < hero.maxShield[id]!) {
       hero.shield[id] = Math.min(hero.maxShield[id]!, hero.shield[id]! + 5 * dt);
@@ -26,17 +31,7 @@ export function healthSystem(ctx: SimContext): void {
     }
     world.destroyEntity(id);
   }
-  // 英雄全灭判定
-  let playerHero = false, enemyHero = false;
-  for (let id = 0; id < Config.MAX_ENTITIES; id++) {
-    if (!world.entities.isAlive(id) || unit.kind[id] !== EntityKind.Hero) continue;
-    if (unit.team[id] === Team.Player) playerHero = true;
-    else if (unit.team[id] === Team.Enemy) enemyHero = true;
-  }
-  if (!world.gameOver) {
-    if (!playerHero) endGame(world, Team.Enemy, '己方英雄全部阵亡');
-    else if (!enemyHero) endGame(world, Team.Player, '敌方英雄全部阵亡');
-  }
+  // 英雄阵亡不判负：15 秒后由 Game 复活；胜负只看主基地。
   void UnitState;
 }
 

@@ -1,0 +1,38 @@
+{
+  "glb": "asset-pipeline/models/SM_SupplyCrate.glb",
+  "fbx": "asset-pipeline/models/SM_SupplyCrate.fbx",
+  "glb_bytes": 3069216,
+  "fbx_bytes": 202268,
+  "nodes": [
+    "SM_SupplyCrate-col",
+    "SM_SupplyCrate_LOD0",
+    "SM_SupplyCrate_LOD1",
+    "SM_SupplyCrate_LOD2"
+  ],
+  "meshes": [
+    "SM_SupplyCrate_Collision",
+    "SM_SupplyCrate_LOD0_Mesh",
+    "SM_SupplyCrate_LOD1_Mesh",
+    "SM_SupplyCrate_LOD2_Mesh"
+  ],
+  "materials": [
+    "M_SupplyCrate_PBR"
+  ],
+  "images": [
+    "SM_SupplyCrate_Normal",
+    "SM_SupplyCrate_ORM",
+    "SM_SupplyCrate_BaseColor"
+  ],
+  "textures": 3,
+  "triangles": {
+    "SM_SupplyCrate_Collision": 12,
+    "SM_SupplyCrate_LOD0_Mesh": 5232,
+    "SM_SupplyCrate_LOD1_Mesh": 2354,
+    "SM_SupplyCrate_LOD2_Mesh": 836
+  },
+  "total_triangles": 8434,
+  "lod_ratios": [
+    0.45,
+    0.16
+  ]
+}

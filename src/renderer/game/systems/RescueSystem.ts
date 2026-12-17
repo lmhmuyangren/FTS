@@ -1,8 +1,10 @@
 // 伤员救援系统（Defilade 标志性玩法）：士兵受伤倒地而非立即死亡；
 // 医疗兵/队友会前往救治，或用担架拖走；超时未救则阵亡。
 import type { SimContext } from './SimContext';
+import { CommandType } from './SimContext';
 import { Config } from '../core/Config';
 import { EntityKind, UnitState } from '../core/Types';
+import { isAirKind, isCombatantKind, isInfantryKind, isSupportVehicleKind, isVehicleKind } from '../core/Kinds';
 
 /** wounded 标记：health.hp>0 但处于倒地状态（用 unit.state=9 表示）。 */
 export const UNIT_STATE_WOUNDED = 9;
@@ -21,7 +23,8 @@ export function onUnitDamaged(rescue: RescueState, world: SimContext['world'], i
   const hp = w.health.hp[id]!;
   const maxHp = Math.max(1, w.health.maxHp[id]!);
   const kind = w.unit.kind[id]!;
-  if (kind >= EntityKind.HQ) return; // 建筑不进入伤员状态
+  if (!isInfantryKind(kind) && !isVehicleKind(kind)) return; // 建筑 / 工事 / 资源不进入伤员状态
+  if (isAirKind(kind) || isSupportVehicleKind(kind)) return; // 直升机与支援载具被击毁即损失，不进入伤员流程
   if (hp <= 0) return;
   if (hp / maxHp < 0.35 && w.unit.state[id] !== UNIT_STATE_WOUNDED) {
     w.unit.state[id] = UNIT_STATE_WOUNDED;
@@ -51,23 +54,30 @@ export function rescueSystem(ctx: SimContext, rescue: RescueState, dt: number): 
         unit.state[id] = UnitState.Idle;
         rescue.bleedTimer[id] = 0;
         rescue.rescuedBy[id] = -1;
+        // 施救者若仍处于「救援中」标记（未被移动命令覆盖）则恢复空闲。
+        if (unit.state[rescuer] === UNIT_STATE_RESCUING) unit.state[rescuer] = UnitState.Idle;
         world.events.emit('toast', { text: '伤员已被救起', duration: 1.5 });
         continue;
       }
     } else {
-      // 寻找同队最近空闲士兵（优先英雄）前往救援
+      // 寻找同队最近空闲士兵（医疗兵优先，权重 4 倍；其次英雄）
       let best = -1, bestD = 45 * 45;
       for (let r = 0; r < Config.MAX_ENTITIES; r++) {
         if (!world.entities.isAlive(r) || unit.team[r] !== unit.team[id]) continue;
         if (r === id || unit.state[r] === UNIT_STATE_WOUNDED) continue;
+        const rk = unit.kind[r]!;
+        // 只派可移动的作战单位 / 工程兵施救（建筑不能移动，不能当施救者），含新兵种职业。
+        if (!isCombatantKind(rk) && rk !== EntityKind.Worker) continue;
         if (unit.state[r] !== UnitState.Idle && unit.state[r] !== UnitState.Harvesting) continue;
-        const d = (transform.px[r]! - transform.px[id]!) ** 2 + (transform.pz[r]! - transform.pz[id]!) ** 2;
+        let d = (transform.px[r]! - transform.px[id]!) ** 2 + (transform.pz[r]! - transform.pz[id]!) ** 2;
+        if (rk === EntityKind.Medic) d *= 0.25;
+        else if (rk === EntityKind.Hero) d *= 0.6;
         if (d < bestD) { bestD = d; best = r; }
       }
       if (best >= 0) {
         rescue.rescuedBy[id] = best;
         unit.state[best] = UNIT_STATE_RESCUING;
-        commands.push(1 /* Move */, [best], transform.px[id]!, transform.pz[id]!);
+        commands.push(CommandType.Move, [best], transform.px[id]!, transform.pz[id]!);
       }
     }
   }

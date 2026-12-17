@@ -1,0 +1,178 @@
+{
+  "generator": "tools/blender/convert_defilade_mod_vehicles.py",
+  "group": "vehicles_mod",
+  "count": 3,
+  "total_triangles_lod0": 63609,
+  "assets": [
+    {
+      "name": "SM_Vehicle_MLRS_HIMARS",
+      "group": "vehicles",
+      "source_id": "mlrs_himars",
+      "label": "M142 HIMARS MLRS",
+      "source_file": "build-temp/defilade-mods/himars.glb",
+      "author": "rran81 (https://sketchfab.com/rran81)",
+      "license": "Sketchfab Standard (via Defilade Community Mods, non-commercial)",
+      "source_url": "https://sketchfab.com/3d-models/m142-himars-us-army-warno-mod-77813273fa3f4064988284465d452f37",
+      "runtime_glb": "src/renderer/assets/models/vehicles/mlrs_himars.glb",
+      "pipeline_glb": "asset-pipeline/models/vehicles/SM_Vehicle_MLRS_HIMARS.glb",
+      "fbx": "asset-pipeline/models/vehicles/SM_Vehicle_MLRS_HIMARS.fbx",
+      "blend": "asset-pipeline/blend/vehicles/SM_Vehicle_MLRS_HIMARS.blend",
+      "runtime_bytes": 9005636,
+      "pipeline_bytes": 11473964,
+      "fbx_bytes": 5769884,
+      "dimensions_m": [
+        2.573,
+        7.0,
+        2.475
+      ],
+      "triangles": {
+        "LOD0": 23619,
+        "LOD1": 11809,
+        "LOD2": 4723
+      },
+      "lod_ratios": [
+        0.5,
+        0.2
+      ],
+      "vertices": 29832,
+      "primitives": 10,
+      "materials": [
+        "M_CollisionProxy",
+        "LMTV_1.002",
+        "Wheel.010",
+        "Himars"
+      ],
+      "images": 9,
+      "uv": {
+        "min": [
+          0.0002,
+          0.0018
+        ],
+        "max": [
+          0.9995,
+          0.9998
+        ],
+        "coverage": 4.6659,
+        "inside01": true,
+        "uv_layers": 4
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_Vehicle_MLRS_HIMARS-col)",
+      "uv_note": "keeps the author baked UV layout (may repeat outside [0,1] / atlas tiles)"
+    },
+    {
+      "name": "SM_Vehicle_Howitzer_D30",
+      "group": "vehicles",
+      "source_id": "howitzer_d30",
+      "label": "D-30 122mm Howitzer",
+      "source_file": "build-temp/defilade-mods/d30.glb",
+      "author": "42manako (https://sketchfab.com/42manako)",
+      "license": "CC-BY-4.0",
+      "source_url": "https://sketchfab.com/3d-models/d-30-howitzer-0f37641766054d9c9ff0666158b26426",
+      "runtime_glb": "src/renderer/assets/models/vehicles/howitzer_d30.glb",
+      "pipeline_glb": "asset-pipeline/models/vehicles/SM_Vehicle_Howitzer_D30.glb",
+      "fbx": "asset-pipeline/models/vehicles/SM_Vehicle_Howitzer_D30.fbx",
+      "blend": "asset-pipeline/blend/vehicles/SM_Vehicle_Howitzer_D30.blend",
+      "runtime_bytes": 1977480,
+      "pipeline_bytes": 2792016,
+      "fbx_bytes": 1251420,
+      "dimensions_m": [
+        4.884,
+        5.4,
+        1.597
+      ],
+      "triangles": {
+        "LOD0": 8267,
+        "LOD1": 4133,
+        "LOD2": 1653
+      },
+      "lod_ratios": [
+        0.5,
+        0.2
+      ],
+      "vertices": 19130,
+      "primitives": 4,
+      "materials": [
+        "M_CollisionProxy",
+        "Material_4800"
+      ],
+      "images": 1,
+      "uv": {
+        "min": [
+          0.0014,
+          0.0031
+        ],
+        "max": [
+          0.9992,
+          0.9979
+        ],
+        "coverage": 1.4287,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_Vehicle_Howitzer_D30-col)",
+      "uv_note": "keeps the author baked UV layout (may repeat outside [0,1] / atlas tiles)"
+    },
+    {
+      "name": "SM_Vehicle_SPAAG_Pantsir",
+      "group": "vehicles",
+      "source_id": "spaag_pantsir",
+      "label": "Pantsir-S1 SPAAGM",
+      "source_file": "build-temp/defilade-mods/pantsir.glb",
+      "author": "rran81 (https://sketchfab.com/rran81)",
+      "license": "Sketchfab Standard (via Defilade Community Mods, non-commercial)",
+      "source_url": "https://sketchfab.com/3d-models/pantsir-s1-spaagm-russian-army-warno-mod-186abc9a365b49f7b5639ae1b7c4416e",
+      "runtime_glb": "src/renderer/assets/models/vehicles/spaag_pantsir.glb",
+      "pipeline_glb": "asset-pipeline/models/vehicles/SM_Vehicle_SPAAG_Pantsir.glb",
+      "fbx": "asset-pipeline/models/vehicles/SM_Vehicle_SPAAG_Pantsir.fbx",
+      "blend": "asset-pipeline/blend/vehicles/SM_Vehicle_SPAAG_Pantsir.blend",
+      "runtime_bytes": 10074756,
+      "pipeline_bytes": 13851368,
+      "fbx_bytes": 6109308,
+      "dimensions_m": [
+        2.429,
+        8.0,
+        4.197
+      ],
+      "triangles": {
+        "LOD0": 31723,
+        "LOD1": 15861,
+        "LOD2": 6344
+      },
+      "lod_ratios": [
+        0.5,
+        0.2
+      ],
+      "vertices": 62771,
+      "primitives": 13,
+      "materials": [
+        "M_CollisionProxy",
+        "Int.008",
+        "Pantsir",
+        "Wheel.014",
+        "Vitre.062"
+      ],
+      "images": 12,
+      "uv": {
+        "min": [
+          0.0013,
+          0.0013
+        ],
+        "max": [
+          0.9988,
+          0.9972
+        ],
+        "coverage": 8.132,
+        "inside01": true,
+        "uv_layers": 4
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_Vehicle_SPAAG_Pantsir-col)",
+      "uv_note": "keeps the author baked UV layout (may repeat outside [0,1] / atlas tiles)"
+    }
+  ]
+}

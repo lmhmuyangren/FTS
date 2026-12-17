@@ -29,11 +29,16 @@ const api = {
   },
   async setSettings(settings: Record<string, unknown>): Promise<boolean> {
     if (!settings || typeof settings !== 'object' || Array.isArray(settings)) return false;
+    try { if (JSON.stringify(settings).length > 65_536) return false; } catch { return false; }
     return ipcRenderer.invoke('settings:set', settings) as Promise<boolean>;
   },
   quit(): void { ipcRenderer.send('app:quit'); },
   async getVersion(): Promise<string> { return ipcRenderer.invoke('app:version') as Promise<string>; },
   openLogs(): void { ipcRenderer.send('app:open-logs'); },
+  log(message: string): void {
+    if (typeof message !== 'string' || message.length === 0 || message.length > 8192) return;
+    void ipcRenderer.invoke('log:write', message);
+  },
 };
 
 contextBridge.exposeInMainWorld('api', api);

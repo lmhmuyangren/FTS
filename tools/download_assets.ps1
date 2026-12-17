@@ -14,8 +14,7 @@ function Get-File($url, $out) {
   } catch { Write-Output "FAIL $url : $($_.Exception.Message)" }
 }
 
-# 引擎工具
-Get-File 'https://mirrors.dotsrc.org/mirrors/blender/blender-release/Blender4.5/blender-4.5.5-windows-x64.zip' (Join-Path $tools 'blender-4.5.5-windows-x64.zip')
+# 引擎工具（Blender 5.3.1 已安装在本机 D:\Program Files\Blender Foundation\Blender 5.3，不再下载旧 4.5.5 便携版）
 Get-File 'https://github.com/godotengine/godot-builds/releases/download/4.5.1-stable/Godot_v4.5.1-stable_win64.exe.zip' (Join-Path $tools 'Godot_v4.5.1-stable_win64.exe.zip')
 Get-File 'https://raw.githubusercontent.com/ahujasid/blender-mcp/main/addon.py' (Join-Path $tools 'blender_mcp_addon.py')
 

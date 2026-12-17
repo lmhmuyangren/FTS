@@ -1,6 +1,7 @@
 // 选择控制器：左键点选/拖拽框选（Shift 追加、Ctrl 减选、双击选同类）+ 编队 Ctrl+1..9。
 import type { World } from '../core/World';
-import { EntityId, Team } from '../core/Types';
+import { EntityId, Team, EntityKind } from '../core/Types';
+import { isResourceKind, isStructureKind } from '../core/Kinds';
 import { Config } from '../core/Config';
 import { AABB } from '../math/AABB';
 import type { InputManager } from './InputManager';
@@ -101,7 +102,7 @@ export class SelectionController {
       if (!world.entities.isAlive(id)) continue;
       if (world.unit.team[id] !== Team.Player) continue;
       const kind = world.unit.kind[id]!;
-      if (kind >= 5 && kind <= 9) continue; // 框选只选单位
+      if (isStructureKind(kind) || isResourceKind(kind) || kind === EntityKind.Projectile) continue; // 框选只选单位
       _a.x = world.transform.px[id]!; _a.y = 0; _a.z = world.transform.pz[id]!;
       if (!_box.contains(_a)) continue;
       if (remove) world.unit.selected[id] = 0;
@@ -150,6 +151,15 @@ export class SelectionController {
       if (world.entities.isAlive(id) && world.unit.selected[id] === 1) ids.push(id);
     }
     world.events.emit('selection:changed', { ids });
+  }
+
+  refresh(world: World): void { this.syncIds(world); }
+
+  /** 读档/重开：清空编队与点击记录，避免旧实体 id 复用后误选。 */
+  reset(world: World): void {
+    for (const g of this.groups) g.length = 0;
+    this.lastClickId = -1; this.lastClickTime = 0;
+    this.clearSelection(world);
   }
 
   clearSelection(world: World): void {

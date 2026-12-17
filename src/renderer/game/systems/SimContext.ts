@@ -5,6 +5,7 @@ import type { AStar } from '../nav/AStar';
 import type { FlowField } from '../nav/FlowField';
 import type { SpatialHash } from '../nav/SpatialHash';
 import type { PathResult } from '../nav/AStar';
+import type { FortificationState } from './FortificationSystem';
 import { EntityId } from '../core/Types';
 
 export interface SimContext {
@@ -13,12 +14,14 @@ export interface SimContext {
   astar: AStar;
   flow: FlowField;
   hash: SpatialHash;
-  /** 每单位缓存的路径（按实体 id 索引）。 */
-  paths: (PathResult | null)[];
+  /** 每单位缓存的路径（按实体 id 预分配，避免共享 A* 结果）。 */
+  paths: PathResult[];
   /** 命令缓冲：本 tick 由输入/AI 写入，命令系统消费。 */
   commands: CommandBuffer;
   /** 特效事件收集（渲染层读取，不持有引用）。 */
   fx: FxSink;
+  /** 工事运行时状态（由 Game 注入，用于伪装网隐蔽判定；测试可省略）。 */
+  fort?: FortificationState;
 }
 
 /** 命令类型。 */
@@ -33,6 +36,7 @@ export enum CommandType {
   AttackMove = 7,
   Patrol = 8,
   Return = 9,
+  CancelProduction = 10,
 }
 
 /** 命令缓冲（固定容量环形，零分配）。ids 存在预分配的二维数组中，单条命令最多 64 个单位。 */

@@ -27,5 +27,131 @@
     "vision": 20, "speed": 7, "size": { "x": 1, "y": 1.9, "z": 1 },
     "costCrystal": 0, "costEnergy": 0, "supply": 0, "buildTime": 0,
     "shield": 100, "ammo": 30, "color": 65535
+  },
+  {
+    "id": "medic", "name": "医疗兵", "kind": 12,
+    "hp": 90, "armorType": 1, "damage": 8, "range": 9, "cooldown": 0.9,
+    "attackType": 1, "splash": 0, "slow": 0, "projectile": true, "projectileSpeed": 40,
+    "vision": 15, "speed": 6.2, "size": { "x": 0.9, "y": 1.8, "z": 0.9 },
+    "costCrystal": 90, "costEnergy": 30, "supply": 2, "buildTime": 9, "heal": 2, "color": 10475775
+  },
+  {
+    "id": "recon", "name": "侦察兵", "kind": 13,
+    "hp": 90, "armorType": 1, "damage": 14, "range": 16, "cooldown": 0.75,
+    "attackType": 1, "splash": 0, "slow": 0, "projectile": true, "projectileSpeed": 45,
+    "vision": 22, "speed": 7, "size": { "x": 0.9, "y": 1.8, "z": 0.9 },
+    "costCrystal": 110, "costEnergy": 20, "supply": 2, "buildTime": 9, "color": 14206090
+  },
+  {
+    "id": "gunner", "name": "机枪手", "kind": 14,
+    "hp": 130, "armorType": 1, "damage": 16, "range": 11, "cooldown": 0.35,
+    "attackType": 1, "splash": 0, "slow": 0, "projectile": true, "projectileSpeed": 50,
+    "vision": 14, "speed": 5, "size": { "x": 0.9, "y": 1.8, "z": 0.9 },
+    "costCrystal": 140, "costEnergy": 30, "supply": 3, "buildTime": 11, "color": 8030778
+  },
+  {
+    "id": "sniper", "name": "狙击手", "kind": 15,
+    "hp": 80, "armorType": 1, "damage": 55, "range": 28, "cooldown": 2.0,
+    "attackType": 1, "splash": 0, "slow": 0, "projectile": false, "projectileSpeed": 0,
+    "vision": 20, "speed": 5.5, "size": { "x": 0.9, "y": 1.8, "z": 0.9 },
+    "costCrystal": 130, "costEnergy": 40, "supply": 2, "buildTime": 12, "color": 3103279
+  },
+  {
+    "id": "ifv", "name": "步兵战车", "kind": 16,
+    "hp": 450, "armorType": 2, "damage": 30, "range": 16, "cooldown": 0.8,
+    "attackType": 1, "splash": 1, "slow": 0, "projectile": true, "projectileSpeed": 45,
+    "vision": 17, "speed": 4.5, "size": { "x": 2.2, "y": 1.8, "z": 3.4 },
+    "costCrystal": 300, "costEnergy": 80, "supply": 4, "buildTime": 16, "color": 7043674
+  },
+  {
+    "id": "apc", "name": "装甲输送车", "kind": 17,
+    "hp": 520, "armorType": 2, "damage": 22, "range": 14, "cooldown": 0.9,
+    "attackType": 1, "splash": 0, "slow": 0, "projectile": true, "projectileSpeed": 45,
+    "vision": 16, "speed": 5.5, "size": { "x": 2.1, "y": 1.7, "z": 3.2 },
+    "costCrystal": 280, "costEnergy": 60, "supply": 4, "buildTime": 15, "color": 5925754
+  },
+  {
+    "id": "howitzer", "name": "牵引榴弹炮", "kind": 18,
+    "hp": 220, "armorType": 1, "damage": 85, "range": 38, "cooldown": 3.2,
+    "attackType": 2, "splash": 5, "slow": 0, "projectile": true, "projectileSpeed": 26,
+    "vision": 14, "speed": 2.6, "size": { "x": 2.4, "y": 2.0, "z": 3.2 },
+    "costCrystal": 320, "costEnergy": 120, "supply": 4, "buildTime": 20, "color": 8021066
+  },
+  {
+    "id": "mlrs", "name": "多管火箭炮", "kind": 19,
+    "hp": 240, "armorType": 1, "damage": 70, "range": 44, "cooldown": 4.0,
+    "attackType": 2, "splash": 6, "slow": 0, "projectile": true, "projectileSpeed": 28,
+    "vision": 14, "speed": 3.2, "size": { "x": 2.2, "y": 1.8, "z": 3.6 },
+    "costCrystal": 400, "costEnergy": 160, "supply": 5, "buildTime": 24, "color": 4876874
+  },
+  {
+    "id": "rpg_soldier", "name": "火箭筒兵", "kind": 41,
+    "hp": 110, "armorType": 1, "damage": 60, "range": 16, "cooldown": 2.5,
+    "attackType": 2, "splash": 2.2, "slow": 0, "projectile": true, "projectileSpeed": 30,
+    "vision": 14, "speed": 5.2, "size": { "x": 0.9, "y": 1.8, "z": 0.9 },
+    "costCrystal": 140, "costEnergy": 50, "supply": 2, "buildTime": 11, "color": 10119754
+  },
+  {
+    "id": "heavy_tank", "name": "主战坦克·豹2", "kind": 32,
+    "hp": 520, "armorType": 2, "damage": 65, "range": 20, "cooldown": 1.8,
+    "attackType": 2, "splash": 3.5, "slow": 0, "projectile": true, "projectileSpeed": 32,
+    "vision": 18, "speed": 3.2, "size": { "x": 2.4, "y": 1.6, "z": 3.6 },
+    "costCrystal": 380, "costEnergy": 120, "supply": 5, "buildTime": 20, "color": 9075258
+  },
+  {
+    "id": "spaag", "name": "自行高炮", "kind": 33,
+    "hp": 320, "armorType": 2, "damage": 16, "range": 20, "cooldown": 0.3,
+    "attackType": 1, "splash": 0.5, "slow": 0, "projectile": true, "projectileSpeed": 55,
+    "vision": 18, "speed": 4.2, "size": { "x": 2.2, "y": 1.6, "z": 3.2 },
+    "costCrystal": 300, "costEnergy": 90, "supply": 4, "buildTime": 15, "color": 6978122
+  },
+  {
+    "id": "laser_aa", "name": "激光防空车", "kind": 34,
+    "hp": 300, "armorType": 2, "damage": 42, "range": 24, "cooldown": 1.5,
+    "attackType": 3, "splash": 0, "slow": 0, "projectile": false, "projectileSpeed": 0,
+    "vision": 18, "speed": 4.5, "size": { "x": 2.2, "y": 1.6, "z": 3.4 },
+    "costCrystal": 360, "costEnergy": 180, "supply": 4, "buildTime": 18, "color": 6982282
+  },
+  {
+    "id": "pantsir", "name": "弹炮合一防空车", "kind": 35,
+    "hp": 420, "armorType": 2, "damage": 50, "range": 26, "cooldown": 2.2,
+    "attackType": 2, "splash": 2, "slow": 0, "projectile": true, "projectileSpeed": 60,
+    "vision": 22, "speed": 3.8, "size": { "x": 2.2, "y": 1.8, "z": 3.6 },
+    "costCrystal": 420, "costEnergy": 200, "supply": 5, "buildTime": 22, "color": 8022634
+  },
+  {
+    "id": "supply_truck", "name": "补给卡车", "kind": 36,
+    "hp": 200, "armorType": 1, "damage": 0, "range": 0, "cooldown": 1,
+    "attackType": 0, "splash": 0, "slow": 0, "projectile": false, "projectileSpeed": 0,
+    "vision": 12, "speed": 6, "size": { "x": 1.6, "y": 1.8, "z": 3.8 },
+    "costCrystal": 120, "costEnergy": 0, "supply": 1, "buildTime": 10, "incomeCrystal": 1.5, "color": 9079402
+  },
+  {
+    "id": "ammo_truck", "name": "弹药卡车", "kind": 37,
+    "hp": 220, "armorType": 1, "damage": 0, "range": 0, "cooldown": 1,
+    "attackType": 0, "splash": 0, "slow": 0, "projectile": false, "projectileSpeed": 0,
+    "vision": 12, "speed": 6, "size": { "x": 1.6, "y": 1.8, "z": 3.8 },
+    "costCrystal": 140, "costEnergy": 30, "supply": 1, "buildTime": 10, "incomeEnergy": 1.5, "heal": 5, "color": 9071194
+  },
+  {
+    "id": "excavator", "name": "挖掘机", "kind": 38,
+    "hp": 240, "armorType": 2, "damage": 0, "range": 0, "cooldown": 1,
+    "attackType": 0, "splash": 0, "slow": 0, "projectile": false, "projectileSpeed": 0,
+    "vision": 10, "speed": 2.6, "size": { "x": 1.8, "y": 2.0, "z": 3.6 },
+    "costCrystal": 200, "costEnergy": 0, "supply": 1, "buildTime": 14, "incomeCrystal": 3, "color": 9079370
+  },
+  {
+    "id": "attack_heli", "name": "武装直升机", "kind": 30,
+    "hp": 280, "armorType": 2, "damage": 34, "range": 18, "cooldown": 0.9,
+    "attackType": 1, "splash": 1.5, "slow": 0, "projectile": true, "projectileSpeed": 50,
+    "vision": 24, "speed": 9, "size": { "x": 4, "y": 2, "z": 4 },
+    "costCrystal": 320, "costEnergy": 160, "supply": 4, "buildTime": 18, "color": 5929594
+  },
+  {
+    "id": "utility_heli", "name": "通用直升机", "kind": 31,
+    "hp": 320, "armorType": 2, "damage": 0, "range": 0, "cooldown": 1,
+    "attackType": 0, "splash": 0, "slow": 0, "projectile": false, "projectileSpeed": 0,
+    "vision": 26, "speed": 10, "size": { "x": 4, "y": 2, "z": 4 },
+    "costCrystal": 240, "costEnergy": 100, "supply": 3, "buildTime": 15, "heal": 4, "color": 9083514
   }
 ]

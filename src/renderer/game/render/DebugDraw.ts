@@ -1,5 +1,6 @@
 // 调试绘制：F3 面板数据（FPS/实体数/tick耗时）+ 路径线、网格线、选择框（Canvas2D 覆盖层另绘）。
 import * as THREE from 'three';
+import type { PathResult } from '../nav/AStar';
 
 export interface DebugStats {
   fps: number;
@@ -25,15 +26,15 @@ export class DebugDraw {
     this.lines.visible = false;
   }
 
-  /** 绘制路径线（调试用）。 */
-  drawPaths(paths: readonly (Float32Array | null)[], xs: Float32Array, zs: Float32Array, count: number): void {
+  /** 绘制路径线（调试用，直接读取每单位路径缓冲）。 */
+  drawPaths(paths: readonly PathResult[], _xs: Float32Array, _zs: Float32Array, count: number): void {
     let idx = 0;
     for (let p = 0; p < count && idx < 2000 * 6 - 6; p++) {
-      const path = paths[p];
-      if (!path || path.length === 0) continue;
+      const path = paths[p]!;
+      if (path.length === 0) continue;
       for (let i = 0; i < path.length - 1 && idx < 2000 * 6 - 6; i++) {
-        this.positions[idx++] = xs[i]!; this.positions[idx++] = 0.3; this.positions[idx++] = zs[i]!;
-        this.positions[idx++] = xs[i + 1]!; this.positions[idx++] = 0.3; this.positions[idx++] = zs[i + 1]!;
+        this.positions[idx++] = path.xs[i]!; this.positions[idx++] = 0.3; this.positions[idx++] = path.zs[i]!;
+        this.positions[idx++] = path.xs[i + 1]!; this.positions[idx++] = 0.3; this.positions[idx++] = path.zs[i + 1]!;
       }
     }
     (this.geo.attributes['position'] as THREE.BufferAttribute).needsUpdate = true;

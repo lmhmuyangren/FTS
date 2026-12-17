@@ -3,6 +3,8 @@
 * { box-sizing: border-box; }
 html, body, #root { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #0a0e14; }
 canvas.game-canvas { display: block; width: 100vw; height: 100vh; }
+canvas.overlay-canvas { position: absolute; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 6; }
+.version-tag { position: absolute; right: 10px; bottom: 6px; color: #567; font-size: 11px; z-index: 50; }
 
 .overlay {
   position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
@@ -52,13 +54,24 @@ canvas.game-canvas { display: block; width: 100vw; height: 100vh; }
 }
 .hud-bottom-left { position: absolute; bottom: 12px; left: 12px; }
 .minimap { display: block; border: 2px solid #4a6a8a; border-radius: 4px; background: #111; cursor: crosshair; }
-.hud-bottom-right { position: absolute; bottom: 12px; right: 12px; max-width: 420px; }
-.command-card { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; max-width: 420px; }
+.hud-bottom-right { position: absolute; bottom: 12px; right: 12px; max-width: 460px; }
+.command-card { display: flex; flex-direction: column; gap: 4px; align-items: stretch; max-width: 460px; }
+.cmd-section { display: flex; flex-wrap: wrap; gap: 4px; justify-content: flex-end; min-height: 28px; }
+.cmd-tabs { display: flex; flex-wrap: wrap; gap: 3px; justify-content: flex-end; }
+.cmd-tab {
+  padding: 4px 9px; font-size: 11px; background: rgba(18, 34, 52, 0.85); color: #9fb8cf;
+  border: 1px solid #2f4a66; border-radius: 4px; cursor: pointer;
+}
+.cmd-tab:hover { background: #2a5078; color: #dff; }
+.cmd-tab.active { background: #1d4a6e; color: #fff; border-color: #6fb3e0; }
+.cmd-footer { display: flex; justify-content: flex-end; }
+.cmd-caption { width: 100%; text-align: right; font-size: 10px; letter-spacing: 1px; color: #7f9bb5; text-shadow: 0 1px 2px #000; }
 .cmd-btn {
-  position: relative; min-width: 84px; padding: 8px 10px; font-size: 12px;
+  position: relative; min-width: 68px; padding: 6px 8px; font-size: 11px;
   background: rgba(25, 45, 65, 0.9); color: #dff; border: 1px solid #3a5a78; border-radius: 4px; cursor: pointer;
 }
 .cmd-btn:hover { background: #2a5078; }
+.cmd-btn.active { background: #1f6a3f; border-color: #6fd28e; }
 .cmd-btn:disabled { opacity: 0.4; cursor: default; }
 .cmd-btn .hotkey { position: absolute; top: 1px; right: 3px; font-size: 9px; color: #8ac; }
 .tooltip {

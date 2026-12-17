@@ -1,0 +1,2 @@
+2.24.4
+https://unpkg.com/playcanvas@2.24.4/build/playcanvas.min.js

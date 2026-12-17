@@ -21,6 +21,51 @@ export enum EntityKind {
   EnergyNode = 9,
   Projectile = 10,
   Decal = 11,
+  // —— Defilade 资产补充集接入（追加在末尾，保持既有枚举值与旧存档兼容）——
+  /** 兵种职业变体（兵营生产）。 */
+  Medic = 12,
+  Recon = 13,
+  Gunner = 14,
+  Sniper = 15,
+  /** 载具（战车工厂生产）。 */
+  Ifv = 16,
+  Apc = 17,
+  Howitzer = 18,
+  Mlrs = 19,
+  /** 可建造建筑（工程兵建造）。 */
+  Outpost = 20,
+  MedicalTent = 21,
+  /** 可建造工事（工程兵建造）。 */
+  BarbedWire = 22,
+  Landmine = 23,
+  MgNest = 24,
+  Bunker = 25,
+  ConcreteWall = 26,
+  // —— 第三轮：剩余 Defilade 补充集资产接入（同样追加在末尾）——
+  /** 建筑。 */
+  FieldOutpost = 27,
+  Research = 28,
+  Helipad = 29,
+  /** 空中载具（直升机坪生产）。 */
+  AttackHeli = 30,
+  UtilityHeli = 31,
+  /** 地面载具（战车工厂生产）。 */
+  HeavyTank = 32,
+  Spaag = 33,
+  LaserAa = 34,
+  Pantsir = 35,
+  SupplyTruck = 36,
+  AmmoTruck = 37,
+  Excavator = 38,
+  /** 工事 / 武器阵地（工程兵建造）。 */
+  MortarPit = 39,
+  AtgmPost = 40,
+  /** 步兵职业：火箭筒兵（兵营生产）。 */
+  RpgSoldier = 41,
+  CamoNet = 42,
+  TankTrench = 43,
+  ConcreteBunker = 44,
+  AirstrikeBeacon = 45,
 }
 
 export enum UnitState {

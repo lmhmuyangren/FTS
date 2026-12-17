@@ -19,5 +19,117 @@
     "attackType": 0, "splash": 0, "slow": 0, "projectile": false, "projectileSpeed": 0,
     "vision": 14, "speed": 0, "size": { "x": 5, "y": 3, "z": 5 },
     "costCrystal": 350, "costEnergy": 100, "supply": 0, "buildTime": 16, "color": 12419284
+  },
+  {
+    "id": "outpost", "name": "前哨基地", "kind": 20,
+    "hp": 1500, "armorType": 3, "damage": 18, "range": 16, "cooldown": 0.9,
+    "attackType": 1, "splash": 0, "slow": 0, "projectile": true, "projectileSpeed": 40,
+    "vision": 24, "speed": 0, "size": { "x": 8, "y": 6, "z": 8 },
+    "costCrystal": 350, "costEnergy": 80, "supply": 0, "buildTime": 20, "color": 9075290
+  },
+  {
+    "id": "medical_tent", "name": "医疗帐篷", "kind": 21,
+    "hp": 600, "armorType": 3, "damage": 0, "range": 0, "cooldown": 1,
+    "attackType": 0, "splash": 0, "slow": 0, "projectile": false, "projectileSpeed": 0,
+    "vision": 14, "speed": 0, "size": { "x": 7, "y": 3.5, "z": 5 },
+    "costCrystal": 180, "costEnergy": 40, "supply": 0, "buildTime": 12, "heal": 6, "color": 15239392
+  },
+  {
+    "id": "barbed_wire", "name": "铁丝网", "kind": 22,
+    "hp": 150, "armorType": 1, "damage": 0, "range": 0, "cooldown": 1,
+    "attackType": 0, "splash": 0, "slow": 0.2, "projectile": false, "projectileSpeed": 0,
+    "vision": 5, "speed": 0, "size": { "x": 3.2, "y": 1.4, "z": 1.2 },
+    "costCrystal": 25, "costEnergy": 0, "supply": 0, "buildTime": 3, "color": 6974058
+  },
+  {
+    "id": "landmine", "name": "地雷", "kind": 23,
+    "hp": 40, "armorType": 0, "damage": 120, "range": 0, "cooldown": 1,
+    "attackType": 2, "splash": 4.5, "slow": 0, "projectile": false, "projectileSpeed": 0,
+    "vision": 5, "speed": 0, "size": { "x": 1.1, "y": 0.4, "z": 0.6 },
+    "costCrystal": 60, "costEnergy": 0, "supply": 0, "buildTime": 3, "color": 5261370
+  },
+  {
+    "id": "mg_nest", "name": "机枪阵地", "kind": 24,
+    "hp": 500, "armorType": 3, "damage": 14, "range": 15, "cooldown": 0.25,
+    "attackType": 1, "splash": 0, "slow": 0, "projectile": true, "projectileSpeed": 55,
+    "vision": 16, "speed": 0, "size": { "x": 3, "y": 1.3, "z": 3 },
+    "costCrystal": 200, "costEnergy": 40, "supply": 0, "buildTime": 10, "color": 8022586
+  },
+  {
+    "id": "bunker", "name": "掩体", "kind": 25,
+    "hp": 900, "armorType": 3, "damage": 22, "range": 15, "cooldown": 0.8,
+    "attackType": 1, "splash": 0, "slow": 0, "projectile": true, "projectileSpeed": 45,
+    "vision": 18, "speed": 0, "size": { "x": 4.5, "y": 3.5, "z": 4 },
+    "costCrystal": 300, "costEnergy": 60, "supply": 0, "buildTime": 16, "color": 6969930
+  },
+  {
+    "id": "concrete_wall", "name": "混凝土墙", "kind": 26,
+    "hp": 600, "armorType": 3, "damage": 0, "range": 0, "cooldown": 1,
+    "attackType": 0, "splash": 0, "slow": 0, "projectile": false, "projectileSpeed": 0,
+    "vision": 8, "speed": 0, "size": { "x": 4.2, "y": 2.6, "z": 0.8 },
+    "costCrystal": 40, "costEnergy": 0, "supply": 0, "buildTime": 5, "color": 10132122
+  },
+  {
+    "id": "field_outpost", "name": "野战哨所", "kind": 27,
+    "hp": 800, "armorType": 3, "damage": 10, "range": 15, "cooldown": 0.9,
+    "attackType": 1, "splash": 0, "slow": 0, "projectile": true, "projectileSpeed": 40,
+    "vision": 30, "speed": 0, "size": { "x": 4.6, "y": 5, "z": 3.5 },
+    "costCrystal": 180, "costEnergy": 0, "supply": 0, "buildTime": 12, "color": 8030810
+  },
+  {
+    "id": "research", "name": "研究所", "kind": 28,
+    "hp": 900, "armorType": 3, "damage": 0, "range": 0, "cooldown": 1,
+    "attackType": 0, "splash": 0, "slow": 0, "projectile": false, "projectileSpeed": 0,
+    "vision": 16, "speed": 0, "size": { "x": 10, "y": 9, "z": 9 },
+    "costCrystal": 300, "costEnergy": 80, "supply": 0, "buildTime": 18, "incomeEnergy": 2.5, "color": 9089224
+  },
+  {
+    "id": "helipad", "name": "直升机坪", "kind": 29,
+    "hp": 800, "armorType": 3, "damage": 0, "range": 0, "cooldown": 1,
+    "attackType": 0, "splash": 0, "slow": 0, "projectile": false, "projectileSpeed": 0,
+    "vision": 16, "speed": 0, "size": { "x": 9, "y": 5, "z": 9 },
+    "costCrystal": 300, "costEnergy": 100, "supply": 0, "buildTime": 18, "color": 10127978
+  },
+  {
+    "id": "mortar_pit", "name": "迫击炮阵地", "kind": 39,
+    "hp": 240, "armorType": 3, "damage": 70, "range": 42, "cooldown": 3.5,
+    "attackType": 2, "splash": 5, "slow": 0, "projectile": true, "projectileSpeed": 26,
+    "vision": 12, "speed": 0, "size": { "x": 1.3, "y": 1.5, "z": 1.0 },
+    "costCrystal": 220, "costEnergy": 40, "supply": 0, "buildTime": 12, "color": 6969914
+  },
+  {
+    "id": "atgm_post", "name": "反坦克导弹位", "kind": 40,
+    "hp": 260, "armorType": 3, "damage": 110, "range": 32, "cooldown": 4.5,
+    "attackType": 2, "splash": 1.5, "slow": 0, "projectile": true, "projectileSpeed": 35,
+    "vision": 15, "speed": 0, "size": { "x": 1.6, "y": 0.9, "z": 1.0 },
+    "costCrystal": 240, "costEnergy": 60, "supply": 0, "buildTime": 14, "color": 5921386
+  },
+  {
+    "id": "camo_net", "name": "伪装网", "kind": 42,
+    "hp": 120, "armorType": 1, "damage": 0, "range": 0, "cooldown": 1,
+    "attackType": 0, "splash": 0, "slow": 0, "projectile": false, "projectileSpeed": 0,
+    "vision": 6, "speed": 0, "size": { "x": 5, "y": 2.1, "z": 3.6 },
+    "costCrystal": 30, "costEnergy": 0, "supply": 0, "buildTime": 3, "color": 4876858
+  },
+  {
+    "id": "tank_trench", "name": "坦克壕沟", "kind": 43,
+    "hp": 500, "armorType": 3, "damage": 0, "range": 0, "cooldown": 1,
+    "attackType": 0, "splash": 0, "slow": 0.2, "projectile": false, "projectileSpeed": 0,
+    "vision": 5, "speed": 0, "size": { "x": 6.5, "y": 1.9, "z": 3.8 },
+    "costCrystal": 80, "costEnergy": 0, "supply": 0, "buildTime": 8, "color": 5917242
+  },
+  {
+    "id": "concrete_bunker", "name": "混凝土掩体", "kind": 44,
+    "hp": 1200, "armorType": 3, "damage": 24, "range": 17, "cooldown": 0.7,
+    "attackType": 1, "splash": 0, "slow": 0, "projectile": true, "projectileSpeed": 50,
+    "vision": 20, "speed": 0, "size": { "x": 5, "y": 4.6, "z": 5 },
+    "costCrystal": 380, "costEnergy": 100, "supply": 0, "buildTime": 20, "color": 9079434
+  },
+  {
+    "id": "airstrike_beacon", "name": "空袭信标", "kind": 45,
+    "hp": 60, "armorType": 0, "damage": 0, "range": 0, "cooldown": 1,
+    "attackType": 0, "splash": 0, "slow": 0, "projectile": false, "projectileSpeed": 0,
+    "vision": 8, "speed": 0, "size": { "x": 1.5, "y": 2.4, "z": 1.5 },
+    "costCrystal": 120, "costEnergy": 60, "supply": 0, "buildTime": 2, "color": 13382451
   }
 ]

@@ -20,36 +20,40 @@ const TEXTURE_IDS: Record<PbrKind, string> = {
   [PbrKind.Concrete]: 'brick_wall_10',
 };
 
-/** 异步加载 PBR 贴图集（缺图不报错，返回 null 通道）。 */
+/** 异步加载 PBR 贴图集（缺图不报错，返回 null 通道）。
+ *  默认只加载地形实际使用的 Ground（4 张，其余 5 套从未被渲染器引用，避免启动时白白解码 20 张 1k 贴图）。 */
 export async function loadPbrTextures(
   onProgress?: (r: number) => void,
+  kinds: readonly PbrKind[] = [PbrKind.Ground],
 ): Promise<Map<PbrKind, PbrSet>> {
   const loader = new THREE.TextureLoader();
   const result = new Map<PbrKind, PbrSet>();
-  const kinds = Object.keys(TEXTURE_IDS).map(Number) as PbrKind[];
-  const load = (url: string): Promise<THREE.Texture | null> =>
+  const load = (url: string, srgb = false): Promise<THREE.Texture | null> =>
     new Promise((resolve) => {
       loader.load(url, (t) => {
         t.wrapS = t.wrapT = THREE.RepeatWrapping;
-        t.colorSpace = THREE.SRGBColorSpace;
+        // 只有 albedo 是 sRGB；法线/粗糙度/AO 必须保持线性，否则会压暗并扭曲光照。
+        t.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace;
+        // 各向异性过滤：斜视角下 32× 平铺地面贴图保持清晰（默认 1 会明显发糊）。
+        t.anisotropy = 8;
         resolve(t);
       }, undefined, () => resolve(null));
     });
 
   let done = 0;
-  for (const kind of kinds) {
+  await Promise.all(kinds.map(async (kind) => {
     const id = TEXTURE_IDS[kind];
     const base = `assets/textures/pbr/${id}`;
     const [map, normalMap, roughnessMap, aoMap] = await Promise.all([
-      load(`${base}_diffuse.jpg`),
+      load(`${base}_diffuse.jpg`, true),
       load(`${base}_nor_gl.jpg`),
       load(`${base}_rough.jpg`),
       load(`${base}_ao.jpg`),
     ]);
     result.set(kind, { map, normalMap, roughnessMap, aoMap });
     done++;
-    onProgress?.(done / kinds.length);
-  }
+    onProgress?.(done / Math.max(1, kinds.length));
+  }));
   return result;
 }
 

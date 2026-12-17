@@ -22,9 +22,10 @@ win:
       arch: [x64]
   icon: build/icon.ico
 nsis:
+  artifactName: "RTS-Shooter-Setup-${version}.exe"
   oneClick: false
   allowToChangeInstallationDirectory: true
   createDesktopShortcut: true
   createStartMenuShortcut: true
 portable:
-  artifactName: "RTS-Shooter-Portable.exe"
+  artifactName: "RTS-Shooter-Portable-${version}.exe"

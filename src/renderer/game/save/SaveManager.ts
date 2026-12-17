@@ -1,6 +1,5 @@
 // 存档管理：通过 preload 白名单 API 保存/读取快照（无 Electron 时用 localStorage 兜底）。
-import type { GameSnapshot } from './SnapshotSerializer';
-import { serialize, deserialize } from './SnapshotSerializer';
+import { serialize, deserialize, parseSnapshot } from './SnapshotSerializer';
 import type { World } from '../core/World';
 
 export interface SaveApi {
@@ -8,10 +7,6 @@ export interface SaveApi {
   loadGame(name: string): Promise<string | null>;
   listSaves(): Promise<string[]>;
   deleteSave(name: string): Promise<boolean>;
-}
-
-declare global {
-  interface Window { api?: SaveApi; }
 }
 
 export class SaveManager {
@@ -30,7 +25,8 @@ export class SaveManager {
     else { try { json = localStorage.getItem(`rts-save-${name}`); } catch { /* ignore */ } }
     if (!json) return null;
     try {
-      const snap = JSON.parse(json) as GameSnapshot;
+      const snap = parseSnapshot(json);
+      if (!snap) return null;
       deserialize(world, snap);
       return { simTime: snap.simTime, tick: snap.tick };
     } catch (e) { console.error('读档失败', e); return null; }

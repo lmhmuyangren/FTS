@@ -1,12 +1,12 @@
 // 底部选中单位列表：头像 + 血量。数据从 game 的实时状态读取（每 0.1s 刷新由父组件触发）。
 import React from 'react';
 import type { Game } from '../core/Game';
-import { Config } from '../core/Config';
 import { UnitPortrait } from './UnitPortrait';
+import { t, type Lang } from './i18n';
 
-interface Props { game: Game; refresh: number }
+interface Props { game: Game; refresh: number; lang: Lang }
 
-export const SelectionPanel: React.FC<Props> = ({ game, refresh }) => {
+export const SelectionPanel: React.FC<Props> = ({ game, refresh, lang }) => {
   void refresh; // 触发重渲染
   const ids = game.selection.state.ids.slice(0, 12);
   return (
@@ -21,8 +21,7 @@ export const SelectionPanel: React.FC<Props> = ({ game, refresh }) => {
         />
       ))}
       {game.selection.state.ids.length > 12 && <span className="more">+{game.selection.state.ids.length - 12}</span>}
-      {ids.length === 0 && <span className="empty-hint">未选中单位</span>}
-      {Config.MAX_UNITS > 0 && null}
+      {ids.length === 0 && <span className="empty-hint">{t(lang, 'selection.empty')}</span>}
     </div>
   );
 };

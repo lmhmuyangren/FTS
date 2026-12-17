@@ -17,13 +17,20 @@ export class InputManager {
     window.addEventListener('keydown', (e) => {
       if (!this.keys.has(e.code)) this.justPressed.add(e.code);
       this.keys.add(e.code);
-      if (['Space', 'Tab', 'F1', 'F3', 'F11', 'Escape'].includes(e.code)) e.preventDefault();
+      if (['Space', 'Tab', 'F1', 'F3', 'F11', 'Escape', 'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'].includes(e.code)) e.preventDefault();
     });
     window.addEventListener('keyup', (e) => {
       this.keys.delete(e.code); this.justReleased.add(e.code);
     });
     canvas.addEventListener('mousemove', (e) => {
-      this.mouseDX = e.clientX - this.mouseX; this.mouseDY = e.clientY - this.mouseY;
+      // Pointer Lock 下 clientX/Y 固定，必须用 movementX/Y 才能得到相对位移。
+      if (document.pointerLockElement === canvas) {
+        this.mouseDX = e.movementX;
+        this.mouseDY = e.movementY;
+      } else {
+        this.mouseDX = e.clientX - this.mouseX;
+        this.mouseDY = e.clientY - this.mouseY;
+      }
       this.mouseX = e.clientX; this.mouseY = e.clientY;
     });
     canvas.addEventListener('mousedown', (e) => {

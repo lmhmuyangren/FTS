@@ -1,0 +1,28 @@
+{
+  "name": "SM_SupplyCrate",
+  "units": "meters",
+  "axis": "Blender Z-up, front -Y; glTF Y-up, front +Z",
+  "dimensions_m": [
+    1.25,
+    0.7875,
+    0.7725
+  ],
+  "low_tris": 5232,
+  "low_verts": 3450,
+  "high_tris": 133948,
+  "uv": {
+    "resolution": 1024,
+    "uv_area_sum": 0.64384,
+    "coverage_px": 675633,
+    "coverage_ratio": 0.6443,
+    "overlap_px": 0,
+    "overlap_ratio_of_covered": 0.0,
+    "bounds": [
+      0.0041,
+      0.0041,
+      0.9959,
+      0.9959
+    ],
+    "outside_0_1": false
+  }
+}

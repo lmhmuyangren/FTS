@@ -1,8 +1,8 @@
 {
   "mcpServers": {
     "blender": {
-      "_comment": "blender-mcp 现已更名为 mcp-for-blender；此可执行文件为官方兼容包装器，功能一致。",
-      "command": "C:\\dsh-tools\\uv-tools\\blender-mcp\\Scripts\\blender-mcp.exe",
+      "_comment": "blender-mcp 已更名为 mcp-for-blender，现直接使用官方入口 mcp-for-blender.exe（2.6.5）。",
+      "command": "C:\\dsh-tools\\uv-tools\\blender-mcp\\Scripts\\mcp-for-blender.exe",
       "args": [],
       "env": {
         "BLENDER_HOST": "localhost",

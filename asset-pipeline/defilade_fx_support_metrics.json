@@ -1,0 +1,219 @@
+{
+  "generator": "tools/blender/generate_defilade_*.py",
+  "group": "fx_support",
+  "count": 4,
+  "total_triangles_lod0": 2494,
+  "assets": [
+    {
+      "name": "SM_Fx_AirstrikeBeacon",
+      "group": "fx_support",
+      "runtime_glb": "src/renderer/assets/models/fx_support/airstrike_beacon.glb",
+      "pipeline_glb": "asset-pipeline/models/fx_support/SM_Fx_AirstrikeBeacon.glb",
+      "fbx": "asset-pipeline/models/fx_support/SM_Fx_AirstrikeBeacon.fbx",
+      "blend": "asset-pipeline/blend/fx_support/SM_Fx_AirstrikeBeacon.blend",
+      "runtime_bytes": 1546040,
+      "pipeline_bytes": 1697968,
+      "fbx_bytes": 1442828,
+      "dimensions_m": [
+        1.536,
+        1.478,
+        2.374
+      ],
+      "triangles": {
+        "LOD0": 1110,
+        "LOD1": 1110,
+        "LOD2": 1110
+      },
+      "lod_ratios": [
+        1.0,
+        1.0
+      ],
+      "vertices": 610,
+      "primitives": 19,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FxHazard",
+        "M_FxOlive",
+        "M_FxSteel",
+        "M_FxYellow",
+        "M_FxRedGlow",
+        "M_FxRedSmoke"
+      ],
+      "images": 13,
+      "uv": {
+        "min": [
+          0.0022,
+          0.0023
+        ],
+        "max": [
+          0.9979,
+          0.9394
+        ],
+        "coverage": 0.7209,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_Fx_AirstrikeBeacon-col)",
+      "seconds": 18.6
+    },
+    {
+      "name": "SM_Fx_SmokeScreen",
+      "group": "fx_support",
+      "runtime_glb": "src/renderer/assets/models/fx_support/smoke_screen.glb",
+      "pipeline_glb": "asset-pipeline/models/fx_support/SM_Fx_SmokeScreen.glb",
+      "fbx": "asset-pipeline/models/fx_support/SM_Fx_SmokeScreen.fbx",
+      "blend": "asset-pipeline/blend/fx_support/SM_Fx_SmokeScreen.blend",
+      "runtime_bytes": 905084,
+      "pipeline_bytes": 1011880,
+      "fbx_bytes": 853372,
+      "dimensions_m": [
+        4.792,
+        1.836,
+        2.404
+      ],
+      "triangles": {
+        "LOD0": 756,
+        "LOD1": 756,
+        "LOD2": 756
+      },
+      "lod_ratios": [
+        1.0,
+        1.0
+      ],
+      "vertices": 448,
+      "primitives": 10,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FxOlive",
+        "M_FxYellow",
+        "M_FxSmokeCard"
+      ],
+      "images": 7,
+      "uv": {
+        "min": [
+          0.0021,
+          0.0021
+        ],
+        "max": [
+          0.9982,
+          0.9846
+        ],
+        "coverage": 0.7528,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_Fx_SmokeScreen-col)",
+      "seconds": 3.1
+    },
+    {
+      "name": "SM_Fx_ShockwaveRing",
+      "group": "fx_support",
+      "runtime_glb": "src/renderer/assets/models/fx_support/shockwave_ring.glb",
+      "pipeline_glb": "asset-pipeline/models/fx_support/SM_Fx_ShockwaveRing.glb",
+      "fbx": "asset-pipeline/models/fx_support/SM_Fx_ShockwaveRing.fbx",
+      "blend": "asset-pipeline/blend/fx_support/SM_Fx_ShockwaveRing.blend",
+      "runtime_bytes": 660112,
+      "pipeline_bytes": 705740,
+      "fbx_bytes": 544380,
+      "dimensions_m": [
+        3.4,
+        3.4,
+        1.292
+      ],
+      "triangles": {
+        "LOD0": 168,
+        "LOD1": 168,
+        "LOD2": 168
+      },
+      "lod_ratios": [
+        1.0,
+        1.0
+      ],
+      "vertices": 140,
+      "primitives": 13,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FxShockwave",
+        "M_FxScorch",
+        "M_FxDust",
+        "M_FxDebris"
+      ],
+      "images": 5,
+      "uv": {
+        "min": [
+          0.0016,
+          0.0016
+        ],
+        "max": [
+          0.9984,
+          0.9588
+        ],
+        "coverage": 0.8609,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_Fx_ShockwaveRing-col)",
+      "seconds": 1.0
+    },
+    {
+      "name": "SM_Fx_ExplosionHD",
+      "group": "fx_support",
+      "runtime_glb": "src/renderer/assets/models/fx_support/explosion_hd.glb",
+      "pipeline_glb": "asset-pipeline/models/fx_support/SM_Fx_ExplosionHD.glb",
+      "fbx": "asset-pipeline/models/fx_support/SM_Fx_ExplosionHD.fbx",
+      "blend": "asset-pipeline/blend/fx_support/SM_Fx_ExplosionHD.blend",
+      "runtime_bytes": 788024,
+      "pipeline_bytes": 892808,
+      "fbx_bytes": 657468,
+      "dimensions_m": [
+        3.623,
+        3.745,
+        3.175
+      ],
+      "triangles": {
+        "LOD0": 460,
+        "LOD1": 460,
+        "LOD2": 460
+      },
+      "lod_ratios": [
+        1.0,
+        1.0
+      ],
+      "vertices": 328,
+      "primitives": 19,
+      "materials": [
+        "M_CollisionProxy",
+        "M_FxShockwave",
+        "M_FxScorch",
+        "M_FxFlare",
+        "M_FxSmokeDark",
+        "M_FxDebris",
+        "M_FxRedGlow"
+      ],
+      "images": 6,
+      "uv": {
+        "min": [
+          0.002,
+          0.002
+        ],
+        "max": [
+          0.998,
+          0.9967
+        ],
+        "coverage": 0.7768,
+        "inside01": true,
+        "uv_layers": 1
+      },
+      "units": "meters",
+      "axis": "Blender Z-up front -Y; glTF Y-up front +Z; origin at ground centre",
+      "collision": "bbox box (SM_Fx_ExplosionHD-col)",
+      "seconds": 3.6
+    }
+  ]
+}

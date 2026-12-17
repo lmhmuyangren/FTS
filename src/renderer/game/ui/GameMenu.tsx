@@ -1,13 +1,18 @@
 // 主菜单 / 设置 / 暂停 / 胜负结算界面。
-import React, { useState } from 'react';
+import React from 'react';
 import type { Game, GameOptions } from '../core/Game';
 import type { Quality } from '../render/Renderer';
+import { MAP_IDS } from '../data/DataLoader';
 import { t, type Lang } from './i18n';
+import type { Settings } from './Settings';
 
 interface Props {
   game: Game;
   lang: Lang;
   setLang: (l: Lang) => void;
+  settings: Settings;
+  onSettings: (patch: Partial<Settings>) => void;
+  getOptions: () => GameOptions;
   onStart: (o: GameOptions) => void;
   onQuit: () => void;
   phase: 'menu' | 'settings' | 'playing' | 'paused' | 'over';
@@ -15,11 +20,9 @@ interface Props {
   winner: number | null;
 }
 
-export const GameMenu: React.FC<Props> = ({ game, lang, setLang, onStart, onQuit, phase, setPhase, winner }) => {
-  const [difficulty, setDifficulty] = useState<GameOptions['difficulty']>('normal');
-  const [quality, setQuality] = useState<Quality>('medium');
-  const [volume, setVolume] = useState(0.5);
-
+export const GameMenu: React.FC<Props> = ({
+  game, lang, setLang, settings, onSettings, getOptions, onStart, onQuit, phase, setPhase, winner,
+}) => {
   if (phase === 'playing') return null;
 
   if (phase === 'over') {
@@ -27,9 +30,7 @@ export const GameMenu: React.FC<Props> = ({ game, lang, setLang, onStart, onQuit
       <div className="overlay">
         <div className="menu-panel">
           <h1 className={winner === 1 ? 'victory' : 'defeat'}>{t(lang, winner === 1 ? 'game.victory' : 'game.defeat')}</h1>
-          <button onClick={() => { onStart({ difficulty, faction: 'alliance', quality }); setPhase('playing'); }}>
-            {t(lang, 'game.continue')}
-          </button>
+          <button onClick={() => onStart(getOptions())}>{t(lang, 'game.continue')}</button>
           <button onClick={() => setPhase('menu')}>{t(lang, 'game.menu')}</button>
         </div>
       </div>
@@ -41,12 +42,15 @@ export const GameMenu: React.FC<Props> = ({ game, lang, setLang, onStart, onQuit
       <div className="overlay">
         <div className="menu-panel">
           <h1>{t(lang, 'pause.title')}</h1>
-          <button onClick={() => { game.togglePause(); setPhase('playing'); }}>{t(lang, 'pause.resume')}</button>
-          <button onClick={() => { void game.save('autosave'); }}>{t(lang, 'pause.save')}</button>
-          <button onClick={() => { void game.load('autosave'); }}>{t(lang, 'pause.load')}</button>
-          <button onClick={() => { game.restart({ difficulty, faction: 'alliance', quality }); setPhase('playing'); }}>
-            {t(lang, 'pause.restart')}
-          </button>
+          <button onClick={() => { game.setPaused(false); setPhase('playing'); }}>{t(lang, 'pause.resume')}</button>
+          <button onClick={() => { void game.save('autosave').then((ok) => {
+            game.world.events.emit('toast', { text: t(lang, ok ? 'toast.saved' : 'toast.saveFailed'), duration: 1.5 });
+          }); }}>{t(lang, 'pause.save')}</button>
+          <button onClick={() => { void game.load('autosave').then((ok) => {
+            game.world.events.emit('toast', { text: t(lang, ok ? 'toast.loaded' : 'toast.loadFailed'), duration: 1.5 });
+            if (ok) { game.setPaused(false); setPhase('playing'); }
+          }); }}>{t(lang, 'pause.load')}</button>
+          <button onClick={() => { onStart(getOptions()); }}>{t(lang, 'pause.restart')}</button>
           <button onClick={() => setPhase('menu')}>{t(lang, 'pause.menu')}</button>
         </div>
       </div>
@@ -59,15 +63,15 @@ export const GameMenu: React.FC<Props> = ({ game, lang, setLang, onStart, onQuit
         <div className="menu-panel">
           <h1>{t(lang, 'menu.settings')}</h1>
           <label>{t(lang, 'settings.quality')}
-            <select value={quality} onChange={(e) => { const q = e.target.value as Quality; setQuality(q); game.setQuality(q); }}>
+            <select value={settings.quality} onChange={(e) => onSettings({ quality: e.target.value as Quality })}>
               <option value="low">{t(lang, 'settings.low')}</option>
               <option value="medium">{t(lang, 'settings.medium')}</option>
               <option value="high">{t(lang, 'settings.high')}</option>
             </select>
           </label>
           <label>{t(lang, 'settings.volume')}
-            <input type="range" min={0} max={1} step={0.05} value={volume}
-              onChange={(e) => { const v = Number(e.target.value); setVolume(v); game.setVolume(v); }} />
+            <input type="range" min={0} max={1} step={0.05} value={settings.volume}
+              onChange={(e) => onSettings({ volume: Number(e.target.value) })} />
           </label>
           <label>{t(lang, 'settings.language')}
             <select value={lang} onChange={(e) => setLang(e.target.value as Lang)}>
@@ -75,6 +79,7 @@ export const GameMenu: React.FC<Props> = ({ game, lang, setLang, onStart, onQuit
             </select>
           </label>
           <button onClick={() => setPhase('menu')}>{t(lang, 'settings.back')}</button>
+          {window.api?.openLogs && <button onClick={() => window.api?.openLogs()}>{t(lang, 'settings.openLogs')}</button>}
         </div>
       </div>
     );
@@ -85,18 +90,25 @@ export const GameMenu: React.FC<Props> = ({ game, lang, setLang, onStart, onQuit
       <div className="menu-panel">
         <h1>{t(lang, 'menu.title')}</h1>
         <p className="subtitle">{t(lang, 'menu.subtitle')}</p>
-        <label>{t(lang, 'menu.map')}<select defaultValue="arena01"><option value="arena01">竞技场 01</option></select></label>
+        <label>{t(lang, 'menu.map')}
+          <select value={settings.mapId} onChange={(e) => onSettings({ mapId: e.target.value })}>
+            {MAP_IDS.map((id) => <option key={id} value={id}>{t(lang, `map.${id}`)}</option>)}
+          </select>
+        </label>
         <label>{t(lang, 'menu.difficulty')}
-          <select value={difficulty} onChange={(e) => setDifficulty(e.target.value as GameOptions['difficulty'])}>
+          <select value={settings.difficulty} onChange={(e) => onSettings({ difficulty: e.target.value as GameOptions['difficulty'] })}>
             <option value="easy">{t(lang, 'menu.easy')}</option>
             <option value="normal">{t(lang, 'menu.normal')}</option>
             <option value="hard">{t(lang, 'menu.hard')}</option>
           </select>
         </label>
-        <label>{t(lang, 'menu.faction')}<select defaultValue="alliance"><option value="alliance">联盟</option><option value="horde">部落</option></select></label>
-        <button className="primary" onClick={() => { onStart({ difficulty, faction: 'alliance', quality }); setPhase('playing'); }}>
-          {t(lang, 'menu.start')}
-        </button>
+        <label>{t(lang, 'menu.faction')}
+          <select value={settings.faction} onChange={(e) => onSettings({ faction: e.target.value })}>
+            <option value="alliance">{t(lang, 'faction.alliance')}</option>
+            <option value="horde">{t(lang, 'faction.horde')}</option>
+          </select>
+        </label>
+        <button className="primary" onClick={() => onStart(getOptions())}>{t(lang, 'menu.start')}</button>
         <button onClick={() => setPhase('settings')}>{t(lang, 'menu.settings')}</button>
         <button onClick={onQuit}>{t(lang, 'menu.quit')}</button>
       </div>

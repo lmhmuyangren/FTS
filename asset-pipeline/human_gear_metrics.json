@@ -1,0 +1,616 @@
+{
+  "blend": "src/renderer/assets/models/human/soldier_equipped.blend",
+  "source": "src/renderer/assets/models/human/soldier_rigged.blend",
+  "pieces_count": 83,
+  "total_gear_tris": 18904,
+  "mask": {
+    "removed_faces": 9060,
+    "remaining_tris": 8636,
+    "covered_verts": 9085,
+    "safety_unmasked": 0
+  },
+  "worksuit_camo_bake": true,
+  "worksuit_material": "M_Human_Worksuit",
+  "source_pieces": [
+    {
+      "name": "Human.sleeve_l",
+      "tris": 740
+    },
+    {
+      "name": "Human.sleeve_r",
+      "tris": 740
+    },
+    {
+      "name": "Human.glove_l",
+      "tris": 2902
+    },
+    {
+      "name": "Human.glove_r",
+      "tris": 2902
+    },
+    {
+      "name": "Human.helmet",
+      "tris": 1728
+    },
+    {
+      "name": "Human.helmettrim",
+      "tris": 384
+    },
+    {
+      "name": "Human.helmetband",
+      "tris": 384
+    },
+    {
+      "name": "Human.helmetmount",
+      "tris": 108
+    },
+    {
+      "name": "Human.helmetmountplate",
+      "tris": 44
+    },
+    {
+      "name": "Human.helmetrail_l",
+      "tris": 108
+    },
+    {
+      "name": "Human.helmetbolt_l0",
+      "tris": 44
+    },
+    {
+      "name": "Human.helmetbolt_l1",
+      "tris": 44
+    },
+    {
+      "name": "Human.helmetrail_r",
+      "tris": 108
+    },
+    {
+      "name": "Human.helmetbolt_r0",
+      "tris": 44
+    },
+    {
+      "name": "Human.helmetbolt_r1",
+      "tris": 44
+    },
+    {
+      "name": "Human.chinstrap_l",
+      "tris": 148
+    },
+    {
+      "name": "Human.chinstrap_r",
+      "tris": 148
+    },
+    {
+      "name": "Human.chincup",
+      "tris": 188
+    },
+    {
+      "name": "Human.gaiter",
+      "tris": 1008
+    },
+    {
+      "name": "Human.vest",
+      "tris": 1152
+    },
+    {
+      "name": "Human.veststrap_l",
+      "tris": 204
+    },
+    {
+      "name": "Human.packstrap_l",
+      "tris": 196
+    },
+    {
+      "name": "Human.packbuckle_l",
+      "tris": 108
+    },
+    {
+      "name": "Human.packbuckle_metal_l",
+      "tris": 44
+    },
+    {
+      "name": "Human.veststrap_r",
+      "tris": 204
+    },
+    {
+      "name": "Human.packstrap_r",
+      "tris": 196
+    },
+    {
+      "name": "Human.packbuckle_r",
+      "tris": 108
+    },
+    {
+      "name": "Human.packbuckle_metal_r",
+      "tris": 44
+    },
+    {
+      "name": "Human.sternumstrap",
+      "tris": 100
+    },
+    {
+      "name": "Human.sternumbuckle",
+      "tris": 108
+    },
+    {
+      "name": "Human.magpouch_1",
+      "tris": 108
+    },
+    {
+      "name": "Human.magflap_1",
+      "tris": 44
+    },
+    {
+      "name": "Human.magtab_1",
+      "tris": 44
+    },
+    {
+      "name": "Human.magpouch_2",
+      "tris": 108
+    },
+    {
+      "name": "Human.magflap_2",
+      "tris": 44
+    },
+    {
+      "name": "Human.magtab_2",
+      "tris": 44
+    },
+    {
+      "name": "Human.magpouch_3",
+      "tris": 108
+    },
+    {
+      "name": "Human.magflap_3",
+      "tris": 44
+    },
+    {
+      "name": "Human.magtab_3",
+      "tris": 44
+    },
+    {
+      "name": "Human.adminpouch",
+      "tris": 108
+    },
+    {
+      "name": "Human.adminflap",
+      "tris": 44
+    },
+    {
+      "name": "Human.nametape",
+      "tris": 44
+    },
+    {
+      "name": "Human.patchchest",
+      "tris": 44
+    },
+    {
+      "name": "Human.molle_l_1085",
+      "tris": 52
+    },
+    {
+      "name": "Human.molle_l_1130",
+      "tris": 52
+    },
+    {
+      "name": "Human.molle_l_1175",
+      "tris": 52
+    },
+    {
+      "name": "Human.molle_r_1085",
+      "tris": 52
+    },
+    {
+      "name": "Human.molle_r_1130",
+      "tris": 52
+    },
+    {
+      "name": "Human.molle_r_1175",
+      "tris": 52
+    },
+    {
+      "name": "Human.radio",
+      "tris": 108
+    },
+    {
+      "name": "Human.radiopouch",
+      "tris": 108
+    },
+    {
+      "name": "Human.radiodisplay",
+      "tris": 44
+    },
+    {
+      "name": "Human.antenna_base",
+      "tris": 28
+    },
+    {
+      "name": "Human.antenna",
+      "tris": 20
+    },
+    {
+      "name": "Human.backpack",
+      "tris": 188
+    },
+    {
+      "name": "Human.backpack_flap",
+      "tris": 108
+    },
+    {
+      "name": "Human.backpack_pocket_l",
+      "tris": 108
+    },
+    {
+      "name": "Human.backpack_strap_l",
+      "tris": 44
+    },
+    {
+      "name": "Human.backpack_buckle_l",
+      "tris": 44
+    },
+    {
+      "name": "Human.backpack_pocketstrap_l",
+      "tris": 44
+    },
+    {
+      "name": "Human.backpack_pocketbuckle_l",
+      "tris": 44
+    },
+    {
+      "name": "Human.backpack_pocket_r",
+      "tris": 108
+    },
+    {
+      "name": "Human.backpack_strap_r",
+      "tris": 44
+    },
+    {
+      "name": "Human.backpack_buckle_r",
+      "tris": 44
+    },
+    {
+      "name": "Human.backpack_pocketstrap_r",
+      "tris": 44
+    },
+    {
+      "name": "Human.backpack_pocketbuckle_r",
+      "tris": 44
+    },
+    {
+      "name": "Human.backpack_comp_1245",
+      "tris": 44
+    },
+    {
+      "name": "Human.backpack_comp_1095",
+      "tris": 44
+    },
+    {
+      "name": "Human.packhandle",
+      "tris": 116
+    },
+    {
+      "name": "Human.belt",
+      "tris": 512
+    },
+    {
+      "name": "Human.buckle",
+      "tris": 108
+    },
+    {
+      "name": "Human.hip_l",
+      "tris": 108
+    },
+    {
+      "name": "Human.hipflap_l",
+      "tris": 44
+    },
+    {
+      "name": "Human.hip_r",
+      "tris": 108
+    },
+    {
+      "name": "Human.hipflap_r",
+      "tris": 44
+    },
+    {
+      "name": "Human.kneepad_l",
+      "tris": 188
+    },
+    {
+      "name": "Human.kneecap_l",
+      "tris": 188
+    },
+    {
+      "name": "Human.kneepad_r",
+      "tris": 188
+    },
+    {
+      "name": "Human.kneecap_r",
+      "tris": 188
+    },
+    {
+      "name": "Human.patchbase_l",
+      "tris": 108
+    },
+    {
+      "name": "Human.patch_l",
+      "tris": 108
+    },
+    {
+      "name": "Human.patchbase_r",
+      "tris": 108
+    },
+    {
+      "name": "Human.patch_r",
+      "tris": 108
+    }
+  ],
+  "merged_meshes": [
+    {
+      "name": "Gear_Sleeves",
+      "tris": 1480,
+      "verts": 740,
+      "materials": [
+        "M_Human_Camo"
+      ],
+      "vertex_groups": [
+        "hand_l",
+        "hand_r",
+        "lowerarm_l",
+        "lowerarm_r",
+        "upperarm_l",
+        "upperarm_r"
+      ],
+      "unweighted_verts": 0,
+      "uv": {
+        "u": [
+          0.0087,
+          0.96
+        ],
+        "v": [
+          0.0174,
+          0.9826
+        ],
+        "inside_0_1": true
+      }
+    },
+    {
+      "name": "Gear_LeatherGear",
+      "tris": 7392,
+      "verts": 3726,
+      "materials": [
+        "M_Human_Leather"
+      ],
+      "vertex_groups": [
+        "hand_l",
+        "hand_r",
+        "head",
+        "index_01_l",
+        "index_01_r",
+        "index_02_l",
+        "index_02_r",
+        "index_03_l",
+        "index_03_r",
+        "lowerarm_l",
+        "lowerarm_r",
+        "middle_01_l",
+        "middle_01_r",
+        "middle_02_l",
+        "middle_02_r",
+        "middle_03_l",
+        "middle_03_r",
+        "pelvis",
+        "pinky_01_l",
+        "pinky_01_r",
+        "pinky_02_l",
+        "pinky_02_r",
+        "pinky_03_l",
+        "pinky_03_r",
+        "ring_01_l",
+        "ring_01_r",
+        "ring_02_l",
+        "ring_02_r",
+        "ring_03_l",
+        "ring_03_r",
+        "spine_02",
+        "spine_03",
+        "thigh_l",
+        "thigh_r",
+        "thumb_01_l",
+        "thumb_01_r",
+        "thumb_02_l",
+        "thumb_02_r",
+        "thumb_03_l",
+        "thumb_03_r"
+      ],
+      "unweighted_verts": 0,
+      "uv": {
+        "u": [
+          0.0035,
+          0.9962
+        ],
+        "v": [
+          0.0038,
+          0.9835
+        ],
+        "inside_0_1": true
+      }
+    },
+    {
+      "name": "Gear_Helmet",
+      "tris": 1728,
+      "verts": 866,
+      "materials": [
+        "M_Human_Helmet"
+      ],
+      "vertex_groups": [
+        "head"
+      ],
+      "unweighted_verts": 0,
+      "uv": {
+        "u": [
+          0.0054,
+          0.9631
+        ],
+        "v": [
+          0.0054,
+          0.9946
+        ],
+        "inside_0_1": true
+      }
+    },
+    {
+      "name": "Gear_NylonGear",
+      "tris": 2696,
+      "verts": 1392,
+      "materials": [
+        "M_Human_Nylon"
+      ],
+      "vertex_groups": [
+        "head",
+        "spine_02",
+        "spine_03",
+        "thigh_l",
+        "thigh_r",
+        "upperarm_l",
+        "upperarm_r"
+      ],
+      "unweighted_verts": 0,
+      "uv": {
+        "u": [
+          0.0029,
+          0.9642
+        ],
+        "v": [
+          0.003,
+          0.9969
+        ],
+        "inside_0_1": true
+      }
+    },
+    {
+      "name": "Gear_ClothGear",
+      "tris": 1392,
+      "verts": 696,
+      "materials": [
+        "M_Human_Cloth"
+      ],
+      "vertex_groups": [
+        "head",
+        "neck_01"
+      ],
+      "unweighted_verts": 0,
+      "uv": {
+        "u": [
+          0.0083,
+          0.9915
+        ],
+        "v": [
+          0.0167,
+          0.9833
+        ],
+        "inside_0_1": true
+      }
+    },
+    {
+      "name": "Gear_MetalGear",
+      "tris": 772,
+      "verts": 416,
+      "materials": [
+        "M_Human_Metal"
+      ],
+      "vertex_groups": [
+        "head",
+        "pelvis",
+        "spine_02",
+        "spine_03"
+      ],
+      "unweighted_verts": 0,
+      "uv": {
+        "u": [
+          0.0037,
+          0.9961
+        ],
+        "v": [
+          0.0037,
+          0.9962
+        ],
+        "inside_0_1": true
+      }
+    },
+    {
+      "name": "Gear_Vest",
+      "tris": 1964,
+      "verts": 992,
+      "materials": [
+        "M_Human_Vest"
+      ],
+      "vertex_groups": [
+        "spine_02",
+        "spine_03"
+      ],
+      "unweighted_verts": 0,
+      "uv": {
+        "u": [
+          0.0053,
+          0.9948
+        ],
+        "v": [
+          0.0082,
+          0.986
+        ],
+        "inside_0_1": true
+      }
+    },
+    {
+      "name": "Gear_Pouches",
+      "tris": 1220,
+      "verts": 640,
+      "materials": [
+        "M_Human_Canvas"
+      ],
+      "vertex_groups": [
+        "pelvis",
+        "spine_02",
+        "spine_03"
+      ],
+      "unweighted_verts": 0,
+      "uv": {
+        "u": [
+          0.0039,
+          0.9716
+        ],
+        "v": [
+          0.0038,
+          0.9961
+        ],
+        "inside_0_1": true
+      }
+    },
+    {
+      "name": "Gear_PatchGear",
+      "tris": 260,
+      "verts": 136,
+      "materials": [
+        "M_Human_Patch"
+      ],
+      "vertex_groups": [
+        "spine_03",
+        "upperarm_l",
+        "upperarm_r"
+      ],
+      "unweighted_verts": 0,
+      "uv": {
+        "u": [
+          0.0076,
+          0.9924
+        ],
+        "v": [
+          0.0076,
+          0.915
+        ],
+        "inside_0_1": true
+      }
+    }
+  ]
+}
