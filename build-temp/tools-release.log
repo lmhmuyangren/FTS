@@ -1,0 +1,14 @@
+RELEASE 486346363 https://github.com/lmhmuyangren/FTS/releases/tag/dev-tools-2026-12-17 tag dev-tools-2026-12-17
+UPLOAD blender-4.5.5-windows-x64.zip (380.4 MB) ...
+  OK blender-4.5.5-windows-x64.zip 398872872 https://github.com/lmhmuyangren/FTS/releases/download/dev-tools-2026-12-17/blender-4.5.5-windows-x64.zip
+UPLOAD blender-4.5.5-windows-x64-with-mpfb.zip (435.9 MB) ...
+  OK blender-4.5.5-windows-x64-with-mpfb.zip 457089125 https://github.com/lmhmuyangren/FTS/releases/download/dev-tools-2026-12-17/blender-4.5.5-windows-x64-with-mpfb.zip
+UPLOAD godot-4.5.1-stable-win64.zip (73.3 MB) ...
+  OK godot-4.5.1-stable-win64.zip 76900209 https://github.com/lmhmuyangren/FTS/releases/download/dev-tools-2026-12-17/godot-4.5.1-stable-win64.zip
+UPLOAD blender_mcp_addon.py (0.4 MB) ...
+  OK blender_mcp_addon.py 385149 https://github.com/lmhmuyangren/FTS/releases/download/dev-tools-2026-12-17/blender_mcp_addon.py
+FINAL https://github.com/lmhmuyangren/FTS/releases/tag/dev-tools-2026-12-17 assets:
+  - blender-4.5.5-windows-x64-with-mpfb.zip 457089125 uploaded https://github.com/lmhmuyangren/FTS/releases/download/dev-tools-2026-12-17/blender-4.5.5-windows-x64-with-mpfb.zip
+  - blender-4.5.5-windows-x64.zip 398872872 uploaded https://github.com/lmhmuyangren/FTS/releases/download/dev-tools-2026-12-17/blender-4.5.5-windows-x64.zip
+  - blender_mcp_addon.py 385149 uploaded https://github.com/lmhmuyangren/FTS/releases/download/dev-tools-2026-12-17/blender_mcp_addon.py
+  - godot-4.5.1-stable-win64.zip 76900209 uploaded https://github.com/lmhmuyangren/FTS/releases/download/dev-tools-2026-12-17/godot-4.5.1-stable-win64.zip
