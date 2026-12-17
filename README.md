@@ -34,6 +34,19 @@ SHA-256：
 - 审阅/实机截图与过程产物：`screenshots/`（263 个文件）、`build-temp/` 下的渲染图 `renders/`、`fxtex/`、贴图优化前原始 GLB 备份 `glb-backup-pre-opt/`（69 个）、Defilade MOD 源模型 `defilade-mods/`（5 个）、`UAL1.blend`、验证脚本（`play-session.mjs`、`verify-defilade-runtime.mjs`、`verify-packaged.mjs`、`measure-load.mjs` 等）与构建日志均已入库
 - 未入库（可重建 / 临时 / 第三方下载缓存）：`node_modules/`、`out/`、`dist/`（可运行版本见 Release）、`build-temp/` 下的 `polyhaven/`、`downloads/`、`makehuman_assets/`、`mpfb-resources/`、`blender-temp/`、`blender-tmp/`、`other_app_snapshot/`、`git-sha1-backup/`、`tools/godot_verify/assets/`（`sync_assets.py` 生成的模型副本）、`test-results/` 与 `*.blend1` 自动备份
 
+## 开发工具（dsh/tools）
+
+项目使用的第三方开发工具（`dsh/tools`，约 1.5 GB）随 Release 发布：[dev-tools-2026-12-17](https://github.com/lmhmuyangren/FTS/releases/tag/dev-tools-2026-12-17)
+
+| Release 附件 | 大小 | 说明 |
+|---|---|---|
+| `blender-4.5.5-windows-x64.zip` | 398.9 MB | Blender 4.5.5 便携版官方压缩包原文件（`dsh/tools` 原始文件） |
+| `blender-4.5.5-windows-x64-with-mpfb.zip` | 457.1 MB | 解压后的 Blender 4.5.5 便携版目录（含已安装的 `4.5/extensions/user_default/mpfb` 扩展），解压即用 |
+| `godot-4.5.1-stable-win64.zip` | 76.9 MB | Godot 4.5.1 主程序 + 控制台程序（用于 `tools/godot_verify` 导入验证） |
+| `blender_mcp_addon.py` | 385 KB | mcp-for-blender（原 blender-mcp）Blender 插件，GPL-3.0-or-later；仓库内副本见 `tools/blender-mcp/blender_mcp_addon.py` |
+
+> 说明：这些是第三方可执行文件/压缩包（单文件最大 457 MB，超出 Git 100 MB 限制且不适合占用 Git LFS 配额），因此以 Release 附件形式备份，不进入 git 对象库。
+
 ---
 
 ## 快速开始
