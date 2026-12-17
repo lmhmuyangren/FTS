@@ -1,0 +1,63 @@
+--- phase 0 开始游戏
+LOADINFO {"loadStats":{"pbrMs":48,"coreMs":1952,"backgroundMs":0,"backgroundDone":true},"loaded":75,"failed":[],"maps":{"classes":4,"props":19,"vehicles":15,"buildings":19,"weapons":6,"fx":9},"gl":"ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001638) Direct3D11 vs_5_0 ps_5_0, D3D11)"}
+PASS  进入对局加载时间 < 15s  :: tLoad=3242ms core=1952ms pbr=48ms
+PASS  全部模型就绪且无失败  :: {"classes":4,"props":19,"vehicles":15,"buildings":19,"weapons":6,"fx":9} loaded=75
+PASS  开局英雄/工程兵使用骨骼模型（无占位胶囊）  :: {"animated":6,"props":40,"buildings":2,"fps":92}
+--- phase 1 选择与采集
+PASS  开局 5 个工程兵  :: n=5
+PASS  左键点选工程兵  :: {"ids":[4],"kinds":[1]}
+PASS  拖拽框选多个工程兵  :: selected=6
+PASS  右键晶体矿 → 工人开始前往采集  :: moving/harvesting=10
+--- phase 2 英雄模式
+PASS  Tab 进入英雄模式（相机切到越肩）  :: {"heroMode":true,"camHero":true,"activeIsHero":true,"camPos":[-76,4,90],"hid":2,"x":-73.77764129638672,"z":85.41492462158203,"ammo":30,"maxAmmo":30}
+PASS  英雄相机位于英雄身后低空  :: [-76,4,90]
+PASS  英雄 WASD 移动  :: moved=6.53m
+PASS  英雄左键射击消耗弹药  :: ammo 30 -> 26
+PASS  英雄 R 换弹开始  :: reloadTimer=1.63
+PASS  换弹完成弹匣补满  :: ammo=30
+PASS  G 投掷手雷生成投射物  :: projectiles=1
+PASS  Q/E 技能进入冷却  :: q=7.4 e=11.6
+PASS  F 冲刺位移  :: d=5.0
+PASS  模型特效实例激活（爆炸/冲击波/烟幕）  :: activeFx=8
+PASS  Tab 返回 RTS 视角
+--- phase 2b 晶体入库
+PASS  工人采集并把晶体运回基地（晶体 > 500）
+--- phase 3 生产与取消
+PASS  点击主基地选中
+PASS  命令卡训练工程兵入队  :: queueLen=1
+PASS  取消生产退款（队列 3→2，晶体 +50）  :: {"queue3":3,"before":400,"after":{"len":2,"crystal":450}}
+PASS  工程兵生产完成并出现在基地旁  :: crystalAfter=450
+--- phase 4 建造兵营
+PASS  选中工程兵
+PASS  点击「兵营」进入放置模式  :: buildKind=6
+PASS  右键放置兵营工地  :: [{"id":30,"done":0}]
+PASS  兵营施工完成（工人走到工地 → 进度条走完）
+--- phase 5 兵营训练
+TRAIN-DBG 步兵 {"q":[2,0,0,0],"len":1,"timer":0.20000000298023224,"kind":6,"done":1,"supply":7,"crystal":190,"energy":200}
+PASS  步兵 生产完成
+PASS  医疗兵 生产完成
+--- phase 6 铁丝网
+PASS  建造 铁丝网 完成
+PASS  铁丝网建造完成
+--- phase 7 建筑与信标
+PASS  建造 战车工厂 完成
+PASS  建造 直升机坪 完成
+PASS  空袭信标：放置 → 空袭 → 自毁
+--- phase 8 载具与直升机
+TRAIN-DBG 步兵战车 {"q":[16,0,0,0],"len":1,"timer":0.23333333432674408,"kind":7,"done":1,"supply":11,"crystal":49120,"energy":49660}
+PASS  步兵战车 生产完成
+TRAIN-DBG 武装直升机 {"q":[30,0,0,0],"len":1,"timer":0.20000000298023224,"kind":29,"done":1,"supply":15,"crystal":48850,"energy":49500}
+PASS  武装直升机 生产完成
+PASS  武装直升机悬停在地形上方（py > 6）  :: py=10.061395645141602
+--- phase 9 暂停存读档
+PASS  ESC 打开暂停菜单
+PASS  暂停菜单保存成功（autosave 写入）  :: {"paused":true,"saves":["autosave"]}
+PASS  暂停菜单继续游戏
+PASS  暂停菜单读取存档并恢复运行  :: {"paused":false,"alive":47,"t":146.89999999999424}
+--- phase 10 全类型渲染检查
+PASS  批量生成全部剩余类型（渲染器识别）  :: {"bulk":{"spawned":36},"finalRender":{"buildings":23,"vehicles":18,"animated":18,"fps":34,"fxActive":0,"loaded":75,"failed":[]}}
+--- phase 11 实机战斗回归
+PASS  布置战斗回归场景
+PASS  主战坦克（投射物武器）自动索敌并伤害敌方步兵  :: {"before":[100,100,100,100],"after":[22,48,40,48]}
+PASS  全程无页面错误
+PLAY SUMMARY total=45 passed=45 failed=0

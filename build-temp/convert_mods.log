@@ -1,0 +1,116 @@
+BlenderMCP addon registered
+17:45:15 | INFO: Data are loaded, start creating Blender stuff
+17:45:15 | INFO: Blender create Mesh node Object_0
+17:45:15 | INFO: Blender create Mesh node Object_1
+17:45:15 | INFO: Blender create Mesh node Object_2
+17:45:15 | INFO: Blender create Mesh node Object_3
+17:45:15 | INFO: Blender create Mesh node Object_4
+17:45:15 | INFO: Blender create Mesh node Object_5
+17:45:15 | INFO: Blender create Mesh node Object_6
+17:45:15 | INFO: Blender create Mesh node Object_7
+17:45:15 | INFO: glTF import finished in 0.09s
+INFO Draco is available, use library at D:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at D:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+17:45:16 | INFO: Starting glTF 2.0 export
+17:45:16 | INFO: Extracting primitive: SM_Vehicle_MLRS_HIMARS_LOD0_Mesh
+17:45:16 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:45:16 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:45:16 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:45:16 | INFO: Primitives created: 3
+17:45:16 | INFO: Finished glTF 2.0 export in 0.2723679542541504 s
+
+17:45:16 | INFO: Starting glTF 2.0 export
+17:45:16 | INFO: Extracting primitive: SM_Vehicle_MLRS_HIMARS-col_Collision
+17:45:16 | INFO: Primitives created: 1
+17:45:16 | INFO: Extracting primitive: SM_Vehicle_MLRS_HIMARS_LOD0_Mesh
+17:45:16 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:45:16 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:45:16 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:45:16 | INFO: Primitives created: 3
+17:45:16 | INFO: Extracting primitive: SM_Vehicle_MLRS_HIMARS_LOD1_Mesh
+17:45:16 | INFO: Primitives created: 3
+17:45:16 | INFO: Extracting primitive: SM_Vehicle_MLRS_HIMARS_LOD2_Mesh
+17:45:16 | INFO: Primitives created: 3
+17:45:16 | INFO: Finished glTF 2.0 export in 0.13625264167785645 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\vehicles\\SM_Vehicle_MLRS_HIMARS.fbx'
+export finished in 0.0600 sec.
+Info: Saved copy as "SM_Vehicle_MLRS_HIMARS.blend"
+MOD_ASSET {"name": "SM_Vehicle_MLRS_HIMARS", "triangles": {"LOD0": 23619, "LOD1": 11809, "LOD2": 4723}, "lod_ratios": [0.5, 0.2], "dimensions_m": [2.573, 7.0, 2.475], "materials": ["M_CollisionProxy", "LMTV_1.002", "Wheel.010", "Himars"], "images": 9, "uv": {"min": [0.0002, 0.0018], "max": [0.9995, 0.9998], "coverage": 4.6659, "inside01": true, "uv_layers": 4}, "runtime_bytes": 9005636}
+17:45:17 | INFO: Data are loaded, start creating Blender stuff
+17:45:17 | INFO: Blender create Mesh node Object_0
+17:45:17 | INFO: glTF import finished in 0.04s
+Warning: No mesh data to join
+17:45:17 | INFO: Starting glTF 2.0 export
+17:45:17 | INFO: Extracting primitive: SM_Vehicle_Howitzer_D30_LOD0_Mesh
+17:45:17 | INFO: Primitives created: 1
+17:45:17 | INFO: Finished glTF 2.0 export in 0.030749797821044922 s
+
+17:45:17 | INFO: Starting glTF 2.0 export
+17:45:17 | INFO: Extracting primitive: SM_Vehicle_Howitzer_D30-col_Collision
+17:45:17 | INFO: Primitives created: 1
+17:45:17 | INFO: Extracting primitive: SM_Vehicle_Howitzer_D30_LOD0_Mesh
+17:45:17 | INFO: Primitives created: 1
+17:45:17 | INFO: Extracting primitive: SM_Vehicle_Howitzer_D30_LOD1_Mesh
+17:45:17 | INFO: Primitives created: 1
+17:45:17 | INFO: Extracting primitive: SM_Vehicle_Howitzer_D30_LOD2_Mesh
+17:45:17 | INFO: Primitives created: 1
+17:45:17 | INFO: Finished glTF 2.0 export in 0.0402066707611084 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\vehicles\\SM_Vehicle_Howitzer_D30.fbx'
+export finished in 0.0169 sec.
+Info: Saved copy as "SM_Vehicle_Howitzer_D30.blend"
+MOD_ASSET {"name": "SM_Vehicle_Howitzer_D30", "triangles": {"LOD0": 8267, "LOD1": 4133, "LOD2": 1653}, "lod_ratios": [0.5, 0.2], "dimensions_m": [4.884, 5.4, 1.597], "materials": ["M_CollisionProxy", "Material_4800"], "images": 1, "uv": {"min": [0.0014, 0.0031], "max": [0.9992, 0.9979], "coverage": 1.4287, "inside01": true, "uv_layers": 1}, "runtime_bytes": 1977480}
+17:45:17 | INFO: Data are loaded, start creating Blender stuff
+17:45:17 | INFO: Blender create Mesh node Object_0
+17:45:17 | INFO: Blender create Mesh node Object_1
+17:45:17 | INFO: Blender create Mesh node Object_2
+17:45:17 | INFO: Blender create Mesh node Object_3
+17:45:17 | INFO: Blender create Mesh node Object_4
+17:45:17 | INFO: Blender create Mesh node Object_5
+17:45:17 | INFO: Blender create Mesh node Object_6
+17:45:17 | INFO: Blender create Mesh node Object_7
+17:45:17 | INFO: Blender create Mesh node Object_8
+17:45:17 | INFO: Blender create Mesh node Object_9
+17:45:17 | INFO: Blender create Mesh node Object_10
+17:45:17 | INFO: Blender create Mesh node Object_11
+17:45:17 | INFO: Blender create Mesh node Object_12
+17:45:17 | INFO: Blender create Mesh node Object_13
+17:45:17 | INFO: Blender create Mesh node Object_14
+17:45:17 | INFO: glTF import finished in 0.16s
+17:45:18 | INFO: Starting glTF 2.0 export
+17:45:18 | INFO: Extracting primitive: SM_Vehicle_SPAAG_Pantsir_LOD0_Mesh
+17:45:19 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:45:19 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:45:19 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:45:19 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:45:19 | INFO: Primitives created: 4
+17:45:19 | INFO: Finished glTF 2.0 export in 0.1707167625427246 s
+
+17:45:19 | INFO: Starting glTF 2.0 export
+17:45:19 | INFO: Extracting primitive: SM_Vehicle_SPAAG_Pantsir-col_Collision
+17:45:19 | INFO: Primitives created: 1
+17:45:19 | INFO: Extracting primitive: SM_Vehicle_SPAAG_Pantsir_LOD0_Mesh
+17:45:19 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:45:19 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:45:19 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:45:19 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:45:19 | INFO: Primitives created: 4
+17:45:19 | INFO: Extracting primitive: SM_Vehicle_SPAAG_Pantsir_LOD1_Mesh
+17:45:19 | INFO: Primitives created: 4
+17:45:19 | INFO: Extracting primitive: SM_Vehicle_SPAAG_Pantsir_LOD2_Mesh
+17:45:19 | INFO: Primitives created: 4
+17:45:19 | INFO: Finished glTF 2.0 export in 0.17063641548156738 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\vehicles\\SM_Vehicle_SPAAG_Pantsir.fbx'
+export finished in 0.0849 sec.
+Info: Saved copy as "SM_Vehicle_SPAAG_Pantsir.blend"
+MOD_ASSET {"name": "SM_Vehicle_SPAAG_Pantsir", "triangles": {"LOD0": 31723, "LOD1": 15861, "LOD2": 6344}, "lod_ratios": [0.5, 0.2], "dimensions_m": [2.429, 8.0, 4.197], "materials": ["M_CollisionProxy", "Int.008", "Pantsir", "Wheel.014", "Vitre.062"], "images": 12, "uv": {"min": [0.0013, 0.0013], "max": [0.9988, 0.9972], "coverage": 8.132, "inside01": true, "uv_layers": 4}, "runtime_bytes": 10074756}
+DONE mod vehicles: ['SM_Vehicle_MLRS_HIMARS', 'SM_Vehicle_Howitzer_D30', 'SM_Vehicle_SPAAG_Pantsir'] -> C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\asset-pipeline\defilade_mod_vehicles_metrics.json
+BlenderMCP addon unregistered
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

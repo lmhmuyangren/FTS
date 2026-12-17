@@ -1,0 +1,37 @@
+
+> rts-shooter@0.1.0 build:win C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game
+> pnpm run build && node tools/build/package-win.mjs
+
+
+> rts-shooter@0.1.0 build C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game
+> tsc --noEmit && electron-vite build && node tools/build/copy-assets.mjs
+
+[36mvite v5.4.21 [32mbuilding SSR bundle for production...[36m[39m
+transforming...
+[32m✓[39m 1 modules transformed.
+rendering chunks...
+[2mout/main/[22m[36mindex.js  [39m[1m[2m6.89 kB[22m[1m[22m
+[32m✓ built in 96ms[39m
+[36mvite v5.4.21 [32mbuilding SSR bundle for production...[36m[39m
+transforming...
+[32m✓[39m 1 modules transformed.
+rendering chunks...
+[2mout/preload/[22m[36mindex.js  [39m[1m[2m1.57 kB[22m[1m[22m
+[32m✓ built in 10ms[39m
+[36mvite v5.4.21 [32mbuilding for production...[36m[39m
+transforming...
+[32m✓[39m 136 modules transformed.
+rendering chunks...
+[2m../../out/renderer/[22m[32mindex.html                 [39m[1m[2m    0.41 kB[22m[1m[22m
+[2m../../out/renderer/[22m[35massets/index-TpDaueIB.css  [39m[1m[2m    6.56 kB[22m[1m[22m
+[2m../../out/renderer/[22m[36massets/index-DsApWhMA.js   [39m[1m[33m1,730.02 kB[39m[22m
+[32m✓ built in 2.07s[39m
+[copy-assets] skip dev-only models/human
+[copy-assets] 183 files, 139.43 MB -> out\renderer\assets
+  • electron-builder  version=24.13.3 os=10.0.26200
+  • loaded configuration  file=C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\electron-builder.yml
+  • author is missed in the package.json  appPackageFile=C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\package.json
+  • packaging       platform=win32 arch=x64 electron=31.7.7 appOutDir=dist\win-unpacked
+  • building        target=nsis file=dist\RTS-Shooter-Setup-0.1.0.exe archs=x64 oneClick=false perMachine=false
+  • building block map  blockMapFile=dist\RTS-Shooter-Setup-0.1.0.exe.blockmap
+  • building        target=portable file=dist\RTS-Shooter-Portable-0.1.0.exe archs=x64

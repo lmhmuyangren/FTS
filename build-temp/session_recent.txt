@@ -1,0 +1,120 @@
+--- [12-14 21:57 seq4197] ASSISTANT ---
+已完成 `rts-game/` 的全部收尾、修复、测试与 Windows 打包验证。
+
+## 本次收尾改动
+
+- **生产语义修正**：生产命令现在在**入队时**校验资源并扣费，队列最多 8 项；未完工建筑拒绝入队，人口满时队列暂停，避免资源被其他开销占用后队列无限卡住。
+- **新增单元测试**：建造流程、生产门控、入队扣费、设置规范化、战争迷雾三态、英雄换弹/射击/冲击波、500 实体仿真基准。
+- **存档补全**：快照现在完整保存生产队列、英雄弹药/换弹与 Q/E 冷却；读档/重开后清空编队、路径、命令、建造模式与复活队列。
+- **TypeScript 对齐**：固定为 `typescript@5.5.4`（strict），重新安装并全量验证通过。
+- **文档更新**：README、ARCHITECTURE、CONTROLS、BUILD 已同步方向键平移、英雄右键冲击波/F 冲刺、测试数量、打包产物与 NSIS 受限环境排障方法。
+- **`.gitignore`**：加入 `build-temp/`、`test-results/`、`playwright-report/`。
+
+## 验证结果
+
+| 项目 | 结果 |
+| --- | --- |
+| `pnpm typecheck` | ✅ 零错误（TS 5.5.4） |
+| `pnpm lint` | ✅ 零错误、零警告 |
+| `pnpm test` | ✅ 11 个测试文件、37 个测试全部通过 |
+| `pnpm build` | ✅ main / preload / renderer 三入口构建成功 |
+| `pnpm e2e` | ✅ 7 项 Playwright Electron 冒烟全部通过 |
+| `pnpm build:win` | ✅ NSIS + portable 打包成功 |
+
+E2E 覆盖：启动→HUD、框选移动、Tab 英雄模式、500 单位 drawcall ≤200、ESC 暂停/恢复、摧毁敌方基地胜利、设置写回。
+
+## Windows 产物
+
+- `dist/RTS Shooter Setup 1.0.0.exe`（NSIS x64 安装包，约 81.3 MB）
+- `dist/RTS-Shooter-Portable.exe`（portable，约 81.1 MB）
+- `dist/win-unpacked/RTS Shooter.exe`
+
+受限环境中 NSIS 生成卸载器曾被拦截，按 `docs/BUILD.md` 将 `TEMP`/`TMP` 指向 `build-temp/` 后打包通过。
+
+## 运行
+
+```powershell
+cd rts-game
+pnpm dev          # 启动 Electron
+pnpm build    
+
+--- [12-15 19:22 seq11691] ASSISTANT ---
+全部工作已完成，并已通过最终构建与打包验证。
+
+## 本轮完成内容
+
+### 1. 写实军用建筑资产管线
+- 新增 `tools/blender/lib_textures.py` 的混凝土 / 军绿涂装钢板 PBR 纹理生成。
+- 新增 `tools/blender/generate_buildings.py`，程序化生成三栋建筑并导出 GLB：
+
+| 模型 | 三角形 | 图元 | 大小 |
+|---|---:|---:|---:|
+| `buildings/hq.glb` | 18,744 | 7 | 1.00 MB |
+| `buildings/barracks.glb` | 12,416 | 7 | 0.69 MB |
+| `buildings/factory.glb` | 14,528 | 7 | 0.84 MB |
+
+- 构件包含双层指挥楼、雷达罩、天线、沙袋工事、坡屋顶、水塔、轮胎、弧形波纹钢屋顶、卷帘门、行车梁、排气管、木箱/油桶等。
+- 2 m 立方投影 UV，贴图内嵌 GLB；队伍色由独立 `M_TeamAccent` 材质承载。
+
+### 2. 运行时接入
+- 新增 `src/renderer/game/render/BuildingRenderer.ts`：
+  - 包围盒统一缩放并贴地；
+  - 玩家蓝 / 敌方红识别带与旗帜染色，低血量转橙；
+  - 建造中按 20% → 100% 缩放；
+  - 选中时显示地面环；
+  - GLB 缺失时逐类型回退原实例化几何。
+- `ModelLoader.ts` 增加 `building:*` 资源加载，`Renderer.ts` 完成渲染接入与实例化建筑隐藏。
+- 修复中景验证时发现的“队伍色胶囊”回归：近景骨骼模型筛选改为随镜头距离自适应，并按离相机距离优先选取最多 24 个步兵。
+- PlayCanvas 检视器目录加入 HQ / 兵营 / 工厂，并截取新的检视器验收图。
+
+### 3. 文档与截图
+- 更新 `MANIFEST.md`、`ASSET_LICENSES.md`、`ARCHITECTURE.md`、`BUILD.md`、`DEFILADE_ANALYSIS.md`、`README.md`、`assets/README.md`。
+- 新增实机截图：
+  - `docs/images/base-showcase.jpg`
+  - `docs/images/building-selected.jpg`
+  - `docs/images/building-construction.jpg`
+  - 更新 `docs/images/playcanvas-viewer.jpg`（HQ 检视）
+- 修正了文档中的建筑面数、图元数、资产数量与打包体积。
+
+## 最终验证结果
+
+| 项目 
+
+=== [12-15 19:35 seq12116] USER ===
+模型要一直在blender显示出来，不关闭，方便我查看
+
+=== [12-15 19:51 seq13119] USER ===
+模型要一直在blender显示出来，不关闭，方便我查看；还有模型不止一个可以看一下参考项目里面的，重点参考Defilade的，完整细致，之前建模的也要导入blender中要有：- **模型**：低模/合理面数、干净拓扑、正确尺度与轴向
+- **UV**：展开、无重叠/合理排布
+- **材质贴图**：PBR贴图（BaseColor、Normal、Roughness、Metallic等）
+- **烘焙**：法线/AO/曲率等（按需）
+- **角色额外**：骨骼绑定、蒙皮权重、动画
+- **优化项**：LOD、碰撞体、面数控制
+- **导出规范**：命名、单位、FBX/GLB等格式
+- **引擎测试**：导入Godot验证效果
+
+核心就是：**模型 + UV + 贴图材质 + 必要绑定动画 + 优化 + 正确导出**。 
+
+=== [12-15 19:51 seq13126] USER ===
+模型要一直在blender显示出来，不关闭，方便我查看；还有模型不止一个可以看一下参考项目里面的，重点参考Defilade的，完整细致，之前建模的也要导入blender中要有：- **模型**：低模/合理面数、干净拓扑、正确尺度与轴向
+- **UV**：展开、无重叠/合理排布
+- **材质贴图**：PBR贴图（BaseColor、Normal、Roughness、Metallic等）
+- **烘焙**：法线/AO/曲率等（按需）
+- **角色额外**：骨骼绑定、蒙皮权重、动画
+- **优化项**：LOD、碰撞体、面数控制
+- **导出规范**：命名、单位、FBX/GLB等格式
+- **引擎测试**：导入Godot验证效果
+
+核心就是：**模型 + UV + 贴图材质 + 必要绑定动画 + 优化 + 正确导出**。 
+
+=== [12-15 19:53 seq13133] USER ===
+模型要一直在blender显示出来，不关闭，方便我查看；还有模型不止一个可以看一下参考项目里面的，重点参考Defilade的，完整细致，之前建模的也要导入blender中要有：- **模型**：低模/合理面数、干净拓扑、正确尺度与轴向
+- **UV**：展开、无重叠/合理排布
+- **材质贴图**：PBR贴图（BaseColor、Normal、Roughness、Metallic等）
+- **烘焙**：法线/AO/曲率等（按需）
+- **角色额外**：骨骼绑定、蒙皮权重、动画
+- **优化项**：LOD、碰撞体、面数控制
+- **导出规范**：命名、单位、FBX/GLB等格式
+- **引擎测试**：导入Godot验证效果
+
+核心就是：**模型 + UV + 贴图材质 + 必要绑定动画 + 优化 + 正确导出**。 

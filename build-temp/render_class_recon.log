@@ -1,0 +1,31 @@
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+17:13:55 | INFO: Data are loaded, start creating Blender stuff
+17:13:55 | INFO: Blender create Mesh node Gear_ClothGear_mesh
+17:13:55 | INFO: Blender create Mesh node Gear_Helmet_mesh
+17:13:55 | INFO: Blender create Mesh node Gear_LeatherGear_mesh
+17:13:55 | INFO: Blender create Mesh node Gear_MetalGear_mesh
+17:13:55 | INFO: Blender create Mesh node Gear_NylonGear_mesh
+17:13:55 | INFO: Blender create Mesh node Gear_PatchGear_mesh
+17:13:55 | INFO: Blender create Mesh node Gear_Pouches_mesh
+17:13:55 | INFO: Blender create Mesh node Gear_Sleeves_mesh
+17:13:55 | INFO: Blender create Mesh node Gear_Vest_mesh
+17:13:55 | INFO: Blender create Mesh node base
+17:13:55 | INFO: Blender create Mesh node eyebrow001
+17:13:55 | INFO: Blender create Mesh node eyelashes01
+17:13:55 | INFO: Blender create Mesh node high-poly
+17:13:55 | INFO: Blender create Mesh node male_worksuit01
+17:13:55 | INFO: Blender create Mesh node shoes06
+17:13:55 | INFO: Blender create Mesh node short02
+17:13:56 | INFO: glTF import finished in 0.49s
+C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\tools\blender\render_human_preview.py:72: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  gm.use_nodes = True
+C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\tools\blender\render_human_preview.py:97: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+00:06.094  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\class_recon_threeq.png'
+POSE idle frame 12 action idle
+RENDERED C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots/defilade_review\class_recon_threeq.png 473200
+DONE
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

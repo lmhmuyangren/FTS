@@ -1,0 +1,25 @@
+{
+ "defaults": {
+  "out": "screenshots/defilade_review",
+  "res": "720x540",
+  "samples": 12,
+  "ground": "1"
+ },
+ "assets": [
+  {
+   "name": "mlrs_himars",
+   "src": "src/renderer/assets/models/vehicles/mlrs_himars.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "howitzer_d30",
+   "src": "src/renderer/assets/models/vehicles/howitzer_d30.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "spaag_pantsir",
+   "src": "src/renderer/assets/models/vehicles/spaag_pantsir.glb",
+   "views": "threeq"
+  }
+ ]
+}

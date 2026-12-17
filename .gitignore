@@ -1,7 +1,6 @@
 node_modules/
 out/
 dist/
-build-temp/
 test-results/
 playwright-report/
 *.log
@@ -12,17 +11,26 @@ __pycache__/
 *.pyc
 *.blend1
 
-# GitHub 单文件 100 MB 上限：3 个总览 .blend 不入库（可用 tools/blender/build_showcase.py 重新生成）
-asset-pipeline/blend/AssetShowcase.blend
-asset-pipeline/blend/AssetGallery.blend
-asset-pipeline/blend/AssetGallery.blend1
+# build-temp 选择性入库：脚本 / 小图 / 日志 / 中间产物 / 模型备份 通过白名单保留，
+# 其余大体积下载与临时目录（polyhaven/、downloads/、makehuman_assets/、mpfb-resources/、
+# blender-temp/、blender-tmp/、other_app_snapshot/、git-sha1-backup/、node-compile-cache/、tmp/）忽略。
+build-temp/*
+!build-temp/*.mjs
+!build-temp/*.py
+!build-temp/*.json
+!build-temp/*.log
+!build-temp/*.png
+!build-temp/*.txt
+!build-temp/*.glb
+!build-temp/UAL1.blend
+!build-temp/renders/
+!build-temp/fxtex/
+!build-temp/glb-backup-pre-opt/
+!build-temp/defilade-mods/
 
-# 角色管线中间产物（.blend/.glb 中间件，可由 tools/blender 脚本重建；copy-assets 也会跳过）
-src/renderer/assets/models/human/
+# 建模源总览 .blend 通过 Git LFS 入库（见 .gitattributes）；.blend1 自动备份不入库
+asset-pipeline/blend/AssetGallery.blend1
 
 # Godot 导入验证工程的同步副本与导入缓存（由 tools/godot_verify/sync_assets.py 生成）
 tools/godot_verify/assets/
 tools/godot_verify/.godot/
-
-# 本地审阅渲染截图（约 184 MB；README 引用的是 docs/images/ 下的精简图）
-screenshots/

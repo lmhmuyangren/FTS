@@ -1,0 +1,35 @@
+{
+ "defaults": {
+  "out": "screenshots/defilade_review",
+  "res": "720x540",
+  "samples": 12,
+  "ground": "1"
+ },
+ "assets": [
+  {
+   "name": "outpost",
+   "src": "src/renderer/assets/models/buildings/outpost.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "field_outpost",
+   "src": "src/renderer/assets/models/buildings/field_outpost.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "research",
+   "src": "src/renderer/assets/models/buildings/research.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "helipad",
+   "src": "src/renderer/assets/models/buildings/helipad.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "medical_tent",
+   "src": "src/renderer/assets/models/buildings/medical_tent.glb",
+   "views": "threeq"
+  }
+ ]
+}

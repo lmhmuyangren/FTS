@@ -1,0 +1,14 @@
+{
+  "defaults": {"out": "screenshots/weapons_fx_review", "res": "800x600", "samples": 24, "margin": 0.88},
+  "assets": [
+    {"name": "weapon_rifle", "src": "src/renderer/assets/models/weapons/rifle.glb", "views": "threeq,front,top,back", "res": "960x640"},
+    {"name": "weapon_sniper", "src": "src/renderer/assets/models/weapons/sniper.glb", "views": "threeq,front,top", "res": "960x640"},
+    {"name": "weapon_pistol", "src": "src/renderer/assets/models/weapons/pistol.glb", "views": "threeq,front,top", "res": "960x640"},
+    {"name": "fx_fireball", "src": "src/renderer/assets/models/fx/explosion_fireball.glb", "views": "threeq,front", "res": "720x540"},
+    {"name": "fx_smoke", "src": "src/renderer/assets/models/fx/smoke_puff.glb", "views": "threeq,front", "res": "720x540"},
+    {"name": "fx_debris", "src": "src/renderer/assets/models/fx/dust_debris.glb", "views": "threeq,top", "res": "720x540"},
+    {"name": "fx_casing", "src": "src/renderer/assets/models/fx/shell_casing.glb", "views": "threeq,front", "res": "720x540"},
+    {"name": "fx_muzzle", "src": "src/renderer/assets/models/fx/muzzle_flash.glb", "views": "threeq,front", "res": "720x540"},
+    {"name": "fx_tracer", "src": "src/renderer/assets/models/fx/tracer.glb", "views": "threeq,front", "res": "720x540"}
+  ]
+}

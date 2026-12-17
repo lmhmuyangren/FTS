@@ -1,0 +1,50 @@
+{
+ "defaults": {
+  "out": "screenshots/defilade_review",
+  "res": "640x480",
+  "samples": 12,
+  "ground": "1"
+ },
+ "assets": [
+  {
+   "name": "barbed_wire",
+   "src": "src/renderer/assets/models/fortifications/barbed_wire.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "landmine",
+   "src": "src/renderer/assets/models/fortifications/landmine.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "camo_net",
+   "src": "src/renderer/assets/models/fortifications/camo_net.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "tank_trench",
+   "src": "src/renderer/assets/models/fortifications/tank_trench.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "concrete_wall",
+   "src": "src/renderer/assets/models/fortifications/concrete_wall.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "mg_nest",
+   "src": "src/renderer/assets/models/fortifications/mg_nest.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "bunker",
+   "src": "src/renderer/assets/models/fortifications/bunker.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "concrete_bunker",
+   "src": "src/renderer/assets/models/fortifications/concrete_bunker.glb",
+   "views": "threeq"
+  }
+ ]
+}

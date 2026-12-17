@@ -1,0 +1,107 @@
+BlenderMCP addon registered
+INFO Draco is available, use library at D:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at D:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+17:21:43 | INFO: Starting glTF 2.0 export
+17:21:43 | INFO: Extracting primitive: SM_Fx_AirstrikeBeacon_LOD0_Mesh
+17:21:43 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:21:43 | INFO: Primitives created: 6
+17:21:43 | INFO: Finished glTF 2.0 export in 0.2074587345123291 s
+
+17:21:43 | INFO: Starting glTF 2.0 export
+17:21:43 | INFO: Extracting primitive: SM_Fx_AirstrikeBeacon-col_Collision
+17:21:43 | INFO: Primitives created: 1
+17:21:43 | INFO: Extracting primitive: SM_Fx_AirstrikeBeacon_LOD0_Mesh
+17:21:43 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:21:43 | INFO: Primitives created: 6
+17:21:43 | INFO: Extracting primitive: SM_Fx_AirstrikeBeacon_LOD1_Mesh
+17:21:43 | INFO: Primitives created: 6
+17:21:43 | INFO: Extracting primitive: SM_Fx_AirstrikeBeacon_LOD2_Mesh
+17:21:43 | INFO: Primitives created: 6
+17:21:43 | INFO: Finished glTF 2.0 export in 0.12652277946472168 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\fx_support\\SM_Fx_AirstrikeBeacon.fbx'
+export finished in 0.0152 sec.
+Info: Saved copy as "SM_Fx_AirstrikeBeacon.blend"
+ASSET {"name": "SM_Fx_AirstrikeBeacon", "triangles": {"LOD0": 1110, "LOD1": 1110, "LOD2": 1110}, "lod_ratios": [1.0, 1.0], "dimensions_m": [1.536, 1.478, 2.374], "materials": ["M_CollisionProxy", "M_FxHazard", "M_FxOlive", "M_FxSteel", "M_FxYellow", "M_FxRedGlow", "M_FxRedSmoke"], "images": 13, "uv": {"min": [0.0022, 0.0023], "max": [0.9979, 0.9394], "coverage": 0.7209, "inside01": true, "uv_layers": 1}, "runtime_bytes": 1546040, "pipeline_bytes": 1697968, "seconds": 18.6}
+17:21:46 | INFO: Starting glTF 2.0 export
+17:21:46 | INFO: Extracting primitive: SM_Fx_SmokeScreen_LOD0_Mesh
+17:21:46 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:21:46 | INFO: Primitives created: 3
+17:21:46 | INFO: Finished glTF 2.0 export in 0.07337260246276855 s
+
+17:21:46 | INFO: Starting glTF 2.0 export
+17:21:46 | INFO: Extracting primitive: SM_Fx_SmokeScreen-col_Collision
+17:21:46 | INFO: Primitives created: 1
+17:21:46 | INFO: Extracting primitive: SM_Fx_SmokeScreen_LOD0_Mesh
+17:21:46 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:21:46 | INFO: Primitives created: 3
+17:21:46 | INFO: Extracting primitive: SM_Fx_SmokeScreen_LOD1_Mesh
+17:21:46 | INFO: Primitives created: 3
+17:21:46 | INFO: Extracting primitive: SM_Fx_SmokeScreen_LOD2_Mesh
+17:21:46 | INFO: Primitives created: 3
+17:21:46 | INFO: Finished glTF 2.0 export in 0.0748286247253418 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\fx_support\\SM_Fx_SmokeScreen.fbx'
+export finished in 0.0117 sec.
+Info: Saved copy as "SM_Fx_SmokeScreen.blend"
+ASSET {"name": "SM_Fx_SmokeScreen", "triangles": {"LOD0": 756, "LOD1": 756, "LOD2": 756}, "lod_ratios": [1.0, 1.0], "dimensions_m": [4.792, 1.836, 2.404], "materials": ["M_CollisionProxy", "M_FxOlive", "M_FxYellow", "M_FxSmokeCard"], "images": 7, "uv": {"min": [0.0021, 0.0021], "max": [0.9982, 0.9846], "coverage": 0.7528, "inside01": true, "uv_layers": 1}, "runtime_bytes": 905084, "pipeline_bytes": 1011880, "seconds": 3.1}
+17:21:47 | INFO: Starting glTF 2.0 export
+17:21:47 | INFO: Extracting primitive: SM_Fx_ShockwaveRing_LOD0_Mesh
+17:21:47 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:21:47 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:21:47 | INFO: Primitives created: 4
+17:21:47 | INFO: Finished glTF 2.0 export in 0.04195284843444824 s
+
+17:21:47 | INFO: Starting glTF 2.0 export
+17:21:47 | INFO: Extracting primitive: SM_Fx_ShockwaveRing-col_Collision
+17:21:47 | INFO: Primitives created: 1
+17:21:47 | INFO: Extracting primitive: SM_Fx_ShockwaveRing_LOD0_Mesh
+17:21:47 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:21:47 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:21:47 | INFO: Primitives created: 4
+17:21:47 | INFO: Extracting primitive: SM_Fx_ShockwaveRing_LOD1_Mesh
+17:21:47 | INFO: Primitives created: 4
+17:21:47 | INFO: Extracting primitive: SM_Fx_ShockwaveRing_LOD2_Mesh
+17:21:47 | INFO: Primitives created: 4
+17:21:47 | INFO: Finished glTF 2.0 export in 0.039259910583496094 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\fx_support\\SM_Fx_ShockwaveRing.fbx'
+export finished in 0.0092 sec.
+Info: Saved copy as "SM_Fx_ShockwaveRing.blend"
+ASSET {"name": "SM_Fx_ShockwaveRing", "triangles": {"LOD0": 168, "LOD1": 168, "LOD2": 168}, "lod_ratios": [1.0, 1.0], "dimensions_m": [3.4, 3.4, 1.292], "materials": ["M_CollisionProxy", "M_FxShockwave", "M_FxScorch", "M_FxDust", "M_FxDebris"], "images": 5, "uv": {"min": [0.0016, 0.0016], "max": [0.9984, 0.9588], "coverage": 0.8609, "inside01": true, "uv_layers": 1}, "runtime_bytes": 660112, "pipeline_bytes": 705740, "seconds": 1.0}
+17:21:51 | INFO: Starting glTF 2.0 export
+17:21:51 | INFO: Extracting primitive: SM_Fx_ExplosionHD_LOD0_Mesh
+17:21:51 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:21:51 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:21:51 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:21:51 | INFO: Primitives created: 6
+17:21:51 | INFO: Finished glTF 2.0 export in 0.04715323448181152 s
+
+17:21:51 | INFO: Starting glTF 2.0 export
+17:21:51 | INFO: Extracting primitive: SM_Fx_ExplosionHD-col_Collision
+17:21:51 | INFO: Primitives created: 1
+17:21:51 | INFO: Extracting primitive: SM_Fx_ExplosionHD_LOD0_Mesh
+17:21:51 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:21:51 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:21:51 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:21:51 | INFO: Primitives created: 6
+17:21:51 | INFO: Extracting primitive: SM_Fx_ExplosionHD_LOD1_Mesh
+17:21:51 | INFO: Primitives created: 6
+17:21:51 | INFO: Extracting primitive: SM_Fx_ExplosionHD_LOD2_Mesh
+17:21:51 | INFO: Primitives created: 6
+17:21:51 | INFO: Finished glTF 2.0 export in 0.04661822319030762 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\fx_support\\SM_Fx_ExplosionHD.fbx'
+export finished in 0.0105 sec.
+Info: Saved copy as "SM_Fx_ExplosionHD.blend"
+ASSET {"name": "SM_Fx_ExplosionHD", "triangles": {"LOD0": 460, "LOD1": 460, "LOD2": 460}, "lod_ratios": [1.0, 1.0], "dimensions_m": [3.623, 3.745, 3.175], "materials": ["M_CollisionProxy", "M_FxShockwave", "M_FxScorch", "M_FxFlare", "M_FxSmokeDark", "M_FxDebris", "M_FxRedGlow"], "images": 6, "uv": {"min": [0.002, 0.002], "max": [0.998, 0.9967], "coverage": 0.7768, "inside01": true, "uv_layers": 1}, "runtime_bytes": 788024, "pipeline_bytes": 892808, "seconds": 3.6}
+METRICS asset-pipeline\defilade_fx_support_metrics.json assets=4 tris=2494
+DONE fx_support: ['SM_Fx_AirstrikeBeacon', 'SM_Fx_SmokeScreen', 'SM_Fx_ShockwaveRing', 'SM_Fx_ExplosionHD']
+BlenderMCP addon unregistered
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

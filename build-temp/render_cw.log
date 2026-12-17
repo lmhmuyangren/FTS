@@ -1,0 +1,15 @@
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+17:46:23 | INFO: Data are loaded, start creating Blender stuff
+17:46:23 | INFO: Blender create Mesh node SM_concrete_wall_LOD0_Mesh
+17:46:23 | INFO: glTF import finished in 0.01s
+C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\tools\blender\render_asset_preview.py:168: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\tools\blender\render_asset_preview.py:199: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  gm.use_nodes = True
+00:06.359  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\concrete_wall_threeq.png'
+RENDERED screenshots/defilade_review/concrete_wall_threeq.png 430770
+DONE 1
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

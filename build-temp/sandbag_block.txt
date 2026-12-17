@@ -1,0 +1,124 @@
+# --------------------------------------------------------------------------- sandbags
+BAG_E = 0.62
+
+
+def _sgn_pow(x, e=BAG_E):
+    return math.copysign(abs(x) ** e, x)
+
+
+def _bag_core(nx, ny, nz, a, b, c, e=BAG_E, seed=0.0, lump=0.012, taper_amt=0.82):
+    sx = _sgn_pow(nx, e)
+    sy = _sgn_pow(ny, e)
+    sz = _sgn_pow(nz, e)
+    if lump > 0.0:
+        nv = mnoise.noise(Vector((nx * 1.7 + seed, ny * 1.7, nz * 1.7)))
+        sy *= 1.0 + 0.085 * nv
+        sz *= 1.0 + 0.10 * nv
+    ax = abs(sx)
+    if ax > 0.66:
+        k = (ax - 0.66) / 0.34
+        taper = 1.0 - taper_amt * (k ** 1.55)
+        sy *= taper
+        sz *= taper
+    z = c * sz
+    if z < 0.0:
+        z *= 0.70
+    return Vector((a * sx, b * sy, z))
+
+
+def make_bag(name, center, a, b, c, rotz_deg, mat_burlap, mat_twine, mat_web, seed=0.0, band=True):
+    """One tied burlap sandbag: pillow body, twine ties at gathered ends, webbing band."""
+    obs = []
+    seg, rings = 18, 10
+    grid = {}
+    for r in range(1, rings):
+        v = math.pi * r / rings
+        nz = math.cos(v)
+        rr = math.sin(v)
+        for s in range(seg):
+            ang = 2.0 * math.pi * s / seg
+            grid[(r, s)] = _bag_core(rr * math.cos(ang), rr * math.sin(ang), nz, a, b, c, seed=seed)
+    top_p = _bag_core(0.0, 0.0, 1.0, a, b, c, seed=seed)
+    bot_p = _bag_core(0.0, 0.0, -1.0, a, b, c, seed=seed)
+    z_off = -min(p.z for p in grid.values()) + 0.0015
+    rz = Matrix.Rotation(math.radians(rotz_deg), 3, 'Z')
+    ctr = Vector(center)
+    xf = Matrix.Translation(ctr) @ rz.to_4x4()
+
+    def to_world(p):
+        return ctr + rz @ Vector((p.x, p.y, p.z + z_off))
+
+    bm = bmesh.new()
+    verts = {k: bm.verts.new(to_world(p)) for k, p in grid.items()}
+    vtop = bm.verts.new(to_world(top_p))
+    vbot = bm.verts.new(to_world(bot_p))
+    for s in range(seg):
+        s2 = (s + 1) % seg
+        bm.faces.new((vtop, verts[(1, s)], verts[(1, s2)]))
+        bm.faces.new((vbot, verts[(rings - 1, s2)], verts[(rings - 1, s)]))
+        for r in range(1, rings - 1):
+            bm.faces.new((verts[(r, s)], verts[(r + 1, s)], verts[(r + 1, s2)], verts[(r, s2)]))
+    obs.append(link_bm(name + '_body', bm, mat_burlap, 80.0))
+
+    def ring_pts(s0, n=16, scale=1.0):
+        """Regular ring hugging the bag surface at sphere parameter nx = s0 (local space)."""
+        rr = math.sqrt(max(0.0, 1.0 - s0 * s0))
+        pts = []
+        for i in range(n):
+            ang = 2.0 * math.pi * i / n
+            p = _bag_core(s0, rr * math.cos(ang), rr * math.sin(ang), a, b, c, lump=0.0)
+            pts.append(Vector((p.x * scale, p.y * scale, p.z * scale + z_off)))
+        return pts
+
+    def sweep(rname, pts, sec_fn, mat, smooth_angle=65.0):
+        """Sweep a small section around a ring (local points); transform once into world."""
+        bm2 = bmesh.new()
+        n = len(pts)
+        rows = []
+        for i, p in enumerate(pts):
+            t = (pts[(i + 1) % n] - pts[(i - 1) % n]).normalized()
+            radial = Vector((0.0, p.y, p.z - z_off))
+            if radial.length < 1e-6:
+                radial = Vector((0.0, 1.0, 0.0))
+            radial.normalize()
+            sec = sec_fn(t, radial)
+            rows.append([bm2.verts.new(p + o) for o in sec])
+        m = len(rows[0])
+        for i in range(n):
+            a_row = rows[i]
+            b_row = rows[(i + 1) % n]
+            for k in range(m):
+                k2 = (k + 1) % m
+                bm2.faces.new((a_row[k], a_row[k2], b_row[k2], b_row[k]))
+        ob = link_bm(rname, bm2, mat, smooth_angle)
+        ob.data.transform(xf)
+        ob.data.update()
+        return ob
+
+    # twine ties on both gathered ends
+    r_tube = 0.0115
+
+    def twine_sec(_t, radial, r_tube=r_tube):
+        out = []
+        ax = Vector((1.0, 0.0, 0.0))
+        for k in range(5):
+            ang = 2.0 * math.pi * k / 5
+            out.append(radial * (r_tube * math.cos(ang)) + ax * (r_tube * math.sin(ang)))
+        return out
+
+    for sgn, tag in ((-1.0, 'a'), (1.0, 'b')):
+        pts_t = ring_pts(sgn * 0.80, n=12, scale=1.035)
+        obs.append(sweep(name + '_tie_' + tag, pts_t, twine_sec, mat_twine, 70.0))
+
+    if band:
+        pts_b = ring_pts(-0.24, n=16, scale=1.026)
+        w_half = 0.024
+        t_half = 0.0045
+
+        def band_sec(_t, radial, w=w_half, th=t_half):
+            ax = Vector((1.0, 0.0, 0.0))
+            return [radial * th + ax * w, radial * th - ax * w, -radial * th - ax * w, -radial * th + ax * w]
+        obs.append(sweep(name + '_band', pts_b, band_sec, mat_web, 55.0))
+    return obs
+
+

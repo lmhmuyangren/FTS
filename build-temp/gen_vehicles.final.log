@@ -1,0 +1,219 @@
+BlenderMCP addon registered
+INFO Draco is available, use library at D:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at D:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+17:44:59 | INFO: Starting glTF 2.0 export
+17:44:59 | INFO: Extracting primitive: SM_supply_truck_LOD0_Mesh
+17:44:59 | INFO: Primitives created: 10
+17:44:59 | INFO: Finished glTF 2.0 export in 0.2879016399383545 s
+
+17:44:59 | INFO: Starting glTF 2.0 export
+17:44:59 | INFO: Extracting primitive: SM_supply_truck-col_Collision
+17:44:59 | INFO: Primitives created: 1
+17:44:59 | INFO: Extracting primitive: SM_supply_truck_LOD0_Mesh
+17:45:00 | INFO: Primitives created: 10
+17:45:00 | INFO: Extracting primitive: SM_supply_truck_LOD1_Mesh
+17:45:00 | INFO: Primitives created: 10
+17:45:00 | INFO: Extracting primitive: SM_supply_truck_LOD2_Mesh
+17:45:00 | INFO: Primitives created: 10
+17:45:00 | INFO: Finished glTF 2.0 export in 0.2376103401184082 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\vehicles\\SM_supply_truck.fbx'
+export finished in 0.0288 sec.
+Info: Saved copy as "SM_supply_truck.blend"
+ASSET {"name": "SM_supply_truck", "triangles": {"LOD0": 10440, "LOD1": 4698, "LOD2": 1608}, "lod_ratios": [0.45, 0.154], "dimensions_m": [2.95, 7.317, 4.092], "materials": ["M_CollisionProxy", "M_VehGunmetal", "M_VehOlive", "M_VehGlass", "M_TeamAccent", "M_VehSteel", "M_VehLamp", "M_VehAmber", "M_VehCanvas", "M_VehRubber", "M_VehCamoWoodland"], "images": 15, "uv": {"min": [0.0048, 0.0048], "max": [0.995, 0.9952], "coverage": 0.1811, "inside01": true, "uv_layers": 1}, "runtime_bytes": 1070152, "pipeline_bytes": 1643180, "seconds": 15.3}
+17:45:01 | INFO: Starting glTF 2.0 export
+17:45:01 | INFO: Extracting primitive: SM_ammo_truck_LOD0_Mesh
+17:45:01 | INFO: Primitives created: 13
+17:45:01 | INFO: Finished glTF 2.0 export in 0.3630094528198242 s
+
+17:45:01 | INFO: Starting glTF 2.0 export
+17:45:01 | INFO: Extracting primitive: SM_ammo_truck-col_Collision
+17:45:01 | INFO: Primitives created: 1
+17:45:01 | INFO: Extracting primitive: SM_ammo_truck_LOD0_Mesh
+17:45:01 | INFO: Primitives created: 13
+17:45:01 | INFO: Extracting primitive: SM_ammo_truck_LOD1_Mesh
+17:45:01 | INFO: Primitives created: 13
+17:45:01 | INFO: Extracting primitive: SM_ammo_truck_LOD2_Mesh
+17:45:01 | INFO: Primitives created: 13
+17:45:01 | INFO: Finished glTF 2.0 export in 0.34553074836730957 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\vehicles\\SM_ammo_truck.fbx'
+export finished in 0.0304 sec.
+Info: Saved copy as "SM_ammo_truck.blend"
+ASSET {"name": "SM_ammo_truck", "triangles": {"LOD0": 10232, "LOD1": 4603, "LOD2": 1564}, "lod_ratios": [0.45, 0.153], "dimensions_m": [2.95, 8.172, 3.992], "materials": ["M_CollisionProxy", "M_VehGunmetal", "M_VehTan", "M_VehGlass", "M_TeamAccent", "M_VehSteel", "M_VehLamp", "M_VehAmber", "M_VehOlive", "M_VehHazard", "M_VehCamoWoodland", "M_VehYellow", "M_VehCanvas", "M_VehRubber"], "images": 24, "uv": {"min": [0.005, 0.005], "max": [0.995, 0.9853], "coverage": 0.1435, "inside01": true, "uv_layers": 1}, "runtime_bytes": 1257544, "pipeline_bytes": 1867800, "seconds": 1.5}
+17:45:03 | INFO: Starting glTF 2.0 export
+17:45:03 | INFO: Extracting primitive: SM_mbt_leopard_LOD0_Mesh
+17:45:03 | INFO: Primitives created: 8
+17:45:03 | INFO: Finished glTF 2.0 export in 0.1701045036315918 s
+
+17:45:03 | INFO: Starting glTF 2.0 export
+17:45:03 | INFO: Extracting primitive: SM_mbt_leopard-col_Collision
+17:45:03 | INFO: Primitives created: 1
+17:45:03 | INFO: Extracting primitive: SM_mbt_leopard_LOD0_Mesh
+17:45:03 | INFO: Primitives created: 8
+17:45:03 | INFO: Extracting primitive: SM_mbt_leopard_LOD1_Mesh
+17:45:03 | INFO: Primitives created: 8
+17:45:03 | INFO: Extracting primitive: SM_mbt_leopard_LOD2_Mesh
+17:45:03 | INFO: Primitives created: 8
+17:45:03 | INFO: Finished glTF 2.0 export in 0.21292829513549805 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\vehicles\\SM_mbt_leopard.fbx'
+export finished in 0.0403 sec.
+Info: Saved copy as "SM_mbt_leopard.blend"
+ASSET {"name": "SM_mbt_leopard", "triangles": {"LOD0": 19016, "LOD1": 8556, "LOD2": 2995}, "lod_ratios": [0.45, 0.157], "dimensions_m": [3.81, 10.112, 4.252], "materials": ["M_CollisionProxy", "M_VehGunmetal", "M_VehCamoWoodland", "M_VehRubber", "M_VehLamp", "M_VehOlive", "M_VehDarkVoid", "M_VehGlass", "M_TeamAccent"], "images": 9, "uv": {"min": [0.005, 0.005], "max": [0.9948, 0.995], "coverage": 0.1407, "inside01": true, "uv_layers": 1}, "runtime_bytes": 1534784, "pipeline_bytes": 2526608, "seconds": 1.6}
+17:45:04 | INFO: Starting glTF 2.0 export
+17:45:04 | INFO: Extracting primitive: SM_ifv_bradley_LOD0_Mesh
+17:45:04 | INFO: Primitives created: 8
+17:45:04 | INFO: Finished glTF 2.0 export in 0.16291499137878418 s
+
+17:45:04 | INFO: Starting glTF 2.0 export
+17:45:04 | INFO: Extracting primitive: SM_ifv_bradley-col_Collision
+17:45:04 | INFO: Primitives created: 1
+17:45:04 | INFO: Extracting primitive: SM_ifv_bradley_LOD0_Mesh
+17:45:04 | INFO: Primitives created: 8
+17:45:04 | INFO: Extracting primitive: SM_ifv_bradley_LOD1_Mesh
+17:45:04 | INFO: Primitives created: 8
+17:45:04 | INFO: Extracting primitive: SM_ifv_bradley_LOD2_Mesh
+17:45:04 | INFO: Primitives created: 8
+17:45:04 | INFO: Finished glTF 2.0 export in 0.17005252838134766 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\vehicles\\SM_ifv_bradley.fbx'
+export finished in 0.0308 sec.
+Info: Saved copy as "SM_ifv_bradley.blend"
+ASSET {"name": "SM_ifv_bradley", "triangles": {"LOD0": 13896, "LOD1": 6252, "LOD2": 2187}, "lod_ratios": [0.45, 0.157], "dimensions_m": [3.47, 6.675, 4.102], "materials": ["M_CollisionProxy", "M_VehGunmetal", "M_VehCamoDesert", "M_VehRubber", "M_VehGlass", "M_VehSteel", "M_VehDarkVoid", "M_VehLamp", "M_TeamAccent"], "images": 9, "uv": {"min": [0.005, 0.005], "max": [0.984, 0.995], "coverage": 0.1751, "inside01": true, "uv_layers": 1}, "runtime_bytes": 1149808, "pipeline_bytes": 1877244, "seconds": 1.4}
+17:45:05 | INFO: Starting glTF 2.0 export
+17:45:05 | INFO: Extracting primitive: SM_apc_stryker_LOD0_Mesh
+17:45:05 | INFO: Primitives created: 7
+17:45:05 | INFO: Finished glTF 2.0 export in 0.15196514129638672 s
+
+17:45:05 | INFO: Starting glTF 2.0 export
+17:45:05 | INFO: Extracting primitive: SM_apc_stryker-col_Collision
+17:45:05 | INFO: Primitives created: 1
+17:45:05 | INFO: Extracting primitive: SM_apc_stryker_LOD0_Mesh
+17:45:06 | INFO: Primitives created: 7
+17:45:06 | INFO: Extracting primitive: SM_apc_stryker_LOD1_Mesh
+17:45:06 | INFO: Primitives created: 7
+17:45:06 | INFO: Extracting primitive: SM_apc_stryker_LOD2_Mesh
+17:45:06 | INFO: Primitives created: 7
+17:45:06 | INFO: Finished glTF 2.0 export in 0.16425013542175293 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\vehicles\\SM_apc_stryker.fbx'
+export finished in 0.0250 sec.
+Info: Saved copy as "SM_apc_stryker.blend"
+ASSET {"name": "SM_apc_stryker", "triangles": {"LOD0": 9412, "LOD1": 4234, "LOD2": 1440}, "lod_ratios": [0.45, 0.153], "dimensions_m": [3.06, 7.17, 3.893], "materials": ["M_CollisionProxy", "M_VehTan", "M_VehRubber", "M_VehGunmetal", "M_VehGlass", "M_VehLamp", "M_VehOlive", "M_TeamAccent"], "images": 9, "uv": {"min": [0.0049, 0.0049], "max": [0.9843, 0.9951], "coverage": 0.2405, "inside01": true, "uv_layers": 1}, "runtime_bytes": 857448, "pipeline_bytes": 1365656, "seconds": 1.3}
+17:45:07 | INFO: Starting glTF 2.0 export
+17:45:07 | INFO: Extracting primitive: SM_spaag_gepard_LOD0_Mesh
+17:45:07 | INFO: Primitives created: 9
+17:45:07 | INFO: Finished glTF 2.0 export in 0.20386528968811035 s
+
+17:45:07 | INFO: Starting glTF 2.0 export
+17:45:07 | INFO: Extracting primitive: SM_spaag_gepard-col_Collision
+17:45:07 | INFO: Primitives created: 1
+17:45:07 | INFO: Extracting primitive: SM_spaag_gepard_LOD0_Mesh
+17:45:07 | INFO: Primitives created: 9
+17:45:07 | INFO: Extracting primitive: SM_spaag_gepard_LOD1_Mesh
+17:45:07 | INFO: Primitives created: 9
+17:45:07 | INFO: Extracting primitive: SM_spaag_gepard_LOD2_Mesh
+17:45:07 | INFO: Primitives created: 9
+17:45:07 | INFO: Finished glTF 2.0 export in 0.2126767635345459 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\vehicles\\SM_spaag_gepard.fbx'
+export finished in 0.0393 sec.
+Info: Saved copy as "SM_spaag_gepard.blend"
+ASSET {"name": "SM_spaag_gepard", "triangles": {"LOD0": 17544, "LOD1": 7894, "LOD2": 2766}, "lod_ratios": [0.45, 0.158], "dimensions_m": [3.68, 7.29, 3.902], "materials": ["M_CollisionProxy", "M_VehGunmetal", "M_VehCamoWoodland", "M_VehRubber", "M_VehSteel", "M_VehDarkVoid", "M_VehWhite", "M_VehGlass", "M_TeamAccent", "M_VehLamp"], "images": 12, "uv": {"min": [0.0051, 0.0051], "max": [0.9945, 0.9949], "coverage": 0.161, "inside01": true, "uv_layers": 1}, "runtime_bytes": 1439752, "pipeline_bytes": 2344424, "seconds": 1.7}
+17:45:08 | INFO: Starting glTF 2.0 export
+17:45:08 | INFO: Extracting primitive: SM_laser_aa_LOD0_Mesh
+17:45:09 | INFO: Primitives created: 13
+17:45:09 | INFO: Finished glTF 2.0 export in 0.28223204612731934 s
+
+17:45:09 | INFO: Starting glTF 2.0 export
+17:45:09 | INFO: Extracting primitive: SM_laser_aa-col_Collision
+17:45:09 | INFO: Primitives created: 1
+17:45:09 | INFO: Extracting primitive: SM_laser_aa_LOD0_Mesh
+17:45:09 | INFO: Primitives created: 13
+17:45:09 | INFO: Extracting primitive: SM_laser_aa_LOD1_Mesh
+17:45:09 | INFO: Primitives created: 13
+17:45:09 | INFO: Extracting primitive: SM_laser_aa_LOD2_Mesh
+17:45:09 | INFO: Primitives created: 13
+17:45:09 | INFO: Finished glTF 2.0 export in 0.2911264896392822 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\vehicles\\SM_laser_aa.fbx'
+export finished in 0.0379 sec.
+Info: Saved copy as "SM_laser_aa.blend"
+ASSET {"name": "SM_laser_aa", "triangles": {"LOD0": 14848, "LOD1": 6680, "LOD2": 2315}, "lod_ratios": [0.45, 0.156], "dimensions_m": [3.0, 7.567, 3.592], "materials": ["M_CollisionProxy", "M_VehGunmetal", "M_VehGray", "M_VehGlass", "M_TeamAccent", "M_VehSteel", "M_VehLamp", "M_VehAmber", "M_VehHazard", "M_VehRubber", "M_VehOlive", "M_VehLaserLens", "M_VehLaserCore", "M_VehWhite"], "images": 18, "uv": {"min": [0.005, 0.005], "max": [0.9847, 0.995], "coverage": 0.1415, "inside01": true, "uv_layers": 1}, "runtime_bytes": 1414616, "pipeline_bytes": 2197000, "seconds": 1.6}
+17:45:10 | INFO: Starting glTF 2.0 export
+17:45:10 | INFO: Extracting primitive: SM_attack_heli_LOD0_Mesh
+17:45:10 | INFO: Primitives created: 7
+17:45:10 | INFO: Finished glTF 2.0 export in 0.15107297897338867 s
+
+17:45:10 | INFO: Starting glTF 2.0 export
+17:45:10 | INFO: Extracting primitive: SM_attack_heli-col_Collision
+17:45:10 | INFO: Primitives created: 1
+17:45:10 | INFO: Extracting primitive: SM_attack_heli_LOD0_Mesh
+17:45:10 | INFO: Primitives created: 7
+17:45:10 | INFO: Extracting primitive: SM_attack_heli_LOD1_Mesh
+17:45:10 | INFO: Primitives created: 7
+17:45:10 | INFO: Extracting primitive: SM_attack_heli_LOD2_Mesh
+17:45:10 | INFO: Primitives created: 7
+17:45:10 | INFO: Finished glTF 2.0 export in 0.1674950122833252 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\vehicles\\SM_attack_heli.fbx'
+export finished in 0.0281 sec.
+Info: Saved copy as "SM_attack_heli.blend"
+ASSET {"name": "SM_attack_heli", "triangles": {"LOD0": 11040, "LOD1": 4967, "LOD2": 1736}, "lod_ratios": [0.45, 0.157], "dimensions_m": [13.65, 16.639, 4.889], "materials": ["M_CollisionProxy", "M_VehCamoDark", "M_VehGlass", "M_VehGunmetal", "M_VehDarkVoid", "M_VehOlive", "M_VehRubber", "M_TeamAccent"], "images": 9, "uv": {"min": [0.0047, 0.0047], "max": [0.9856, 0.9953], "coverage": 0.1874, "inside01": true, "uv_layers": 1}, "runtime_bytes": 947452, "pipeline_bytes": 1559772, "seconds": 1.4}
+17:45:11 | INFO: Starting glTF 2.0 export
+17:45:11 | INFO: Extracting primitive: SM_utility_heli_LOD0_Mesh
+17:45:11 | INFO: Primitives created: 6
+17:45:11 | INFO: Finished glTF 2.0 export in 0.11046266555786133 s
+
+17:45:11 | INFO: Starting glTF 2.0 export
+17:45:11 | INFO: Extracting primitive: SM_utility_heli-col_Collision
+17:45:11 | INFO: Primitives created: 1
+17:45:11 | INFO: Extracting primitive: SM_utility_heli_LOD0_Mesh
+17:45:11 | INFO: Primitives created: 6
+17:45:11 | INFO: Extracting primitive: SM_utility_heli_LOD1_Mesh
+17:45:11 | INFO: Primitives created: 6
+17:45:11 | INFO: Extracting primitive: SM_utility_heli_LOD2_Mesh
+17:45:11 | INFO: Primitives created: 6
+17:45:11 | INFO: Finished glTF 2.0 export in 0.1432046890258789 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\vehicles\\SM_utility_heli.fbx'
+export finished in 0.0167 sec.
+Info: Saved copy as "SM_utility_heli.blend"
+ASSET {"name": "SM_utility_heli", "triangles": {"LOD0": 5400, "LOD1": 2429, "LOD2": 841}, "lod_ratios": [0.45, 0.156], "dimensions_m": [13.9, 15.356, 4.916], "materials": ["M_CollisionProxy", "M_VehOlive", "M_VehGlass", "M_VehGunmetal", "M_VehDarkVoid", "M_VehRubber", "M_TeamAccent"], "images": 6, "uv": {"min": [0.0046, 0.0046], "max": [0.9949, 0.9954], "coverage": 0.2802, "inside01": true, "uv_layers": 1}, "runtime_bytes": 532772, "pipeline_bytes": 844928, "seconds": 1.1}
+17:45:12 | INFO: Starting glTF 2.0 export
+17:45:12 | INFO: Extracting primitive: SM_excavator_LOD0_Mesh
+17:45:12 | INFO: Primitives created: 8
+17:45:13 | INFO: Finished glTF 2.0 export in 0.19130325317382812 s
+
+17:45:13 | INFO: Starting glTF 2.0 export
+17:45:13 | INFO: Extracting primitive: SM_excavator-col_Collision
+17:45:13 | INFO: Primitives created: 1
+17:45:13 | INFO: Extracting primitive: SM_excavator_LOD0_Mesh
+17:45:13 | INFO: Primitives created: 8
+17:45:13 | INFO: Extracting primitive: SM_excavator_LOD1_Mesh
+17:45:13 | INFO: Primitives created: 8
+17:45:13 | INFO: Extracting primitive: SM_excavator_LOD2_Mesh
+17:45:13 | INFO: Primitives created: 8
+17:45:13 | INFO: Finished glTF 2.0 export in 0.20478510856628418 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\vehicles\\SM_excavator.fbx'
+export finished in 0.0306 sec.
+Info: Saved copy as "SM_excavator.blend"
+ASSET {"name": "SM_excavator", "triangles": {"LOD0": 12492, "LOD1": 5620, "LOD2": 1968}, "lod_ratios": [0.45, 0.158], "dimensions_m": [2.6, 8.139, 4.048], "materials": ["M_CollisionProxy", "M_VehGunmetal", "M_VehRubber", "M_VehYellow", "M_VehHazard", "M_VehGlass", "M_VehSteel", "M_VehLamp", "M_TeamAccent"], "images": 12, "uv": {"min": [0.0052, 0.0052], "max": [0.9948, 0.9938], "coverage": 0.1734, "inside01": true, "uv_layers": 1}, "runtime_bytes": 1202264, "pipeline_bytes": 1915192, "seconds": 1.3}
+METRICS asset-pipeline\defilade_vehicles_metrics.json assets=10 tris=124320
+DONE vehicles: ['SM_supply_truck', 'SM_ammo_truck', 'SM_mbt_leopard', 'SM_ifv_bradley', 'SM_apc_stryker', 'SM_spaag_gepard', 'SM_laser_aa', 'SM_attack_heli', 'SM_utility_heli', 'SM_excavator']
+BlenderMCP addon unregistered
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

@@ -1,0 +1,60 @@
+{
+ "defaults": {
+  "out": "screenshots/defilade_review",
+  "res": "720x540",
+  "samples": 12,
+  "ground": "1"
+ },
+ "assets": [
+  {
+   "name": "supply_truck",
+   "src": "src/renderer/assets/models/vehicles/supply_truck.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "ammo_truck",
+   "src": "src/renderer/assets/models/vehicles/ammo_truck.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "mbt_leopard",
+   "src": "src/renderer/assets/models/vehicles/mbt_leopard.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "ifv_bradley",
+   "src": "src/renderer/assets/models/vehicles/ifv_bradley.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "apc_stryker",
+   "src": "src/renderer/assets/models/vehicles/apc_stryker.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "spaag_gepard",
+   "src": "src/renderer/assets/models/vehicles/spaag_gepard.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "laser_aa",
+   "src": "src/renderer/assets/models/vehicles/laser_aa.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "attack_heli",
+   "src": "src/renderer/assets/models/vehicles/attack_heli.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "utility_heli",
+   "src": "src/renderer/assets/models/vehicles/utility_heli.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "excavator",
+   "src": "src/renderer/assets/models/vehicles/excavator.glb",
+   "views": "threeq"
+  }
+ ]
+}

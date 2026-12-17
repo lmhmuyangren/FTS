@@ -1,0 +1,46 @@
+{
+  "defaults": {
+    "out": "screenshots/asset_review",
+    "res": "800x600",
+    "samples": 28,
+    "margin": 0.86
+  },
+  "assets": [
+    {
+      "name": "legacy_ammo",
+      "src": "src/renderer/assets/models/prop_Prop_AmmoBox.glb",
+      "views": "threeq,front,back,top",
+      "res": "800x600"
+    },
+    {
+      "name": "legacy_wcrate",
+      "src": "src/renderer/assets/models/prop_Prop_WoodCrate.glb",
+      "views": "threeq,front,back,top",
+      "res": "800x600"
+    },
+    {
+      "name": "legacy_tanktrap",
+      "src": "src/renderer/assets/models/prop_Prop_TankTrap.glb",
+      "views": "threeq,front,back,top",
+      "res": "800x600"
+    },
+    {
+      "name": "legacy_sandbag_a",
+      "src": "src/renderer/assets/models/prop_Prop_Sandbag_0_0.glb",
+      "views": "threeq,front,back,top",
+      "res": "800x600"
+    },
+    {
+      "name": "legacy_sandbag_b",
+      "src": "src/renderer/assets/models/prop_Prop_Sandbag_0_1.glb",
+      "views": "threeq,front,back,top",
+      "res": "800x600"
+    },
+    {
+      "name": "legacy_sandbag_c",
+      "src": "src/renderer/assets/models/prop_Prop_Sandbag_1_0.glb",
+      "views": "threeq,front,back,top",
+      "res": "800x600"
+    }
+  ]
+}

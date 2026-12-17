@@ -1,0 +1,35 @@
+{
+ "defaults": {
+  "out": "screenshots/defilade_review",
+  "res": "720x540",
+  "samples": 12,
+  "ground": "1"
+ },
+ "assets": [
+  {
+   "name": "mg",
+   "src": "src/renderer/assets/models/weapons/mg.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "atgm_launcher",
+   "src": "src/renderer/assets/models/weapons/atgm_launcher.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "mortar",
+   "src": "src/renderer/assets/models/weapons/mortar.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "rpg",
+   "src": "src/renderer/assets/models/weapons/rpg.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "grenade",
+   "src": "src/renderer/assets/models/weapons/grenade.glb",
+   "views": "threeq"
+  }
+ ]
+}

@@ -29,7 +29,10 @@ SHA-256：
   - 武器 8：`weapons/*.glb`（步枪/狙击枪/手枪/机枪/RPG/手雷 6 个手持武器 + 迫击炮 `mortar.glb`、反坦克导弹 `atgm_launcher.glb` 2 个阵地模型）
   - 特效与信标 10：`fx/*.glb`（6 个体块特效）+ `fx_support/{smoke_screen,shockwave_ring,explosion_hd}.glb`（3 个 HD 特效）+ `fx_support/airstrike_beacon.glb`（空袭信标，建筑类）
 - 管线模型（LOD0/LOD1/LOD2 + `-col` 碰撞体 + FBX，同样每个文件一个模型）：`asset-pipeline/models/`（56 个 GLB + 41 个 FBX）
-- 建模源文件：`asset-pipeline/blend/`（各资产 `.blend`；仅 3 个超过 GitHub 100 MB 单文件上限的总览文件 `AssetShowcase.blend` / `AssetGallery.blend*` 未入库，可由 `tools/blender/build_showcase.py` 重新生成）
+- 建模源文件：`asset-pipeline/blend/`（各资产 `.blend` 源文件）与**建模源总览文件** `AssetShowcase.blend`（148.3 MiB，75 件总览，实时 Blender 窗口打开的就是它）与 `AssetGallery.blend`（169.1 MiB，并行应用图库原文件）——两者超过 GitHub 100 MB 单文件上限，使用 **Git LFS** 入库（见 `.gitattributes`；克隆前安装 Git LFS，`git lfs pull` 拉取）
+- 角色管线中间产物：`src/renderer/assets/models/human/`（`soldier_human.blend/.glb`、`soldier_rigged.blend/.glb`、`soldier_equipped.blend`）同样以 Git LFS 入库
+- 审阅/实机截图与过程产物：`screenshots/`（263 个文件）、`build-temp/` 下的渲染图 `renders/`、`fxtex/`、贴图优化前原始 GLB 备份 `glb-backup-pre-opt/`（69 个）、Defilade MOD 源模型 `defilade-mods/`（5 个）、`UAL1.blend`、验证脚本（`play-session.mjs`、`verify-defilade-runtime.mjs`、`verify-packaged.mjs`、`measure-load.mjs` 等）与构建日志均已入库
+- 未入库（可重建 / 临时 / 第三方下载缓存）：`node_modules/`、`out/`、`dist/`（可运行版本见 Release）、`build-temp/` 下的 `polyhaven/`、`downloads/`、`makehuman_assets/`、`mpfb-resources/`、`blender-temp/`、`blender-tmp/`、`other_app_snapshot/`、`git-sha1-backup/`、`tools/godot_verify/assets/`（`sync_assets.py` 生成的模型副本）、`test-results/` 与 `*.blend1` 自动备份
 
 ---
 

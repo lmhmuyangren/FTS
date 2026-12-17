@@ -1,0 +1,114 @@
+BlenderMCP addon registered
+INFO Draco is available, use library at D:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at D:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+17:06:04 | INFO: Starting glTF 2.0 export
+17:06:04 | INFO: Extracting primitive: SM_Weapon_MG_LOD0_Mesh
+17:06:04 | INFO: Primitives created: 5
+17:06:04 | INFO: Finished glTF 2.0 export in 0.16250991821289062 s
+
+17:06:04 | INFO: Starting glTF 2.0 export
+17:06:04 | INFO: Extracting primitive: SM_Weapon_MG-col_Collision
+17:06:04 | INFO: Primitives created: 1
+17:06:04 | INFO: Extracting primitive: SM_Weapon_MG_LOD0_Mesh
+17:06:04 | INFO: Primitives created: 5
+17:06:04 | INFO: Extracting primitive: SM_Weapon_MG_LOD1_Mesh
+17:06:04 | INFO: Primitives created: 5
+17:06:04 | INFO: Extracting primitive: SM_Weapon_MG_LOD2_Mesh
+17:06:04 | INFO: Primitives created: 5
+17:06:04 | INFO: Finished glTF 2.0 export in 0.10896682739257812 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\weapons\\SM_Weapon_MG.fbx'
+export finished in 0.0138 sec.
+Info: Saved copy as "SM_Weapon_MG.blend"
+ASSET {"name": "SM_Weapon_MG", "triangles": {"LOD0": 3064, "LOD1": 1377, "LOD2": 489}, "lod_ratios": [0.449, 0.16], "dimensions_m": [0.61, 1.775, 0.431], "materials": ["M_CollisionProxy", "M_WpnGunmetal", "M_WpnOlive", "M_WpnDark", "M_WpnRubber", "M_WpnBrass"], "images": 6, "uv": {"min": [0.0052, 0.0052], "max": [0.9948, 0.9938], "coverage": 0.3501, "inside01": true, "uv_layers": 1}, "runtime_bytes": 341992, "pipeline_bytes": 539240, "seconds": 15.4}
+17:06:05 | INFO: Starting glTF 2.0 export
+17:06:05 | INFO: Extracting primitive: SM_Weapon_ATGM_LOD0_Mesh
+17:06:05 | INFO: Primitives created: 7
+17:06:05 | INFO: Finished glTF 2.0 export in 0.2557079792022705 s
+
+17:06:05 | INFO: Starting glTF 2.0 export
+17:06:05 | INFO: Extracting primitive: SM_Weapon_ATGM-col_Collision
+17:06:05 | INFO: Primitives created: 1
+17:06:05 | INFO: Extracting primitive: SM_Weapon_ATGM_LOD0_Mesh
+17:06:06 | INFO: Primitives created: 7
+17:06:06 | INFO: Extracting primitive: SM_Weapon_ATGM_LOD1_Mesh
+17:06:06 | INFO: Primitives created: 7
+17:06:06 | INFO: Extracting primitive: SM_Weapon_ATGM_LOD2_Mesh
+17:06:06 | INFO: Primitives created: 7
+17:06:06 | INFO: Finished glTF 2.0 export in 0.21127796173095703 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\weapons\\SM_Weapon_ATGM.fbx'
+export finished in 0.0176 sec.
+Info: Saved copy as "SM_Weapon_ATGM.blend"
+ASSET {"name": "SM_Weapon_ATGM", "triangles": {"LOD0": 2900, "LOD1": 1304, "LOD2": 463}, "lod_ratios": [0.45, 0.16], "dimensions_m": [0.209, 1.535, 0.636], "materials": ["M_CollisionProxy", "M_WpnOlive", "M_WpnRubber", "M_WpnYellow", "M_WpnSteel", "M_WpnGlass", "M_WpnGunmetal", "M_WpnWhite"], "images": 15, "uv": {"min": [0.005, 0.005], "max": [0.995, 0.9939], "coverage": 0.446, "inside01": true, "uv_layers": 1}, "runtime_bytes": 441992, "pipeline_bytes": 616288, "seconds": 1.2}
+17:06:07 | INFO: Starting glTF 2.0 export
+17:06:07 | INFO: Extracting primitive: SM_Weapon_Mortar_LOD0_Mesh
+17:06:07 | INFO: Primitives created: 6
+17:06:07 | INFO: Finished glTF 2.0 export in 0.20303010940551758 s
+
+17:06:07 | INFO: Starting glTF 2.0 export
+17:06:07 | INFO: Extracting primitive: SM_Weapon_Mortar-col_Collision
+17:06:07 | INFO: Primitives created: 1
+17:06:07 | INFO: Extracting primitive: SM_Weapon_Mortar_LOD0_Mesh
+17:06:07 | INFO: Primitives created: 6
+17:06:07 | INFO: Extracting primitive: SM_Weapon_Mortar_LOD1_Mesh
+17:06:07 | INFO: Primitives created: 6
+17:06:07 | INFO: Extracting primitive: SM_Weapon_Mortar_LOD2_Mesh
+17:06:07 | INFO: Primitives created: 6
+17:06:07 | INFO: Finished glTF 2.0 export in 0.1804981231689453 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\weapons\\SM_Weapon_Mortar.fbx'
+export finished in 0.0172 sec.
+Info: Saved copy as "SM_Weapon_Mortar.blend"
+ASSET {"name": "SM_Weapon_Mortar", "triangles": {"LOD0": 3848, "LOD1": 1730, "LOD2": 609}, "lod_ratios": [0.45, 0.158], "dimensions_m": [1.215, 0.903, 1.443], "materials": ["M_CollisionProxy", "M_WpnGunmetal", "M_WpnOlive", "M_WpnGlass", "M_WpnRubber", "M_WpnYellow", "M_WpnWood"], "images": 12, "uv": {"min": [0.0046, 0.0046], "max": [0.9952, 0.9954], "coverage": 0.3557, "inside01": true, "uv_layers": 1}, "runtime_bytes": 474988, "pipeline_bytes": 693868, "seconds": 1.5}
+17:06:08 | INFO: Starting glTF 2.0 export
+17:06:08 | INFO: Extracting primitive: SM_Weapon_RPG_LOD0_Mesh
+17:06:08 | INFO: Primitives created: 6
+17:06:08 | INFO: Finished glTF 2.0 export in 0.24543404579162598 s
+
+17:06:08 | INFO: Starting glTF 2.0 export
+17:06:08 | INFO: Extracting primitive: SM_Weapon_RPG-col_Collision
+17:06:08 | INFO: Primitives created: 1
+17:06:08 | INFO: Extracting primitive: SM_Weapon_RPG_LOD0_Mesh
+17:06:09 | INFO: Primitives created: 6
+17:06:09 | INFO: Extracting primitive: SM_Weapon_RPG_LOD1_Mesh
+17:06:09 | INFO: Primitives created: 6
+17:06:09 | INFO: Extracting primitive: SM_Weapon_RPG_LOD2_Mesh
+17:06:09 | INFO: Primitives created: 6
+17:06:09 | INFO: Finished glTF 2.0 export in 0.22926974296569824 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\weapons\\SM_Weapon_RPG.fbx'
+export finished in 0.0189 sec.
+Info: Saved copy as "SM_Weapon_RPG.blend"
+ASSET {"name": "SM_Weapon_RPG", "triangles": {"LOD0": 2828, "LOD1": 1271, "LOD2": 451}, "lod_ratios": [0.449, 0.159], "dimensions_m": [0.145, 1.78, 0.269], "materials": ["M_CollisionProxy", "M_WpnOlive", "M_WpnWoodLight", "M_WpnGunmetal", "M_WpnSteel", "M_WpnYellow", "M_WpnRubber"], "images": 15, "uv": {"min": [0.0045, 0.0045], "max": [0.9908, 0.9955], "coverage": 0.4285, "inside01": true, "uv_layers": 1}, "runtime_bytes": 412412, "pipeline_bytes": 573564, "seconds": 1.5}
+17:06:10 | INFO: Starting glTF 2.0 export
+17:06:10 | INFO: Extracting primitive: SM_Weapon_Grenade_LOD0_Mesh
+17:06:10 | INFO: Primitives created: 5
+17:06:10 | INFO: Finished glTF 2.0 export in 0.1783461570739746 s
+
+17:06:10 | INFO: Starting glTF 2.0 export
+17:06:10 | INFO: Extracting primitive: SM_Weapon_Grenade-col_Collision
+17:06:10 | INFO: Primitives created: 1
+17:06:10 | INFO: Extracting primitive: SM_Weapon_Grenade_LOD0_Mesh
+17:06:10 | INFO: Primitives created: 5
+17:06:11 | INFO: Extracting primitive: SM_Weapon_Grenade_LOD1_Mesh
+17:06:11 | INFO: Primitives created: 5
+17:06:11 | INFO: Extracting primitive: SM_Weapon_Grenade_LOD2_Mesh
+17:06:11 | INFO: Primitives created: 5
+17:06:11 | INFO: Finished glTF 2.0 export in 0.19333481788635254 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\weapons\\SM_Weapon_Grenade.fbx'
+export finished in 0.0162 sec.
+Info: Saved copy as "SM_Weapon_Grenade.blend"
+ASSET {"name": "SM_Weapon_Grenade", "triangles": {"LOD0": 1466, "LOD1": 658, "LOD2": 233}, "lod_ratios": [0.449, 0.159], "dimensions_m": [0.094, 0.106, 0.165], "materials": ["M_CollisionProxy", "M_WpnOlive", "M_WpnDark", "M_WpnGunmetal", "M_WpnSteel", "M_WpnYellow"], "images": 12, "uv": {"min": [0.0032, 0.0032], "max": [0.9905, 0.9968], "coverage": 0.5383, "inside01": true, "uv_layers": 1}, "runtime_bytes": 254888, "pipeline_bytes": 332952, "seconds": 1.9}
+METRICS asset-pipeline\defilade_weapons_metrics.json assets=5 tris=14106
+DONE weapons: ['SM_Weapon_MG', 'SM_Weapon_ATGM', 'SM_Weapon_Mortar', 'SM_Weapon_RPG', 'SM_Weapon_Grenade']
+BlenderMCP addon unregistered
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

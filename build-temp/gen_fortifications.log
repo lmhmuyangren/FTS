@@ -1,0 +1,181 @@
+BlenderMCP addon registered
+INFO Draco is available, use library at D:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at D:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+16:50:56 | INFO: Starting glTF 2.0 export
+16:50:56 | INFO: Extracting primitive: SM_barbed_wire_LOD0_Mesh
+16:50:57 | INFO: Primitives created: 4
+16:50:57 | INFO: Finished glTF 2.0 export in 0.253521203994751 s
+
+16:50:57 | INFO: Starting glTF 2.0 export
+16:50:57 | INFO: Extracting primitive: SM_barbed_wire-col_Collision
+16:50:57 | INFO: Primitives created: 1
+16:50:57 | INFO: Extracting primitive: SM_barbed_wire_LOD0_Mesh
+16:50:57 | INFO: Primitives created: 4
+16:50:57 | INFO: Extracting primitive: SM_barbed_wire_LOD1_Mesh
+16:50:57 | INFO: Primitives created: 4
+16:50:57 | INFO: Extracting primitive: SM_barbed_wire_LOD2_Mesh
+16:50:57 | INFO: Primitives created: 4
+16:50:57 | INFO: Finished glTF 2.0 export in 0.18718266487121582 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\fortifications\\SM_barbed_wire.fbx'
+export finished in 0.0175 sec.
+Info: Saved copy as "SM_barbed_wire.blend"
+ASSET {"name": "SM_barbed_wire", "triangles": {"LOD0": 3986, "LOD1": 1746, "LOD2": 1268}, "lod_ratios": [0.438, 0.318], "dimensions_m": [3.16, 0.738, 1.461], "materials": ["M_CollisionProxy", "M_FortWood", "M_FortWoodDark", "M_FortRust", "M_FortGunmetal"], "images": 12, "uv": {"min": [0.0042, 0.0042], "max": [0.9958, 0.9956], "coverage": 0.2483, "inside01": true, "uv_layers": 1}, "runtime_bytes": 450688, "pipeline_bytes": 707276, "seconds": 15.2}
+16:50:59 | INFO: Starting glTF 2.0 export
+16:50:59 | INFO: Extracting primitive: SM_landmine_LOD0_Mesh
+16:50:59 | INFO: Primitives created: 4
+16:50:59 | INFO: Finished glTF 2.0 export in 0.200944185256958 s
+
+16:50:59 | INFO: Starting glTF 2.0 export
+16:50:59 | INFO: Extracting primitive: SM_landmine-col_Collision
+16:50:59 | INFO: Primitives created: 1
+16:50:59 | INFO: Extracting primitive: SM_landmine_LOD0_Mesh
+16:50:59 | INFO: Primitives created: 4
+16:50:59 | INFO: Extracting primitive: SM_landmine_LOD1_Mesh
+16:50:59 | INFO: Primitives created: 4
+16:50:59 | INFO: Extracting primitive: SM_landmine_LOD2_Mesh
+16:50:59 | INFO: Primitives created: 4
+16:50:59 | INFO: Finished glTF 2.0 export in 0.16753649711608887 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\fortifications\\SM_landmine.fbx'
+export finished in 0.0163 sec.
+Info: Saved copy as "SM_landmine.blend"
+ASSET {"name": "SM_landmine", "triangles": {"LOD0": 3952, "LOD1": 1778, "LOD2": 626}, "lod_ratios": [0.45, 0.158], "dimensions_m": [1.108, 0.38, 0.35], "materials": ["M_CollisionProxy", "M_FortOlive", "M_FortYellow", "M_FortGunmetal", "M_FortRust"], "images": 12, "uv": {"min": [0.0048, 0.0048], "max": [0.9937, 0.9952], "coverage": 0.4258, "inside01": true, "uv_layers": 1}, "runtime_bytes": 461472, "pipeline_bytes": 665556, "seconds": 2.3}
+16:51:01 | INFO: Starting glTF 2.0 export
+16:51:01 | INFO: Extracting primitive: SM_camo_net_LOD0_Mesh
+16:51:01 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:51:01 | INFO: Primitives created: 5
+16:51:01 | INFO: Finished glTF 2.0 export in 0.21639275550842285 s
+
+16:51:01 | INFO: Starting glTF 2.0 export
+16:51:01 | INFO: Extracting primitive: SM_camo_net-col_Collision
+16:51:01 | INFO: Primitives created: 1
+16:51:01 | INFO: Extracting primitive: SM_camo_net_LOD0_Mesh
+16:51:01 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:51:01 | INFO: Primitives created: 5
+16:51:01 | INFO: Extracting primitive: SM_camo_net_LOD1_Mesh
+16:51:01 | INFO: Primitives created: 5
+16:51:01 | INFO: Extracting primitive: SM_camo_net_LOD2_Mesh
+16:51:01 | INFO: Primitives created: 5
+16:51:01 | INFO: Finished glTF 2.0 export in 0.18344593048095703 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\fortifications\\SM_camo_net.fbx'
+export finished in 0.0141 sec.
+Info: Saved copy as "SM_camo_net.blend"
+ASSET {"name": "SM_camo_net", "triangles": {"LOD0": 1880, "LOD1": 842, "LOD2": 287}, "lod_ratios": [0.448, 0.153], "dimensions_m": [5.054, 3.656, 3.907], "materials": ["M_CollisionProxy", "M_FortWood", "M_FortWoodDark", "M_Sandbag", "M_FortRust", "M_CamoNet"], "images": 13, "uv": {"min": [0.0018, 0.0018], "max": [0.9983, 0.9431], "coverage": 0.6889, "inside01": true, "uv_layers": 1}, "runtime_bytes": 434976, "pipeline_bytes": 505272, "seconds": 1.9}
+16:51:02 | INFO: Starting glTF 2.0 export
+16:51:02 | INFO: Extracting primitive: SM_tank_trench_LOD0_Mesh
+16:51:02 | INFO: Primitives created: 5
+16:51:02 | INFO: Finished glTF 2.0 export in 0.23848986625671387 s
+
+16:51:02 | INFO: Starting glTF 2.0 export
+16:51:02 | INFO: Extracting primitive: SM_tank_trench-col_Collision
+16:51:02 | INFO: Primitives created: 1
+16:51:02 | INFO: Extracting primitive: SM_tank_trench_LOD0_Mesh
+16:51:02 | INFO: Primitives created: 5
+16:51:02 | INFO: Extracting primitive: SM_tank_trench_LOD1_Mesh
+16:51:02 | INFO: Primitives created: 5
+16:51:02 | INFO: Extracting primitive: SM_tank_trench_LOD2_Mesh
+16:51:02 | INFO: Primitives created: 5
+16:51:02 | INFO: Finished glTF 2.0 export in 0.21675705909729004 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\fortifications\\SM_tank_trench.fbx'
+export finished in 0.0184 sec.
+Info: Saved copy as "SM_tank_trench.blend"
+ASSET {"name": "SM_tank_trench", "triangles": {"LOD0": 4884, "LOD1": 2196, "LOD2": 772}, "lod_ratios": [0.45, 0.158], "dimensions_m": [6.522, 3.8, 1.92], "materials": ["M_CollisionProxy", "M_FortEarth", "M_FortWood", "M_FortWoodDark", "M_Sandbag", "M_FortGunmetal"], "images": 15, "uv": {"min": [0.0044, 0.0044], "max": [0.9956, 0.989], "coverage": 0.1859, "inside01": true, "uv_layers": 1}, "runtime_bytes": 712224, "pipeline_bytes": 1050792, "seconds": 1.2}
+16:51:04 | INFO: Starting glTF 2.0 export
+16:51:04 | INFO: Extracting primitive: SM_concrete_wall_LOD0_Mesh
+16:51:04 | INFO: Primitives created: 5
+16:51:04 | INFO: Finished glTF 2.0 export in 0.17081594467163086 s
+
+16:51:04 | INFO: Starting glTF 2.0 export
+16:51:04 | INFO: Extracting primitive: SM_concrete_wall-col_Collision
+16:51:04 | INFO: Primitives created: 1
+16:51:04 | INFO: Extracting primitive: SM_concrete_wall_LOD0_Mesh
+16:51:04 | INFO: Primitives created: 5
+16:51:04 | INFO: Extracting primitive: SM_concrete_wall_LOD1_Mesh
+16:51:04 | INFO: Primitives created: 5
+16:51:04 | INFO: Extracting primitive: SM_concrete_wall_LOD2_Mesh
+16:51:04 | INFO: Primitives created: 5
+16:51:04 | INFO: Finished glTF 2.0 export in 0.16374993324279785 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\fortifications\\SM_concrete_wall.fbx'
+export finished in 0.0128 sec.
+Info: Saved copy as "SM_concrete_wall.blend"
+ASSET {"name": "SM_concrete_wall", "triangles": {"LOD0": 1060, "LOD1": 476, "LOD2": 160}, "lod_ratios": [0.449, 0.151], "dimensions_m": [4.28, 0.64, 2.661], "materials": ["M_CollisionProxy", "M_FortConcrete", "M_FortConcreteDark", "M_DarkVoid", "M_FortRust", "M_FortHazard"], "images": 9, "uv": {"min": [0.0026, 0.0026], "max": [0.995, 0.9975], "coverage": 0.7302, "inside01": true, "uv_layers": 1}, "runtime_bytes": 231732, "pipeline_bytes": 304804, "seconds": 1.9}
+16:51:05 | INFO: Starting glTF 2.0 export
+16:51:05 | INFO: Extracting primitive: SM_mg_nest_LOD0_Mesh
+16:51:06 | INFO: Primitives created: 7
+16:51:06 | INFO: Finished glTF 2.0 export in 0.29724884033203125 s
+
+16:51:06 | INFO: Starting glTF 2.0 export
+16:51:06 | INFO: Extracting primitive: SM_mg_nest-col_Collision
+16:51:06 | INFO: Primitives created: 1
+16:51:06 | INFO: Extracting primitive: SM_mg_nest_LOD0_Mesh
+16:51:06 | INFO: Primitives created: 7
+16:51:06 | INFO: Extracting primitive: SM_mg_nest_LOD1_Mesh
+16:51:06 | INFO: Primitives created: 7
+16:51:06 | INFO: Extracting primitive: SM_mg_nest_LOD2_Mesh
+16:51:06 | INFO: Primitives created: 7
+16:51:06 | INFO: Finished glTF 2.0 export in 0.2540719509124756 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\fortifications\\SM_mg_nest.fbx'
+export finished in 0.0192 sec.
+Info: Saved copy as "SM_mg_nest.blend"
+ASSET {"name": "SM_mg_nest", "triangles": {"LOD0": 3628, "LOD1": 1628, "LOD2": 568}, "lod_ratios": [0.449, 0.157], "dimensions_m": [2.949, 2.988, 1.23], "materials": ["M_CollisionProxy", "M_FortWood", "M_FortWoodDark", "M_Sandbag", "M_FortGunmetal", "M_FortOlive", "M_FortYellow", "M_DarkVoid"], "images": 18, "uv": {"min": [0.0052, 0.0052], "max": [0.9948, 0.9843], "coverage": 0.2611, "inside01": true, "uv_layers": 1}, "runtime_bytes": 637228, "pipeline_bytes": 894380, "seconds": 1.6}
+16:51:07 | INFO: Starting glTF 2.0 export
+16:51:07 | INFO: Extracting primitive: SM_bunker_LOD0_Mesh
+16:51:07 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:51:07 | INFO: Primitives created: 11
+16:51:08 | INFO: Finished glTF 2.0 export in 0.39725542068481445 s
+
+16:51:08 | INFO: Starting glTF 2.0 export
+16:51:08 | INFO: Extracting primitive: SM_bunker-col_Collision
+16:51:08 | INFO: Primitives created: 1
+16:51:08 | INFO: Extracting primitive: SM_bunker_LOD0_Mesh
+16:51:08 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+16:51:08 | INFO: Primitives created: 11
+16:51:08 | INFO: Extracting primitive: SM_bunker_LOD1_Mesh
+16:51:08 | INFO: Primitives created: 11
+16:51:08 | INFO: Extracting primitive: SM_bunker_LOD2_Mesh
+16:51:08 | INFO: Primitives created: 11
+16:51:08 | INFO: Finished glTF 2.0 export in 0.3426804542541504 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\fortifications\\SM_bunker.fbx'
+export finished in 0.0222 sec.
+Info: Saved copy as "SM_bunker.blend"
+ASSET {"name": "SM_bunker", "triangles": {"LOD0": 1800, "LOD1": 809, "LOD2": 284}, "lod_ratios": [0.449, 0.158], "dimensions_m": [4.913, 3.93, 3.91], "materials": ["M_CollisionProxy", "M_FortEarth", "M_DarkVoid", "M_FortWoodDark", "M_FortWood", "M_Sandbag", "M_FortSteel", "M_FortHazard", "M_FortGunmetal", "M_FortYellow", "M_CamoNet", "M_FortOlive"], "images": 28, "uv": {"min": [0.0037, 0.0037], "max": [0.9956, 0.9963], "coverage": 0.5864, "inside01": true, "uv_layers": 1}, "runtime_bytes": 714876, "pipeline_bytes": 839088, "seconds": 2.0}
+16:51:10 | INFO: Starting glTF 2.0 export
+16:51:10 | INFO: Extracting primitive: SM_concrete_bunker_LOD0_Mesh
+16:51:10 | INFO: Primitives created: 9
+16:51:10 | INFO: Finished glTF 2.0 export in 0.3559582233428955 s
+
+16:51:10 | INFO: Starting glTF 2.0 export
+16:51:10 | INFO: Extracting primitive: SM_concrete_bunker-col_Collision
+16:51:10 | INFO: Primitives created: 1
+16:51:10 | INFO: Extracting primitive: SM_concrete_bunker_LOD0_Mesh
+16:51:11 | INFO: Primitives created: 9
+16:51:11 | INFO: Extracting primitive: SM_concrete_bunker_LOD1_Mesh
+16:51:11 | INFO: Primitives created: 9
+16:51:11 | INFO: Extracting primitive: SM_concrete_bunker_LOD2_Mesh
+16:51:11 | INFO: Primitives created: 9
+16:51:11 | INFO: Finished glTF 2.0 export in 0.2977328300476074 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\fortifications\\SM_concrete_bunker.fbx'
+export finished in 0.0198 sec.
+Info: Saved copy as "SM_concrete_bunker.blend"
+ASSET {"name": "SM_concrete_bunker", "triangles": {"LOD0": 2420, "LOD1": 1088, "LOD2": 379}, "lod_ratios": [0.45, 0.157], "dimensions_m": [5.285, 5.271, 4.63], "materials": ["M_CollisionProxy", "M_FortConcrete", "M_FortConcreteDark", "M_DarkVoid", "M_FortSteel", "M_FortHazard", "M_FortGunmetal", "M_FortYellow", "M_Sandbag", "M_FortOlive"], "images": 21, "uv": {"min": [0.0044, 0.0044], "max": [0.9956, 0.9956], "coverage": 0.4428, "inside01": true, "uv_layers": 1}, "runtime_bytes": 565092, "pipeline_bytes": 736384, "seconds": 2.7}
+METRICS asset-pipeline\defilade_fortifications_metrics.json assets=8 tris=23610
+DONE fortifications: ['SM_barbed_wire', 'SM_landmine', 'SM_camo_net', 'SM_tank_trench', 'SM_concrete_wall', 'SM_mg_nest', 'SM_bunker', 'SM_concrete_bunker']
+BlenderMCP addon unregistered
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

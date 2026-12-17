@@ -1,0 +1,30 @@
+{
+ "defaults": {
+  "out": "screenshots/defilade_review",
+  "res": "720x540",
+  "samples": 16,
+  "ground": "1"
+ },
+ "assets": [
+  {
+   "name": "airstrike_beacon",
+   "src": "src/renderer/assets/models/fx_support/airstrike_beacon.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "smoke_screen",
+   "src": "src/renderer/assets/models/fx_support/smoke_screen.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "shockwave_ring",
+   "src": "src/renderer/assets/models/fx_support/shockwave_ring.glb",
+   "views": "threeq"
+  },
+  {
+   "name": "explosion_hd",
+   "src": "src/renderer/assets/models/fx_support/explosion_hd.glb",
+   "views": "threeq"
+  }
+ ]
+}

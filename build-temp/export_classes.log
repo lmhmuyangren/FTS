@@ -1,0 +1,888 @@
+00:02.141  blend            | Read blend: "C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\src\renderer\assets\models\human\soldier_equipped.blend"
+BlenderMCP addon registered
+[FINALIZE] materials rebuilt on ['Human', 'Human.eyebrow001', 'Human.eyelashes01', 'Human.high-poly', 'Human.short02']
+[FINALIZE] scaled hair_dark_albedo.png -> 1024 1024
+[FINALIZE] scaled male_worksuit01_ao.png -> 1024 1024
+[FINALIZE] scaled male_worksuit01_diffuse.png -> 1024 1024
+[FINALIZE] scaled male_worksuit01_normal.png -> 1024 1024
+[FINALIZE] scaled short02_diffuse.png -> 1024 1024
+[FINALIZE] scaled skin_soldier_albedo.png -> 1024 1024
+[FINALIZE] scaled skin_soldier_normal.png -> 1024 1024
+[FINALIZE] scaled teeth.png -> 1024 1024
+[FINALIZE] scaled young_lightskinned_male_diffuse.png -> 1024 1024
+INFO Draco is available, use library at D:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at D:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+17:12:21 | INFO: Starting glTF 2.0 export
+17:12:21 | INFO: Extracting primitive: Gear_ClothGear_mesh
+17:12:21 | INFO: Primitives created: 1
+17:12:21 | INFO: Extracting primitive: Gear_Helmet_mesh
+17:12:21 | INFO: Primitives created: 1
+17:12:21 | INFO: Extracting primitive: Gear_LeatherGear_mesh
+17:12:21 | INFO: Primitives created: 1
+17:12:21 | WARNING: There are more than 4 joint vertex influences.The 4 with highest weight will be used (and normalized).
+17:12:21 | INFO: Extracting primitive: Gear_MetalGear_mesh
+17:12:21 | INFO: Primitives created: 1
+17:12:21 | INFO: Extracting primitive: Gear_NylonGear_mesh
+17:12:21 | INFO: Primitives created: 1
+17:12:21 | INFO: Extracting primitive: Gear_PatchGear_mesh
+17:12:21 | INFO: Primitives created: 1
+17:12:21 | INFO: Extracting primitive: Gear_Pouches_mesh
+17:12:21 | INFO: Primitives created: 1
+17:12:21 | INFO: Extracting primitive: Gear_Sleeves_mesh
+17:12:21 | INFO: Primitives created: 1
+17:12:21 | INFO: Extracting primitive: Gear_Vest_mesh
+17:12:21 | INFO: Primitives created: 1
+17:12:21 | INFO: Extracting primitive: base
+17:12:22 | INFO: Primitives created: 3
+17:12:22 | INFO: Extracting primitive: eyebrow001
+17:12:22 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:22 | INFO: Primitives created: 1
+17:12:22 | INFO: Extracting primitive: eyelashes01
+17:12:22 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:22 | INFO: Primitives created: 1
+17:12:22 | INFO: Extracting primitive: high-poly
+17:12:22 | INFO: Primitives created: 1
+17:12:22 | INFO: Extracting primitive: male_worksuit01
+17:12:22 | INFO: Primitives created: 1
+17:12:22 | INFO: Extracting primitive: shoes06
+17:12:22 | INFO: Primitives created: 1
+17:12:22 | INFO: Extracting primitive: short02
+17:12:22 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:22 | INFO: Primitives created: 1
+17:12:25 | INFO: Finished glTF 2.0 export in 4.742195129394531 s
+
+[CLASSES] medic GLB 43534 tris 53 joints 12 clips 13.43 MB
+BlenderMCP addon unregistered
+17:12:26 | INFO: Data are loaded, start creating Blender stuff
+17:12:26 | INFO: Blender create Mesh node Gear_ClothGear_mesh
+17:12:26 | INFO: Blender create Mesh node Gear_Helmet_mesh
+17:12:26 | INFO: Blender create Mesh node Gear_LeatherGear_mesh
+17:12:26 | INFO: Blender create Mesh node Gear_MetalGear_mesh
+17:12:26 | INFO: Blender create Mesh node Gear_NylonGear_mesh
+17:12:26 | INFO: Blender create Mesh node Gear_PatchGear_mesh
+17:12:26 | INFO: Blender create Mesh node Gear_Pouches_mesh
+17:12:26 | INFO: Blender create Mesh node Gear_Sleeves_mesh
+17:12:26 | INFO: Blender create Mesh node Gear_Vest_mesh
+17:12:26 | INFO: Blender create Mesh node base
+17:12:26 | INFO: Blender create Mesh node eyebrow001
+17:12:26 | INFO: Blender create Mesh node eyelashes01
+17:12:26 | INFO: Blender create Mesh node high-poly
+17:12:26 | INFO: Blender create Mesh node male_worksuit01
+17:12:26 | INFO: Blender create Mesh node shoes06
+17:12:26 | INFO: Blender create Mesh node short02
+17:12:26 | INFO: glTF import finished in 0.52s
+17:12:26 | INFO: Data are loaded, start creating Blender stuff
+17:12:26 | INFO: Blender create Mesh node Gear_ClothGear_mesh
+17:12:26 | INFO: Blender create Mesh node Gear_Helmet_mesh
+17:12:26 | INFO: Blender create Mesh node Gear_LeatherGear_mesh
+17:12:26 | INFO: Blender create Mesh node Gear_MetalGear_mesh
+17:12:26 | INFO: Blender create Mesh node Gear_NylonGear_mesh
+17:12:26 | INFO: Blender create Mesh node Gear_PatchGear_mesh
+17:12:26 | INFO: Blender create Mesh node Gear_Pouches_mesh
+17:12:26 | INFO: Blender create Mesh node Gear_Sleeves_mesh
+17:12:26 | INFO: Blender create Mesh node Gear_Vest_mesh
+17:12:26 | INFO: Blender create Mesh node base
+17:12:27 | INFO: Blender create Mesh node eyebrow001
+17:12:27 | INFO: Blender create Mesh node eyelashes01
+17:12:27 | INFO: Blender create Mesh node high-poly
+17:12:27 | INFO: Blender create Mesh node male_worksuit01
+17:12:27 | INFO: Blender create Mesh node shoes06
+17:12:27 | INFO: Blender create Mesh node short02
+17:12:27 | INFO: glTF import finished in 0.58s
+17:12:27 | INFO: Starting glTF 2.0 export
+17:12:27 | INFO: Extracting primitive: Gear_ClothGear_mesh
+17:12:27 | INFO: Primitives created: 1
+17:12:27 | INFO: Extracting primitive: Gear_Helmet_mesh
+17:12:27 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:27 | INFO: Primitives created: 1
+17:12:27 | INFO: Extracting primitive: Gear_LeatherGear_mesh
+17:12:27 | INFO: Primitives created: 1
+17:12:27 | WARNING: There are more than 4 joint vertex influences.The 4 with highest weight will be used (and normalized).
+17:12:27 | INFO: Extracting primitive: Gear_MetalGear_mesh
+17:12:27 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:27 | INFO: Primitives created: 1
+17:12:27 | INFO: Extracting primitive: Gear_NylonGear_mesh
+17:12:27 | INFO: Primitives created: 1
+17:12:27 | INFO: Extracting primitive: Gear_PatchGear_mesh
+17:12:27 | INFO: Primitives created: 1
+17:12:27 | INFO: Extracting primitive: Gear_Pouches_mesh
+17:12:27 | INFO: Primitives created: 1
+17:12:27 | INFO: Extracting primitive: Gear_Sleeves_mesh
+17:12:28 | INFO: Primitives created: 1
+17:12:28 | INFO: Extracting primitive: Gear_Vest_mesh
+17:12:28 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:28 | INFO: Primitives created: 1
+17:12:28 | INFO: Extracting primitive: base
+17:12:28 | INFO: Primitives created: 3
+17:12:28 | INFO: Extracting primitive: eyebrow001
+17:12:28 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:28 | INFO: Primitives created: 1
+17:12:28 | INFO: Extracting primitive: eyelashes01
+17:12:28 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:28 | INFO: Primitives created: 1
+17:12:28 | INFO: Extracting primitive: high-poly
+17:12:28 | INFO: Primitives created: 1
+17:12:28 | INFO: Extracting primitive: male_worksuit01
+17:12:28 | INFO: Primitives created: 1
+17:12:28 | INFO: Extracting primitive: shoes06
+17:12:28 | INFO: Primitives created: 1
+17:12:28 | INFO: Extracting primitive: short02
+17:12:28 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:28 | INFO: Primitives created: 1
+17:12:31 | INFO: Finished glTF 2.0 export in 3.337806463241577 s
+
+[LODS] EXPORTED LOD1 23064 tris 0.5298 13270940 bytes
+17:12:31 | INFO: Data are loaded, start creating Blender stuff
+17:12:31 | INFO: Blender create Mesh node Gear_ClothGear_mesh
+17:12:31 | INFO: Blender create Mesh node Gear_Helmet_mesh
+17:12:31 | INFO: Blender create Mesh node Gear_LeatherGear_mesh
+17:12:31 | INFO: Blender create Mesh node Gear_MetalGear_mesh
+17:12:31 | INFO: Blender create Mesh node Gear_NylonGear_mesh
+17:12:31 | INFO: Blender create Mesh node Gear_PatchGear_mesh
+17:12:31 | INFO: Blender create Mesh node Gear_Pouches_mesh
+17:12:31 | INFO: Blender create Mesh node Gear_Sleeves_mesh
+17:12:31 | INFO: Blender create Mesh node Gear_Vest_mesh
+17:12:31 | INFO: Blender create Mesh node base
+17:12:31 | INFO: Blender create Mesh node eyebrow001
+17:12:31 | INFO: Blender create Mesh node eyelashes01
+17:12:31 | INFO: Blender create Mesh node high-poly
+17:12:31 | INFO: Blender create Mesh node male_worksuit01
+17:12:31 | INFO: Blender create Mesh node shoes06
+17:12:31 | INFO: Blender create Mesh node short02
+17:12:31 | INFO: glTF import finished in 0.52s
+17:12:31 | INFO: Starting glTF 2.0 export
+17:12:31 | INFO: Extracting primitive: Gear_ClothGear_mesh
+17:12:32 | INFO: Primitives created: 1
+17:12:32 | INFO: Extracting primitive: Gear_Helmet_mesh
+17:12:32 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:32 | INFO: Primitives created: 1
+17:12:32 | INFO: Extracting primitive: Gear_LeatherGear_mesh
+17:12:32 | INFO: Primitives created: 1
+17:12:32 | WARNING: There are more than 4 joint vertex influences.The 4 with highest weight will be used (and normalized).
+17:12:32 | INFO: Extracting primitive: Gear_MetalGear_mesh
+17:12:32 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:32 | INFO: Primitives created: 1
+17:12:32 | INFO: Extracting primitive: Gear_NylonGear_mesh
+17:12:32 | INFO: Primitives created: 1
+17:12:32 | INFO: Extracting primitive: Gear_PatchGear_mesh
+17:12:32 | INFO: Primitives created: 1
+17:12:32 | INFO: Extracting primitive: Gear_Pouches_mesh
+17:12:32 | INFO: Primitives created: 1
+17:12:32 | INFO: Extracting primitive: Gear_Sleeves_mesh
+17:12:32 | INFO: Primitives created: 1
+17:12:32 | INFO: Extracting primitive: Gear_Vest_mesh
+17:12:32 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:32 | INFO: Primitives created: 1
+17:12:32 | INFO: Extracting primitive: base
+17:12:32 | INFO: Primitives created: 3
+17:12:32 | INFO: Extracting primitive: eyebrow001
+17:12:32 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:32 | INFO: Primitives created: 1
+17:12:32 | INFO: Extracting primitive: eyelashes01
+17:12:32 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:32 | INFO: Primitives created: 1
+17:12:32 | INFO: Extracting primitive: high-poly
+17:12:32 | INFO: Primitives created: 1
+17:12:32 | INFO: Extracting primitive: male_worksuit01
+17:12:32 | INFO: Primitives created: 1
+17:12:32 | INFO: Extracting primitive: shoes06
+17:12:32 | INFO: Primitives created: 1
+17:12:32 | INFO: Extracting primitive: short02
+17:12:32 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:32 | INFO: Primitives created: 1
+17:12:35 | INFO: Finished glTF 2.0 export in 3.4149630069732666 s
+
+[LODS] EXPORTED LOD2 10781 tris 0.2476 12707912 bytes
+17:12:35 | INFO: Data are loaded, start creating Blender stuff
+17:12:35 | INFO: Blender create Mesh node Gear_ClothGear_mesh
+17:12:35 | INFO: Blender create Mesh node Gear_Helmet_mesh
+17:12:35 | INFO: Blender create Mesh node Gear_LeatherGear_mesh
+17:12:35 | INFO: Blender create Mesh node Gear_MetalGear_mesh
+17:12:35 | INFO: Blender create Mesh node Gear_NylonGear_mesh
+17:12:35 | INFO: Blender create Mesh node Gear_PatchGear_mesh
+17:12:35 | INFO: Blender create Mesh node Gear_Pouches_mesh
+17:12:35 | INFO: Blender create Mesh node Gear_Sleeves_mesh
+17:12:35 | INFO: Blender create Mesh node Gear_Vest_mesh
+17:12:35 | INFO: Blender create Mesh node base
+17:12:35 | INFO: Blender create Mesh node eyebrow001
+17:12:35 | INFO: Blender create Mesh node eyelashes01
+17:12:35 | INFO: Blender create Mesh node high-poly
+17:12:35 | INFO: Blender create Mesh node male_worksuit01
+17:12:35 | INFO: Blender create Mesh node shoes06
+17:12:35 | INFO: Blender create Mesh node short02
+17:12:36 | INFO: glTF import finished in 0.53s
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\characters\\medic\\SM_Human_Soldier.fbx'
+export finished in 1.8246 sec.
+[LODS] EXPORTED FBX 16.28 MB
+17:12:38 | INFO: Starting glTF 2.0 export
+17:12:38 | INFO: Extracting primitive: SM_Human_Soldier_Capsule_mesh
+17:12:38 | INFO: Primitives created: 1
+17:12:38 | INFO: Finished glTF 2.0 export in 0.0034613609313964844 s
+00:20.344  blend            | Read blend: "C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\src\renderer\assets\models\human\soldier_equipped.blend"
+
+[LODS] EXPORTED capsule 15708 bytes 256 tris
+[CLASSES] DONE medic LOD1 23064 LOD2 10781
+[FINALIZE] materials rebuilt on ['Human', 'Human.eyebrow001', 'Human.eyelashes01', 'Human.high-poly', 'Human.short02']
+[FINALIZE] scaled hair_dark_albedo.png -> 1024 1024
+[FINALIZE] scaled male_worksuit01_ao.png -> 1024 1024
+[FINALIZE] scaled male_worksuit01_diffuse.png -> 1024 1024
+[FINALIZE] scaled male_worksuit01_normal.png -> 1024 1024
+[FINALIZE] scaled short02_diffuse.png -> 1024 1024
+[FINALIZE] scaled skin_soldier_albedo.png -> 1024 1024
+[FINALIZE] scaled skin_soldier_normal.png -> 1024 1024
+[FINALIZE] scaled teeth.png -> 1024 1024
+[FINALIZE] scaled young_lightskinned_male_diffuse.png -> 1024 1024
+17:12:39 | INFO: Starting glTF 2.0 export
+17:12:39 | INFO: Extracting primitive: Gear_ClothGear_mesh
+17:12:39 | INFO: Primitives created: 1
+17:12:39 | INFO: Extracting primitive: Gear_Helmet_mesh
+17:12:39 | INFO: Primitives created: 1
+17:12:39 | INFO: Extracting primitive: Gear_LeatherGear_mesh
+17:12:39 | INFO: Primitives created: 1
+17:12:39 | WARNING: There are more than 4 joint vertex influences.The 4 with highest weight will be used (and normalized).
+17:12:39 | INFO: Extracting primitive: Gear_MetalGear_mesh
+17:12:39 | INFO: Primitives created: 1
+17:12:39 | INFO: Extracting primitive: Gear_NylonGear_mesh
+17:12:39 | INFO: Primitives created: 1
+17:12:39 | INFO: Extracting primitive: Gear_PatchGear_mesh
+17:12:39 | INFO: Primitives created: 1
+17:12:39 | INFO: Extracting primitive: Gear_Pouches_mesh
+17:12:39 | INFO: Primitives created: 1
+17:12:39 | INFO: Extracting primitive: Gear_Sleeves_mesh
+17:12:39 | INFO: Primitives created: 1
+17:12:39 | INFO: Extracting primitive: Gear_Vest_mesh
+17:12:39 | INFO: Primitives created: 1
+17:12:39 | INFO: Extracting primitive: base
+17:12:40 | INFO: Primitives created: 3
+17:12:40 | INFO: Extracting primitive: eyebrow001
+17:12:40 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:40 | INFO: Primitives created: 1
+17:12:40 | INFO: Extracting primitive: eyelashes01
+17:12:40 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:40 | INFO: Primitives created: 1
+17:12:40 | INFO: Extracting primitive: high-poly
+17:12:40 | INFO: Primitives created: 1
+17:12:40 | INFO: Extracting primitive: male_worksuit01
+17:12:40 | INFO: Primitives created: 1
+17:12:40 | INFO: Extracting primitive: shoes06
+17:12:40 | INFO: Primitives created: 1
+17:12:40 | INFO: Extracting primitive: short02
+17:12:40 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:40 | INFO: Primitives created: 1
+17:12:43 | INFO: Finished glTF 2.0 export in 4.719944715499878 s
+
+[CLASSES] recon GLB 43534 tris 53 joints 12 clips 13.51 MB
+17:12:44 | INFO: Data are loaded, start creating Blender stuff
+17:12:44 | INFO: Blender create Mesh node Gear_ClothGear_mesh
+17:12:44 | INFO: Blender create Mesh node Gear_Helmet_mesh
+17:12:44 | INFO: Blender create Mesh node Gear_LeatherGear_mesh
+17:12:44 | INFO: Blender create Mesh node Gear_MetalGear_mesh
+17:12:44 | INFO: Blender create Mesh node Gear_NylonGear_mesh
+17:12:44 | INFO: Blender create Mesh node Gear_PatchGear_mesh
+17:12:44 | INFO: Blender create Mesh node Gear_Pouches_mesh
+17:12:44 | INFO: Blender create Mesh node Gear_Sleeves_mesh
+17:12:44 | INFO: Blender create Mesh node Gear_Vest_mesh
+17:12:44 | INFO: Blender create Mesh node base
+17:12:44 | INFO: Blender create Mesh node eyebrow001
+17:12:44 | INFO: Blender create Mesh node eyelashes01
+17:12:44 | INFO: Blender create Mesh node high-poly
+17:12:44 | INFO: Blender create Mesh node male_worksuit01
+17:12:44 | INFO: Blender create Mesh node shoes06
+17:12:44 | INFO: Blender create Mesh node short02
+17:12:44 | INFO: glTF import finished in 0.52s
+17:12:44 | INFO: Data are loaded, start creating Blender stuff
+17:12:44 | INFO: Blender create Mesh node Gear_ClothGear_mesh
+17:12:44 | INFO: Blender create Mesh node Gear_Helmet_mesh
+17:12:44 | INFO: Blender create Mesh node Gear_LeatherGear_mesh
+17:12:44 | INFO: Blender create Mesh node Gear_MetalGear_mesh
+17:12:44 | INFO: Blender create Mesh node Gear_NylonGear_mesh
+17:12:44 | INFO: Blender create Mesh node Gear_PatchGear_mesh
+17:12:44 | INFO: Blender create Mesh node Gear_Pouches_mesh
+17:12:44 | INFO: Blender create Mesh node Gear_Sleeves_mesh
+17:12:44 | INFO: Blender create Mesh node Gear_Vest_mesh
+17:12:44 | INFO: Blender create Mesh node base
+17:12:44 | INFO: Blender create Mesh node eyebrow001
+17:12:44 | INFO: Blender create Mesh node eyelashes01
+17:12:44 | INFO: Blender create Mesh node high-poly
+17:12:44 | INFO: Blender create Mesh node male_worksuit01
+17:12:44 | INFO: Blender create Mesh node shoes06
+17:12:44 | INFO: Blender create Mesh node short02
+17:12:45 | INFO: glTF import finished in 0.53s
+17:12:45 | INFO: Starting glTF 2.0 export
+17:12:45 | INFO: Extracting primitive: Gear_ClothGear_mesh
+17:12:45 | INFO: Primitives created: 1
+17:12:45 | INFO: Extracting primitive: Gear_Helmet_mesh
+17:12:45 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:45 | INFO: Primitives created: 1
+17:12:45 | INFO: Extracting primitive: Gear_LeatherGear_mesh
+17:12:45 | INFO: Primitives created: 1
+17:12:45 | WARNING: There are more than 4 joint vertex influences.The 4 with highest weight will be used (and normalized).
+17:12:45 | INFO: Extracting primitive: Gear_MetalGear_mesh
+17:12:45 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:45 | INFO: Primitives created: 1
+17:12:45 | INFO: Extracting primitive: Gear_NylonGear_mesh
+17:12:45 | INFO: Primitives created: 1
+17:12:45 | INFO: Extracting primitive: Gear_PatchGear_mesh
+17:12:45 | INFO: Primitives created: 1
+17:12:45 | INFO: Extracting primitive: Gear_Pouches_mesh
+17:12:45 | INFO: Primitives created: 1
+17:12:45 | INFO: Extracting primitive: Gear_Sleeves_mesh
+17:12:45 | INFO: Primitives created: 1
+17:12:45 | INFO: Extracting primitive: Gear_Vest_mesh
+17:12:45 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:45 | INFO: Primitives created: 1
+17:12:45 | INFO: Extracting primitive: base
+17:12:45 | INFO: Primitives created: 3
+17:12:45 | INFO: Extracting primitive: eyebrow001
+17:12:45 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:45 | INFO: Primitives created: 1
+17:12:45 | INFO: Extracting primitive: eyelashes01
+17:12:45 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:46 | INFO: Primitives created: 1
+17:12:46 | INFO: Extracting primitive: high-poly
+17:12:46 | INFO: Primitives created: 1
+17:12:46 | INFO: Extracting primitive: male_worksuit01
+17:12:46 | INFO: Primitives created: 1
+17:12:46 | INFO: Extracting primitive: shoes06
+17:12:46 | INFO: Primitives created: 1
+17:12:46 | INFO: Extracting primitive: short02
+17:12:46 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:46 | INFO: Primitives created: 1
+17:12:48 | INFO: Finished glTF 2.0 export in 3.3484933376312256 s
+
+[LODS] EXPORTED LOD1 23064 tris 0.5298 13355792 bytes
+17:12:49 | INFO: Data are loaded, start creating Blender stuff
+17:12:49 | INFO: Blender create Mesh node Gear_ClothGear_mesh
+17:12:49 | INFO: Blender create Mesh node Gear_Helmet_mesh
+17:12:49 | INFO: Blender create Mesh node Gear_LeatherGear_mesh
+17:12:49 | INFO: Blender create Mesh node Gear_MetalGear_mesh
+17:12:49 | INFO: Blender create Mesh node Gear_NylonGear_mesh
+17:12:49 | INFO: Blender create Mesh node Gear_PatchGear_mesh
+17:12:49 | INFO: Blender create Mesh node Gear_Pouches_mesh
+17:12:49 | INFO: Blender create Mesh node Gear_Sleeves_mesh
+17:12:49 | INFO: Blender create Mesh node Gear_Vest_mesh
+17:12:49 | INFO: Blender create Mesh node base
+17:12:49 | INFO: Blender create Mesh node eyebrow001
+17:12:49 | INFO: Blender create Mesh node eyelashes01
+17:12:49 | INFO: Blender create Mesh node high-poly
+17:12:49 | INFO: Blender create Mesh node male_worksuit01
+17:12:49 | INFO: Blender create Mesh node shoes06
+17:12:49 | INFO: Blender create Mesh node short02
+17:12:49 | INFO: glTF import finished in 0.53s
+17:12:49 | INFO: Starting glTF 2.0 export
+17:12:49 | INFO: Extracting primitive: Gear_ClothGear_mesh
+17:12:49 | INFO: Primitives created: 1
+17:12:49 | INFO: Extracting primitive: Gear_Helmet_mesh
+17:12:49 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:49 | INFO: Primitives created: 1
+17:12:49 | INFO: Extracting primitive: Gear_LeatherGear_mesh
+17:12:50 | INFO: Primitives created: 1
+17:12:50 | WARNING: There are more than 4 joint vertex influences.The 4 with highest weight will be used (and normalized).
+17:12:50 | INFO: Extracting primitive: Gear_MetalGear_mesh
+17:12:50 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:50 | INFO: Primitives created: 1
+17:12:50 | INFO: Extracting primitive: Gear_NylonGear_mesh
+17:12:50 | INFO: Primitives created: 1
+17:12:50 | INFO: Extracting primitive: Gear_PatchGear_mesh
+17:12:50 | INFO: Primitives created: 1
+17:12:50 | INFO: Extracting primitive: Gear_Pouches_mesh
+17:12:50 | INFO: Primitives created: 1
+17:12:50 | INFO: Extracting primitive: Gear_Sleeves_mesh
+17:12:50 | INFO: Primitives created: 1
+17:12:50 | INFO: Extracting primitive: Gear_Vest_mesh
+17:12:50 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:50 | INFO: Primitives created: 1
+17:12:50 | INFO: Extracting primitive: base
+17:12:50 | INFO: Primitives created: 3
+17:12:50 | INFO: Extracting primitive: eyebrow001
+17:12:50 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:50 | INFO: Primitives created: 1
+17:12:50 | INFO: Extracting primitive: eyelashes01
+17:12:50 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:50 | INFO: Primitives created: 1
+17:12:50 | INFO: Extracting primitive: high-poly
+17:12:50 | INFO: Primitives created: 1
+17:12:50 | INFO: Extracting primitive: male_worksuit01
+17:12:50 | INFO: Primitives created: 1
+17:12:50 | INFO: Extracting primitive: shoes06
+17:12:50 | INFO: Primitives created: 1
+17:12:50 | INFO: Extracting primitive: short02
+17:12:50 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:50 | INFO: Primitives created: 1
+17:12:53 | INFO: Finished glTF 2.0 export in 3.290938377380371 s
+
+[LODS] EXPORTED LOD2 10781 tris 0.2476 12792764 bytes
+17:12:53 | INFO: Data are loaded, start creating Blender stuff
+17:12:53 | INFO: Blender create Mesh node Gear_ClothGear_mesh
+17:12:53 | INFO: Blender create Mesh node Gear_Helmet_mesh
+17:12:53 | INFO: Blender create Mesh node Gear_LeatherGear_mesh
+17:12:53 | INFO: Blender create Mesh node Gear_MetalGear_mesh
+17:12:53 | INFO: Blender create Mesh node Gear_NylonGear_mesh
+17:12:53 | INFO: Blender create Mesh node Gear_PatchGear_mesh
+17:12:53 | INFO: Blender create Mesh node Gear_Pouches_mesh
+17:12:53 | INFO: Blender create Mesh node Gear_Sleeves_mesh
+17:12:53 | INFO: Blender create Mesh node Gear_Vest_mesh
+17:12:53 | INFO: Blender create Mesh node base
+17:12:53 | INFO: Blender create Mesh node eyebrow001
+17:12:53 | INFO: Blender create Mesh node eyelashes01
+17:12:53 | INFO: Blender create Mesh node high-poly
+17:12:53 | INFO: Blender create Mesh node male_worksuit01
+17:12:53 | INFO: Blender create Mesh node shoes06
+17:12:53 | INFO: Blender create Mesh node short02
+17:12:53 | INFO: glTF import finished in 0.53s
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\characters\\recon\\SM_Human_Soldier.fbx'
+export finished in 1.7682 sec.
+[LODS] EXPORTED FBX 16.36 MB
+17:12:55 | INFO: Starting glTF 2.0 export
+17:12:55 | INFO: Extracting primitive: SM_Human_Soldier_Capsule_mesh
+17:12:55 | INFO: Primitives created: 1
+17:12:55 | INFO: Finished glTF 2.0 export in 0.0043790340423583984 s
+00:38.016  blend            | Read blend: "C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\src\renderer\assets\models\human\soldier_equipped.blend"
+
+[LODS] EXPORTED capsule 15708 bytes 256 tris
+[CLASSES] DONE recon LOD1 23064 LOD2 10781
+[FINALIZE] materials rebuilt on ['Human', 'Human.eyebrow001', 'Human.eyelashes01', 'Human.high-poly', 'Human.short02']
+[FINALIZE] scaled hair_dark_albedo.png -> 1024 1024
+[FINALIZE] scaled male_worksuit01_ao.png -> 1024 1024
+[FINALIZE] scaled male_worksuit01_diffuse.png -> 1024 1024
+[FINALIZE] scaled male_worksuit01_normal.png -> 1024 1024
+[FINALIZE] scaled short02_diffuse.png -> 1024 1024
+[FINALIZE] scaled skin_soldier_albedo.png -> 1024 1024
+[FINALIZE] scaled skin_soldier_normal.png -> 1024 1024
+[FINALIZE] scaled teeth.png -> 1024 1024
+[FINALIZE] scaled young_lightskinned_male_diffuse.png -> 1024 1024
+17:12:56 | INFO: Starting glTF 2.0 export
+17:12:56 | INFO: Extracting primitive: Gear_ClothGear_mesh
+17:12:56 | INFO: Primitives created: 1
+17:12:56 | INFO: Extracting primitive: Gear_Helmet_mesh
+17:12:56 | INFO: Primitives created: 1
+17:12:56 | INFO: Extracting primitive: Gear_LeatherGear_mesh
+17:12:56 | INFO: Primitives created: 1
+17:12:56 | WARNING: There are more than 4 joint vertex influences.The 4 with highest weight will be used (and normalized).
+17:12:56 | INFO: Extracting primitive: Gear_MetalGear_mesh
+17:12:57 | INFO: Primitives created: 1
+17:12:57 | INFO: Extracting primitive: Gear_NylonGear_mesh
+17:12:57 | INFO: Primitives created: 1
+17:12:57 | INFO: Extracting primitive: Gear_PatchGear_mesh
+17:12:57 | INFO: Primitives created: 1
+17:12:57 | INFO: Extracting primitive: Gear_Pouches_mesh
+17:12:57 | INFO: Primitives created: 1
+17:12:57 | INFO: Extracting primitive: Gear_Sleeves_mesh
+17:12:57 | INFO: Primitives created: 1
+17:12:57 | INFO: Extracting primitive: Gear_Vest_mesh
+17:12:57 | INFO: Primitives created: 1
+17:12:57 | INFO: Extracting primitive: base
+17:12:58 | INFO: Primitives created: 3
+17:12:58 | INFO: Extracting primitive: eyebrow001
+17:12:58 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:58 | INFO: Primitives created: 1
+17:12:58 | INFO: Extracting primitive: eyelashes01
+17:12:58 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:58 | INFO: Primitives created: 1
+17:12:58 | INFO: Extracting primitive: high-poly
+17:12:58 | INFO: Primitives created: 1
+17:12:58 | INFO: Extracting primitive: male_worksuit01
+17:12:58 | INFO: Primitives created: 1
+17:12:58 | INFO: Extracting primitive: shoes06
+17:12:58 | INFO: Primitives created: 1
+17:12:58 | INFO: Extracting primitive: short02
+17:12:58 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:12:58 | INFO: Primitives created: 1
+17:13:01 | INFO: Finished glTF 2.0 export in 4.900312423706055 s
+
+[CLASSES] gunner GLB 43534 tris 53 joints 12 clips 13.23 MB
+17:13:01 | INFO: Data are loaded, start creating Blender stuff
+17:13:01 | INFO: Blender create Mesh node Gear_ClothGear_mesh
+17:13:01 | INFO: Blender create Mesh node Gear_Helmet_mesh
+17:13:01 | INFO: Blender create Mesh node Gear_LeatherGear_mesh
+17:13:01 | INFO: Blender create Mesh node Gear_MetalGear_mesh
+17:13:01 | INFO: Blender create Mesh node Gear_NylonGear_mesh
+17:13:01 | INFO: Blender create Mesh node Gear_PatchGear_mesh
+17:13:01 | INFO: Blender create Mesh node Gear_Pouches_mesh
+17:13:01 | INFO: Blender create Mesh node Gear_Sleeves_mesh
+17:13:01 | INFO: Blender create Mesh node Gear_Vest_mesh
+17:13:01 | INFO: Blender create Mesh node base
+17:13:02 | INFO: Blender create Mesh node eyebrow001
+17:13:02 | INFO: Blender create Mesh node eyelashes01
+17:13:02 | INFO: Blender create Mesh node high-poly
+17:13:02 | INFO: Blender create Mesh node male_worksuit01
+17:13:02 | INFO: Blender create Mesh node shoes06
+17:13:02 | INFO: Blender create Mesh node short02
+17:13:02 | INFO: glTF import finished in 0.56s
+17:13:02 | INFO: Data are loaded, start creating Blender stuff
+17:13:02 | INFO: Blender create Mesh node Gear_ClothGear_mesh
+17:13:02 | INFO: Blender create Mesh node Gear_Helmet_mesh
+17:13:02 | INFO: Blender create Mesh node Gear_LeatherGear_mesh
+17:13:02 | INFO: Blender create Mesh node Gear_MetalGear_mesh
+17:13:02 | INFO: Blender create Mesh node Gear_NylonGear_mesh
+17:13:02 | INFO: Blender create Mesh node Gear_PatchGear_mesh
+17:13:02 | INFO: Blender create Mesh node Gear_Pouches_mesh
+17:13:02 | INFO: Blender create Mesh node Gear_Sleeves_mesh
+17:13:02 | INFO: Blender create Mesh node Gear_Vest_mesh
+17:13:02 | INFO: Blender create Mesh node base
+17:13:02 | INFO: Blender create Mesh node eyebrow001
+17:13:02 | INFO: Blender create Mesh node eyelashes01
+17:13:02 | INFO: Blender create Mesh node high-poly
+17:13:02 | INFO: Blender create Mesh node male_worksuit01
+17:13:02 | INFO: Blender create Mesh node shoes06
+17:13:02 | INFO: Blender create Mesh node short02
+17:13:03 | INFO: glTF import finished in 0.65s
+17:13:03 | INFO: Starting glTF 2.0 export
+17:13:03 | INFO: Extracting primitive: Gear_ClothGear_mesh
+17:13:03 | INFO: Primitives created: 1
+17:13:03 | INFO: Extracting primitive: Gear_Helmet_mesh
+17:13:03 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:03 | INFO: Primitives created: 1
+17:13:03 | INFO: Extracting primitive: Gear_LeatherGear_mesh
+17:13:03 | INFO: Primitives created: 1
+17:13:03 | WARNING: There are more than 4 joint vertex influences.The 4 with highest weight will be used (and normalized).
+17:13:03 | INFO: Extracting primitive: Gear_MetalGear_mesh
+17:13:03 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:03 | INFO: Primitives created: 1
+17:13:03 | INFO: Extracting primitive: Gear_NylonGear_mesh
+17:13:03 | INFO: Primitives created: 1
+17:13:03 | INFO: Extracting primitive: Gear_PatchGear_mesh
+17:13:03 | INFO: Primitives created: 1
+17:13:03 | INFO: Extracting primitive: Gear_Pouches_mesh
+17:13:03 | INFO: Primitives created: 1
+17:13:03 | INFO: Extracting primitive: Gear_Sleeves_mesh
+17:13:03 | INFO: Primitives created: 1
+17:13:03 | INFO: Extracting primitive: Gear_Vest_mesh
+17:13:04 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:04 | INFO: Primitives created: 1
+17:13:04 | INFO: Extracting primitive: base
+17:13:04 | INFO: Primitives created: 3
+17:13:04 | INFO: Extracting primitive: eyebrow001
+17:13:04 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:04 | INFO: Primitives created: 1
+17:13:04 | INFO: Extracting primitive: eyelashes01
+17:13:04 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:04 | INFO: Primitives created: 1
+17:13:04 | INFO: Extracting primitive: high-poly
+17:13:04 | INFO: Primitives created: 1
+17:13:04 | INFO: Extracting primitive: male_worksuit01
+17:13:04 | INFO: Primitives created: 1
+17:13:04 | INFO: Extracting primitive: shoes06
+17:13:04 | INFO: Primitives created: 1
+17:13:04 | INFO: Extracting primitive: short02
+17:13:04 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:04 | INFO: Primitives created: 1
+17:13:06 | INFO: Finished glTF 2.0 export in 3.3767271041870117 s
+
+[LODS] EXPORTED LOD1 23064 tris 0.5298 13070280 bytes
+17:13:07 | INFO: Data are loaded, start creating Blender stuff
+17:13:07 | INFO: Blender create Mesh node Gear_ClothGear_mesh
+17:13:07 | INFO: Blender create Mesh node Gear_Helmet_mesh
+17:13:07 | INFO: Blender create Mesh node Gear_LeatherGear_mesh
+17:13:07 | INFO: Blender create Mesh node Gear_MetalGear_mesh
+17:13:07 | INFO: Blender create Mesh node Gear_NylonGear_mesh
+17:13:07 | INFO: Blender create Mesh node Gear_PatchGear_mesh
+17:13:07 | INFO: Blender create Mesh node Gear_Pouches_mesh
+17:13:07 | INFO: Blender create Mesh node Gear_Sleeves_mesh
+17:13:07 | INFO: Blender create Mesh node Gear_Vest_mesh
+17:13:07 | INFO: Blender create Mesh node base
+17:13:07 | INFO: Blender create Mesh node eyebrow001
+17:13:07 | INFO: Blender create Mesh node eyelashes01
+17:13:07 | INFO: Blender create Mesh node high-poly
+17:13:07 | INFO: Blender create Mesh node male_worksuit01
+17:13:07 | INFO: Blender create Mesh node shoes06
+17:13:07 | INFO: Blender create Mesh node short02
+17:13:07 | INFO: glTF import finished in 0.59s
+17:13:08 | INFO: Starting glTF 2.0 export
+17:13:08 | INFO: Extracting primitive: Gear_ClothGear_mesh
+17:13:08 | INFO: Primitives created: 1
+17:13:08 | INFO: Extracting primitive: Gear_Helmet_mesh
+17:13:08 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:08 | INFO: Primitives created: 1
+17:13:08 | INFO: Extracting primitive: Gear_LeatherGear_mesh
+17:13:08 | INFO: Primitives created: 1
+17:13:08 | WARNING: There are more than 4 joint vertex influences.The 4 with highest weight will be used (and normalized).
+17:13:08 | INFO: Extracting primitive: Gear_MetalGear_mesh
+17:13:08 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:08 | INFO: Primitives created: 1
+17:13:08 | INFO: Extracting primitive: Gear_NylonGear_mesh
+17:13:08 | INFO: Primitives created: 1
+17:13:08 | INFO: Extracting primitive: Gear_PatchGear_mesh
+17:13:08 | INFO: Primitives created: 1
+17:13:08 | INFO: Extracting primitive: Gear_Pouches_mesh
+17:13:08 | INFO: Primitives created: 1
+17:13:08 | INFO: Extracting primitive: Gear_Sleeves_mesh
+17:13:08 | INFO: Primitives created: 1
+17:13:08 | INFO: Extracting primitive: Gear_Vest_mesh
+17:13:08 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:08 | INFO: Primitives created: 1
+17:13:08 | INFO: Extracting primitive: base
+17:13:08 | INFO: Primitives created: 3
+17:13:08 | INFO: Extracting primitive: eyebrow001
+17:13:08 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:08 | INFO: Primitives created: 1
+17:13:08 | INFO: Extracting primitive: eyelashes01
+17:13:08 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:08 | INFO: Primitives created: 1
+17:13:08 | INFO: Extracting primitive: high-poly
+17:13:08 | INFO: Primitives created: 1
+17:13:08 | INFO: Extracting primitive: male_worksuit01
+17:13:08 | INFO: Primitives created: 1
+17:13:08 | INFO: Extracting primitive: shoes06
+17:13:08 | INFO: Primitives created: 1
+17:13:08 | INFO: Extracting primitive: short02
+17:13:08 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:08 | INFO: Primitives created: 1
+17:13:11 | INFO: Finished glTF 2.0 export in 3.3125181198120117 s
+
+[LODS] EXPORTED LOD2 10781 tris 0.2476 12507252 bytes
+17:13:11 | INFO: Data are loaded, start creating Blender stuff
+17:13:11 | INFO: Blender create Mesh node Gear_ClothGear_mesh
+17:13:11 | INFO: Blender create Mesh node Gear_Helmet_mesh
+17:13:11 | INFO: Blender create Mesh node Gear_LeatherGear_mesh
+17:13:11 | INFO: Blender create Mesh node Gear_MetalGear_mesh
+17:13:11 | INFO: Blender create Mesh node Gear_NylonGear_mesh
+17:13:11 | INFO: Blender create Mesh node Gear_PatchGear_mesh
+17:13:11 | INFO: Blender create Mesh node Gear_Pouches_mesh
+17:13:11 | INFO: Blender create Mesh node Gear_Sleeves_mesh
+17:13:11 | INFO: Blender create Mesh node Gear_Vest_mesh
+17:13:11 | INFO: Blender create Mesh node base
+17:13:11 | INFO: Blender create Mesh node eyebrow001
+17:13:11 | INFO: Blender create Mesh node eyelashes01
+17:13:11 | INFO: Blender create Mesh node high-poly
+17:13:11 | INFO: Blender create Mesh node male_worksuit01
+17:13:11 | INFO: Blender create Mesh node shoes06
+17:13:11 | INFO: Blender create Mesh node short02
+17:13:12 | INFO: glTF import finished in 0.54s
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\characters\\gunner\\SM_Human_Soldier.fbx'
+export finished in 1.9141 sec.
+[LODS] EXPORTED FBX 16.09 MB
+17:13:14 | INFO: Starting glTF 2.0 export
+17:13:14 | INFO: Extracting primitive: SM_Human_Soldier_Capsule_mesh
+17:13:14 | INFO: Primitives created: 1
+17:13:14 | INFO: Finished glTF 2.0 export in 0.0049190521240234375 s
+00:56.328  blend            | Read blend: "C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\src\renderer\assets\models\human\soldier_equipped.blend"
+
+[LODS] EXPORTED capsule 15708 bytes 256 tris
+[CLASSES] DONE gunner LOD1 23064 LOD2 10781
+[FINALIZE] materials rebuilt on ['Human', 'Human.eyebrow001', 'Human.eyelashes01', 'Human.high-poly', 'Human.short02']
+[FINALIZE] scaled hair_dark_albedo.png -> 1024 1024
+[FINALIZE] scaled male_worksuit01_ao.png -> 1024 1024
+[FINALIZE] scaled male_worksuit01_diffuse.png -> 1024 1024
+[FINALIZE] scaled male_worksuit01_normal.png -> 1024 1024
+[FINALIZE] scaled short02_diffuse.png -> 1024 1024
+[FINALIZE] scaled skin_soldier_albedo.png -> 1024 1024
+[FINALIZE] scaled skin_soldier_normal.png -> 1024 1024
+[FINALIZE] scaled teeth.png -> 1024 1024
+[FINALIZE] scaled young_lightskinned_male_diffuse.png -> 1024 1024
+17:13:15 | INFO: Starting glTF 2.0 export
+17:13:15 | INFO: Extracting primitive: Gear_ClothGear_mesh
+17:13:15 | INFO: Primitives created: 1
+17:13:15 | INFO: Extracting primitive: Gear_Helmet_mesh
+17:13:15 | INFO: Primitives created: 1
+17:13:15 | INFO: Extracting primitive: Gear_LeatherGear_mesh
+17:13:15 | INFO: Primitives created: 1
+17:13:15 | WARNING: There are more than 4 joint vertex influences.The 4 with highest weight will be used (and normalized).
+17:13:15 | INFO: Extracting primitive: Gear_MetalGear_mesh
+17:13:15 | INFO: Primitives created: 1
+17:13:15 | INFO: Extracting primitive: Gear_NylonGear_mesh
+17:13:15 | INFO: Primitives created: 1
+17:13:15 | INFO: Extracting primitive: Gear_PatchGear_mesh
+17:13:15 | INFO: Primitives created: 1
+17:13:15 | INFO: Extracting primitive: Gear_Pouches_mesh
+17:13:15 | INFO: Primitives created: 1
+17:13:15 | INFO: Extracting primitive: Gear_Sleeves_mesh
+17:13:15 | INFO: Primitives created: 1
+17:13:15 | INFO: Extracting primitive: Gear_Vest_mesh
+17:13:15 | INFO: Primitives created: 1
+17:13:15 | INFO: Extracting primitive: base
+17:13:16 | INFO: Primitives created: 3
+17:13:16 | INFO: Extracting primitive: eyebrow001
+17:13:16 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:16 | INFO: Primitives created: 1
+17:13:16 | INFO: Extracting primitive: eyelashes01
+17:13:16 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:16 | INFO: Primitives created: 1
+17:13:16 | INFO: Extracting primitive: high-poly
+17:13:16 | INFO: Primitives created: 1
+17:13:16 | INFO: Extracting primitive: male_worksuit01
+17:13:16 | INFO: Primitives created: 1
+17:13:16 | INFO: Extracting primitive: shoes06
+17:13:16 | INFO: Primitives created: 1
+17:13:16 | INFO: Extracting primitive: short02
+17:13:16 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:16 | INFO: Primitives created: 1
+17:13:19 | INFO: Finished glTF 2.0 export in 4.766479730606079 s
+
+[CLASSES] sniper GLB 43534 tris 53 joints 12 clips 13.11 MB
+17:13:20 | INFO: Data are loaded, start creating Blender stuff
+17:13:20 | INFO: Blender create Mesh node Gear_ClothGear_mesh
+17:13:20 | INFO: Blender create Mesh node Gear_Helmet_mesh
+17:13:20 | INFO: Blender create Mesh node Gear_LeatherGear_mesh
+17:13:20 | INFO: Blender create Mesh node Gear_MetalGear_mesh
+17:13:20 | INFO: Blender create Mesh node Gear_NylonGear_mesh
+17:13:20 | INFO: Blender create Mesh node Gear_PatchGear_mesh
+17:13:20 | INFO: Blender create Mesh node Gear_Pouches_mesh
+17:13:20 | INFO: Blender create Mesh node Gear_Sleeves_mesh
+17:13:20 | INFO: Blender create Mesh node Gear_Vest_mesh
+17:13:20 | INFO: Blender create Mesh node base
+17:13:20 | INFO: Blender create Mesh node eyebrow001
+17:13:20 | INFO: Blender create Mesh node eyelashes01
+17:13:20 | INFO: Blender create Mesh node high-poly
+17:13:20 | INFO: Blender create Mesh node male_worksuit01
+17:13:20 | INFO: Blender create Mesh node shoes06
+17:13:20 | INFO: Blender create Mesh node short02
+17:13:20 | INFO: glTF import finished in 0.53s
+17:13:20 | INFO: Data are loaded, start creating Blender stuff
+17:13:20 | INFO: Blender create Mesh node Gear_ClothGear_mesh
+17:13:20 | INFO: Blender create Mesh node Gear_Helmet_mesh
+17:13:20 | INFO: Blender create Mesh node Gear_LeatherGear_mesh
+17:13:20 | INFO: Blender create Mesh node Gear_MetalGear_mesh
+17:13:20 | INFO: Blender create Mesh node Gear_NylonGear_mesh
+17:13:20 | INFO: Blender create Mesh node Gear_PatchGear_mesh
+17:13:20 | INFO: Blender create Mesh node Gear_Pouches_mesh
+17:13:21 | INFO: Blender create Mesh node Gear_Sleeves_mesh
+17:13:21 | INFO: Blender create Mesh node Gear_Vest_mesh
+17:13:21 | INFO: Blender create Mesh node base
+17:13:21 | INFO: Blender create Mesh node eyebrow001
+17:13:21 | INFO: Blender create Mesh node eyelashes01
+17:13:21 | INFO: Blender create Mesh node high-poly
+17:13:21 | INFO: Blender create Mesh node male_worksuit01
+17:13:21 | INFO: Blender create Mesh node shoes06
+17:13:21 | INFO: Blender create Mesh node short02
+17:13:21 | INFO: glTF import finished in 0.62s
+17:13:21 | INFO: Starting glTF 2.0 export
+17:13:21 | INFO: Extracting primitive: Gear_ClothGear_mesh
+17:13:21 | INFO: Primitives created: 1
+17:13:21 | INFO: Extracting primitive: Gear_Helmet_mesh
+17:13:21 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:21 | INFO: Primitives created: 1
+17:13:21 | INFO: Extracting primitive: Gear_LeatherGear_mesh
+17:13:21 | INFO: Primitives created: 1
+17:13:21 | WARNING: There are more than 4 joint vertex influences.The 4 with highest weight will be used (and normalized).
+17:13:21 | INFO: Extracting primitive: Gear_MetalGear_mesh
+17:13:21 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:21 | INFO: Primitives created: 1
+17:13:21 | INFO: Extracting primitive: Gear_NylonGear_mesh
+17:13:21 | INFO: Primitives created: 1
+17:13:21 | INFO: Extracting primitive: Gear_PatchGear_mesh
+17:13:22 | INFO: Primitives created: 1
+17:13:22 | INFO: Extracting primitive: Gear_Pouches_mesh
+17:13:22 | INFO: Primitives created: 1
+17:13:22 | INFO: Extracting primitive: Gear_Sleeves_mesh
+17:13:22 | INFO: Primitives created: 1
+17:13:22 | INFO: Extracting primitive: Gear_Vest_mesh
+17:13:22 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:22 | INFO: Primitives created: 1
+17:13:22 | INFO: Extracting primitive: base
+17:13:22 | INFO: Primitives created: 3
+17:13:22 | INFO: Extracting primitive: eyebrow001
+17:13:22 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:22 | INFO: Primitives created: 1
+17:13:22 | INFO: Extracting primitive: eyelashes01
+17:13:22 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:22 | INFO: Primitives created: 1
+17:13:22 | INFO: Extracting primitive: high-poly
+17:13:22 | INFO: Primitives created: 1
+17:13:22 | INFO: Extracting primitive: male_worksuit01
+17:13:22 | INFO: Primitives created: 1
+17:13:22 | INFO: Extracting primitive: shoes06
+17:13:22 | INFO: Primitives created: 1
+17:13:22 | INFO: Extracting primitive: short02
+17:13:22 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:22 | INFO: Primitives created: 1
+17:13:25 | INFO: Finished glTF 2.0 export in 3.629908323287964 s
+
+[LODS] EXPORTED LOD1 23064 tris 0.5298 12941040 bytes
+17:13:25 | INFO: Data are loaded, start creating Blender stuff
+17:13:25 | INFO: Blender create Mesh node Gear_ClothGear_mesh
+17:13:25 | INFO: Blender create Mesh node Gear_Helmet_mesh
+17:13:25 | INFO: Blender create Mesh node Gear_LeatherGear_mesh
+17:13:25 | INFO: Blender create Mesh node Gear_MetalGear_mesh
+17:13:25 | INFO: Blender create Mesh node Gear_NylonGear_mesh
+17:13:25 | INFO: Blender create Mesh node Gear_PatchGear_mesh
+17:13:25 | INFO: Blender create Mesh node Gear_Pouches_mesh
+17:13:25 | INFO: Blender create Mesh node Gear_Sleeves_mesh
+17:13:25 | INFO: Blender create Mesh node Gear_Vest_mesh
+17:13:25 | INFO: Blender create Mesh node base
+17:13:25 | INFO: Blender create Mesh node eyebrow001
+17:13:25 | INFO: Blender create Mesh node eyelashes01
+17:13:25 | INFO: Blender create Mesh node high-poly
+17:13:25 | INFO: Blender create Mesh node male_worksuit01
+17:13:25 | INFO: Blender create Mesh node shoes06
+17:13:25 | INFO: Blender create Mesh node short02
+17:13:26 | INFO: glTF import finished in 0.57s
+17:13:26 | INFO: Starting glTF 2.0 export
+17:13:26 | INFO: Extracting primitive: Gear_ClothGear_mesh
+17:13:26 | INFO: Primitives created: 1
+17:13:26 | INFO: Extracting primitive: Gear_Helmet_mesh
+17:13:26 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:26 | INFO: Primitives created: 1
+17:13:26 | INFO: Extracting primitive: Gear_LeatherGear_mesh
+17:13:26 | INFO: Primitives created: 1
+17:13:26 | WARNING: There are more than 4 joint vertex influences.The 4 with highest weight will be used (and normalized).
+17:13:26 | INFO: Extracting primitive: Gear_MetalGear_mesh
+17:13:26 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:26 | INFO: Primitives created: 1
+17:13:26 | INFO: Extracting primitive: Gear_NylonGear_mesh
+17:13:26 | INFO: Primitives created: 1
+17:13:26 | INFO: Extracting primitive: Gear_PatchGear_mesh
+17:13:26 | INFO: Primitives created: 1
+17:13:26 | INFO: Extracting primitive: Gear_Pouches_mesh
+17:13:26 | INFO: Primitives created: 1
+17:13:26 | INFO: Extracting primitive: Gear_Sleeves_mesh
+17:13:26 | INFO: Primitives created: 1
+17:13:26 | INFO: Extracting primitive: Gear_Vest_mesh
+17:13:26 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:26 | INFO: Primitives created: 1
+17:13:26 | INFO: Extracting primitive: base
+17:13:26 | INFO: Primitives created: 3
+17:13:26 | INFO: Extracting primitive: eyebrow001
+17:13:26 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:26 | INFO: Primitives created: 1
+17:13:26 | INFO: Extracting primitive: eyelashes01
+17:13:26 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:26 | INFO: Primitives created: 1
+17:13:26 | INFO: Extracting primitive: high-poly
+17:13:26 | INFO: Primitives created: 1
+17:13:26 | INFO: Extracting primitive: male_worksuit01
+17:13:27 | INFO: Primitives created: 1
+17:13:27 | INFO: Extracting primitive: shoes06
+17:13:27 | INFO: Primitives created: 1
+17:13:27 | INFO: Extracting primitive: short02
+17:13:27 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:13:27 | INFO: Primitives created: 1
+17:13:29 | INFO: Finished glTF 2.0 export in 3.4614944458007812 s
+
+[LODS] EXPORTED LOD2 10781 tris 0.2476 12378012 bytes
+17:13:30 | INFO: Data are loaded, start creating Blender stuff
+17:13:30 | INFO: Blender create Mesh node Gear_ClothGear_mesh
+17:13:30 | INFO: Blender create Mesh node Gear_Helmet_mesh
+17:13:30 | INFO: Blender create Mesh node Gear_LeatherGear_mesh
+17:13:30 | INFO: Blender create Mesh node Gear_MetalGear_mesh
+17:13:30 | INFO: Blender create Mesh node Gear_NylonGear_mesh
+17:13:30 | INFO: Blender create Mesh node Gear_PatchGear_mesh
+17:13:30 | INFO: Blender create Mesh node Gear_Pouches_mesh
+17:13:30 | INFO: Blender create Mesh node Gear_Sleeves_mesh
+17:13:30 | INFO: Blender create Mesh node Gear_Vest_mesh
+17:13:30 | INFO: Blender create Mesh node base
+17:13:30 | INFO: Blender create Mesh node eyebrow001
+17:13:30 | INFO: Blender create Mesh node eyelashes01
+17:13:30 | INFO: Blender create Mesh node high-poly
+17:13:30 | INFO: Blender create Mesh node male_worksuit01
+17:13:30 | INFO: Blender create Mesh node shoes06
+17:13:30 | INFO: Blender create Mesh node short02
+17:13:30 | INFO: glTF import finished in 0.53s
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\characters\\sniper\\SM_Human_Soldier.fbx'
+export finished in 1.7643 sec.
+[LODS] EXPORTED FBX 15.97 MB
+17:13:32 | INFO: Starting glTF 2.0 export
+17:13:32 | INFO: Extracting primitive: SM_Human_Soldier_Capsule_mesh
+17:13:32 | INFO: Primitives created: 1
+17:13:32 | INFO: Finished glTF 2.0 export in 0.0035223960876464844 s
+
+[LODS] EXPORTED capsule 15708 bytes 256 tris
+[CLASSES] DONE sniper LOD1 23064 LOD2 10781
+[CLASSES] ALL DONE ['medic', 'recon', 'gunner', 'sniper']
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

@@ -1,0 +1,60 @@
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+17:01:02 | INFO: Data are loaded, start creating Blender stuff
+17:01:02 | INFO: Blender create Mesh node SM_supply_truck_LOD0_Mesh
+17:01:02 | INFO: glTF import finished in 0.05s
+C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\tools\blender\render_asset_preview.py:168: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\tools\blender\render_asset_preview.py:199: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  gm.use_nodes = True
+00:06.391  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\supply_truck_threeq.png'
+RENDERED screenshots/defilade_review/supply_truck_threeq.png 443420
+17:01:06 | INFO: Data are loaded, start creating Blender stuff
+17:01:06 | INFO: Blender create Mesh node SM_ammo_truck_LOD0_Mesh
+17:01:06 | INFO: glTF import finished in 0.06s
+00:10.375  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\ammo_truck_threeq.png'
+RENDERED screenshots/defilade_review/ammo_truck_threeq.png 443509
+17:01:10 | INFO: Data are loaded, start creating Blender stuff
+17:01:10 | INFO: Blender create Mesh node SM_mbt_leopard_LOD0_Mesh
+17:01:10 | INFO: glTF import finished in 0.09s
+00:14.375  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\mbt_leopard_threeq.png'
+RENDERED screenshots/defilade_review/mbt_leopard_threeq.png 431370
+17:01:14 | INFO: Data are loaded, start creating Blender stuff
+17:01:14 | INFO: Blender create Mesh node SM_ifv_bradley_LOD0_Mesh
+17:01:14 | INFO: glTF import finished in 0.06s
+00:18.532  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\ifv_bradley_threeq.png'
+RENDERED screenshots/defilade_review/ifv_bradley_threeq.png 443408
+17:01:18 | INFO: Data are loaded, start creating Blender stuff
+17:01:18 | INFO: Blender create Mesh node SM_apc_stryker_LOD0_Mesh
+17:01:18 | INFO: glTF import finished in 0.04s
+00:22.500  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\apc_stryker_threeq.png'
+RENDERED screenshots/defilade_review/apc_stryker_threeq.png 450861
+17:01:22 | INFO: Data are loaded, start creating Blender stuff
+17:01:22 | INFO: Blender create Mesh node SM_spaag_gepard_LOD0_Mesh
+17:01:22 | INFO: glTF import finished in 0.08s
+00:26.610  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\spaag_gepard_threeq.png'
+RENDERED screenshots/defilade_review/spaag_gepard_threeq.png 447465
+17:01:26 | INFO: Data are loaded, start creating Blender stuff
+17:01:26 | INFO: Blender create Mesh node SM_laser_aa_LOD0_Mesh
+17:01:26 | INFO: glTF import finished in 0.07s
+00:30.735  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\laser_aa_threeq.png'
+RENDERED screenshots/defilade_review/laser_aa_threeq.png 446530
+17:01:30 | INFO: Data are loaded, start creating Blender stuff
+17:01:30 | INFO: Blender create Mesh node SM_attack_heli_LOD0_Mesh
+17:01:30 | INFO: glTF import finished in 0.05s
+00:34.469  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\attack_heli_threeq.png'
+RENDERED screenshots/defilade_review/attack_heli_threeq.png 401010
+17:01:34 | INFO: Data are loaded, start creating Blender stuff
+17:01:34 | INFO: Blender create Mesh node SM_utility_heli_LOD0_Mesh
+17:01:34 | INFO: glTF import finished in 0.03s
+00:38.250  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\utility_heli_threeq.png'
+RENDERED screenshots/defilade_review/utility_heli_threeq.png 397909
+17:01:38 | INFO: Data are loaded, start creating Blender stuff
+17:01:38 | INFO: Blender create Mesh node SM_excavator_LOD0_Mesh
+17:01:38 | INFO: glTF import finished in 0.06s
+00:42.266  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\excavator_threeq.png'
+RENDERED screenshots/defilade_review/excavator_threeq.png 437705
+DONE 10
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

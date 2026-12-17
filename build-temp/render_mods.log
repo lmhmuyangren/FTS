@@ -1,0 +1,25 @@
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+17:04:14 | INFO: Data are loaded, start creating Blender stuff
+17:04:14 | INFO: Blender create Mesh node SM_Vehicle_MLRS_HIMARS_LOD0_Mesh
+17:04:14 | INFO: glTF import finished in 0.09s
+C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\tools\blender\render_asset_preview.py:168: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\tools\blender\render_asset_preview.py:199: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  gm.use_nodes = True
+00:06.562  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\mlrs_himars_threeq.png'
+RENDERED screenshots/defilade_review/mlrs_himars_threeq.png 479721
+17:04:19 | INFO: Data are loaded, start creating Blender stuff
+17:04:19 | INFO: Blender create Mesh node SM_Vehicle_Howitzer_D30_LOD0_Mesh
+17:04:19 | INFO: glTF import finished in 0.05s
+00:10.187  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\howitzer_d30_threeq.png'
+RENDERED screenshots/defilade_review/howitzer_d30_threeq.png 427799
+17:04:22 | INFO: Data are loaded, start creating Blender stuff
+17:04:22 | INFO: Blender create Mesh node SM_Vehicle_SPAAG_Pantsir_LOD0_Mesh
+17:04:22 | INFO: glTF import finished in 0.18s
+00:14.406  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\spaag_pantsir_threeq.png'
+RENDERED screenshots/defilade_review/spaag_pantsir_threeq.png 463838
+DONE 3
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

@@ -1,0 +1,8 @@
+RELEASE 486310390 https://github.com/lmhmuyangren/FTS/releases/tag/v0.1.0 tag v0.1.0
+UPLOAD RTS-Shooter-Setup-0.1.0.exe (169.75 MB) ...
+  OK RTS-Shooter-Setup-0.1.0.exe 178000025 https://github.com/lmhmuyangren/FTS/releases/download/v0.1.0/RTS-Shooter-Setup-0.1.0.exe
+UPLOAD RTS-Shooter-Portable-0.1.0.exe (169.56 MB) ...
+  OK RTS-Shooter-Portable-0.1.0.exe 177794080 https://github.com/lmhmuyangren/FTS/releases/download/v0.1.0/RTS-Shooter-Portable-0.1.0.exe
+FINAL https://github.com/lmhmuyangren/FTS/releases/tag/v0.1.0 assets:
+  - RTS-Shooter-Portable-0.1.0.exe 177794080 https://github.com/lmhmuyangren/FTS/releases/download/v0.1.0/RTS-Shooter-Portable-0.1.0.exe
+  - RTS-Shooter-Setup-0.1.0.exe 178000025 https://github.com/lmhmuyangren/FTS/releases/download/v0.1.0/RTS-Shooter-Setup-0.1.0.exe

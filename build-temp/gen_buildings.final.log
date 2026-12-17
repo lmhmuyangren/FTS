@@ -1,0 +1,116 @@
+BlenderMCP addon registered
+INFO Draco is available, use library at D:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at D:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+17:44:32 | INFO: Starting glTF 2.0 export
+17:44:32 | INFO: Extracting primitive: SM_outpost_LOD0_Mesh
+17:44:33 | INFO: Primitives created: 18
+17:44:33 | INFO: Finished glTF 2.0 export in 0.6511712074279785 s
+
+17:44:33 | INFO: Starting glTF 2.0 export
+17:44:33 | INFO: Extracting primitive: SM_outpost-col_Collision
+17:44:33 | INFO: Primitives created: 1
+17:44:33 | INFO: Extracting primitive: SM_outpost_LOD0_Mesh
+17:44:34 | INFO: Primitives created: 18
+17:44:34 | INFO: Extracting primitive: SM_outpost_LOD1_Mesh
+17:44:34 | INFO: Primitives created: 18
+17:44:34 | INFO: Extracting primitive: SM_outpost_LOD2_Mesh
+17:44:34 | INFO: Primitives created: 18
+17:44:34 | INFO: Finished glTF 2.0 export in 0.5511982440948486 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\buildings\\SM_outpost.fbx'
+export finished in 0.0418 sec.
+Info: Saved copy as "SM_outpost.blend"
+ASSET {"name": "SM_outpost", "triangles": {"LOD0": 13276, "LOD1": 5967, "LOD2": 1987}, "lod_ratios": [0.449, 0.15], "dimensions_m": [11.8, 11.8, 8.66], "materials": ["M_CollisionProxy", "M_BldConcrete", "M_BldHesco", "M_BldGunmetal", "M_BldSteel", "M_TeamAccent", "M_BldHazard", "M_BldYellow", "M_BldGlass", "M_BldOlive", "M_BldSandbag", "M_BldWhite", "M_BldRedLight", "M_BldWood", "M_BldLamp", "M_BldCanvasGreen", "M_BldDark", "M_BldWoodDark", "M_BldRust"], "images": 36, "uv": {"min": [0.0042, 0.0042], "max": [0.9878, 0.9958], "coverage": 0.0979, "inside01": true, "uv_layers": 1}, "runtime_bytes": 1846376, "pipeline_bytes": 2697932, "seconds": 16.2}
+17:44:35 | INFO: Starting glTF 2.0 export
+17:44:35 | INFO: Extracting primitive: SM_field_outpost_LOD0_Mesh
+17:44:35 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:44:35 | INFO: Primitives created: 12
+17:44:35 | INFO: Finished glTF 2.0 export in 0.363788366317749 s
+
+17:44:35 | INFO: Starting glTF 2.0 export
+17:44:35 | INFO: Extracting primitive: SM_field_outpost-col_Collision
+17:44:35 | INFO: Primitives created: 1
+17:44:35 | INFO: Extracting primitive: SM_field_outpost_LOD0_Mesh
+17:44:35 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:44:35 | INFO: Primitives created: 12
+17:44:35 | INFO: Extracting primitive: SM_field_outpost_LOD1_Mesh
+17:44:35 | INFO: Primitives created: 12
+17:44:35 | INFO: Extracting primitive: SM_field_outpost_LOD2_Mesh
+17:44:35 | INFO: Primitives created: 12
+17:44:35 | INFO: Finished glTF 2.0 export in 0.3619542121887207 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\buildings\\SM_field_outpost.fbx'
+export finished in 0.0261 sec.
+Info: Saved copy as "SM_field_outpost.blend"
+ASSET {"name": "SM_field_outpost", "triangles": {"LOD0": 5316, "LOD1": 2392, "LOD2": 811}, "lod_ratios": [0.45, 0.153], "dimensions_m": [4.604, 3.5, 5.05], "materials": ["M_CollisionProxy", "M_BldWoodDark", "M_BldConcrete", "M_BldWood", "M_BldSandbag", "M_BldCamoNet", "M_BldGunmetal", "M_BldLamp", "M_BldOlive", "M_BldYellow", "M_BldRedLight", "M_BldSteel", "M_TeamAccent"], "images": 25, "uv": {"min": [0.0049, 0.0049], "max": [0.9949, 0.9951], "coverage": 0.2094, "inside01": true, "uv_layers": 1}, "runtime_bytes": 965688, "pipeline_bytes": 1309260, "seconds": 1.5}
+17:44:36 | INFO: Starting glTF 2.0 export
+17:44:36 | INFO: Extracting primitive: SM_research_LOD0_Mesh
+17:44:37 | INFO: Primitives created: 14
+17:44:37 | INFO: Finished glTF 2.0 export in 0.46830272674560547 s
+
+17:44:37 | INFO: Starting glTF 2.0 export
+17:44:37 | INFO: Extracting primitive: SM_research-col_Collision
+17:44:37 | INFO: Primitives created: 1
+17:44:37 | INFO: Extracting primitive: SM_research_LOD0_Mesh
+17:44:37 | INFO: Primitives created: 14
+17:44:37 | INFO: Extracting primitive: SM_research_LOD1_Mesh
+17:44:37 | INFO: Primitives created: 14
+17:44:37 | INFO: Extracting primitive: SM_research_LOD2_Mesh
+17:44:37 | INFO: Primitives created: 14
+17:44:37 | INFO: Finished glTF 2.0 export in 0.4311797618865967 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\buildings\\SM_research.fbx'
+export finished in 0.0305 sec.
+Info: Saved copy as "SM_research.blend"
+ASSET {"name": "SM_research", "triangles": {"LOD0": 7912, "LOD1": 3560, "LOD2": 1224}, "lod_ratios": [0.45, 0.155], "dimensions_m": [11.516, 9.19, 10.655], "materials": ["M_CollisionProxy", "M_BldConcrete", "M_BldConcreteDark", "M_BldGlass", "M_BldSteel", "M_BldGunmetal", "M_BldHazard", "M_TeamAccent", "M_BldWhite", "M_BldRedLight", "M_BldOlive", "M_BldTan", "M_BldSandbag", "M_BldWood", "M_BldYellow"], "images": 30, "uv": {"min": [0.0043, 0.0043], "max": [0.9957, 0.9956], "coverage": 0.3243, "inside01": true, "uv_layers": 1}, "runtime_bytes": 1125416, "pipeline_bytes": 1593500, "seconds": 1.8}
+17:44:39 | INFO: Starting glTF 2.0 export
+17:44:39 | INFO: Extracting primitive: SM_helipad_LOD0_Mesh
+17:44:40 | INFO: Primitives created: 18
+17:44:40 | INFO: Finished glTF 2.0 export in 0.5113637447357178 s
+
+17:44:40 | INFO: Starting glTF 2.0 export
+17:44:40 | INFO: Extracting primitive: SM_helipad-col_Collision
+17:44:40 | INFO: Primitives created: 1
+17:44:40 | INFO: Extracting primitive: SM_helipad_LOD0_Mesh
+17:44:40 | INFO: Primitives created: 18
+17:44:40 | INFO: Extracting primitive: SM_helipad_LOD1_Mesh
+17:44:40 | INFO: Primitives created: 18
+17:44:40 | INFO: Extracting primitive: SM_helipad_LOD2_Mesh
+17:44:40 | INFO: Primitives created: 18
+17:44:40 | INFO: Finished glTF 2.0 export in 0.4772922992706299 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\buildings\\SM_helipad.fbx'
+export finished in 0.0310 sec.
+Info: Saved copy as "SM_helipad.blend"
+ASSET {"name": "SM_helipad", "triangles": {"LOD0": 6804, "LOD1": 3060, "LOD2": 1086}, "lod_ratios": [0.45, 0.16], "dimensions_m": [9.388, 9.685, 4.9], "materials": ["M_CollisionProxy", "M_BldConcrete", "M_BldConcreteDark", "M_BldYellow", "M_BldWhite", "M_BldGunmetal", "M_BldGreenLight", "M_BldLamp", "M_BldHazard", "M_BldSteel", "M_BldGlass", "M_BldOlive", "M_TeamAccent", "M_BldRedLight", "M_BldSandbag", "M_BldFlagOrange", "M_BldTan", "M_BldDark", "M_BldWood"], "images": 30, "uv": {"min": [0.0039, 0.0039], "max": [0.9961, 0.9889], "coverage": 0.474, "inside01": true, "uv_layers": 1}, "runtime_bytes": 998372, "pipeline_bytes": 1408308, "seconds": 2.9}
+17:44:41 | INFO: Starting glTF 2.0 export
+17:44:41 | INFO: Extracting primitive: SM_medical_tent_LOD0_Mesh
+17:44:42 | INFO: Primitives created: 12
+17:44:42 | INFO: Finished glTF 2.0 export in 0.4602928161621094 s
+
+17:44:42 | INFO: Starting glTF 2.0 export
+17:44:42 | INFO: Extracting primitive: SM_medical_tent-col_Collision
+17:44:42 | INFO: Primitives created: 1
+17:44:42 | INFO: Extracting primitive: SM_medical_tent_LOD0_Mesh
+17:44:42 | INFO: Primitives created: 12
+17:44:42 | INFO: Extracting primitive: SM_medical_tent_LOD1_Mesh
+17:44:42 | INFO: Primitives created: 12
+17:44:42 | INFO: Extracting primitive: SM_medical_tent_LOD2_Mesh
+17:44:42 | INFO: Primitives created: 12
+17:44:42 | INFO: Finished glTF 2.0 export in 0.4039437770843506 s
+
+
+FBX export starting... 'C:\\Users\\lmh12\\Desktop\\DeepSeek Harness\\dsh\\rts-game\\asset-pipeline\\models\\buildings\\SM_medical_tent.fbx'
+export finished in 0.0244 sec.
+Info: Saved copy as "SM_medical_tent.blend"
+ASSET {"name": "SM_medical_tent", "triangles": {"LOD0": 2788, "LOD1": 1249, "LOD2": 409}, "lod_ratios": [0.448, 0.147], "dimensions_m": [8.743, 6.349, 3.922], "materials": ["M_CollisionProxy", "M_BldCanvasWhite", "M_BldSandbag", "M_BldWoodDark", "M_BldRust", "M_BldWhite", "M_BldRed", "M_BldDark", "M_BldCanvasGreen", "M_BldSteel", "M_BldGunmetal", "M_BldWood", "M_BldLamp"], "images": 30, "uv": {"min": [0.0038, 0.0038], "max": [0.9962, 0.9945], "coverage": 0.4616, "inside01": true, "uv_layers": 1}, "runtime_bytes": 789992, "pipeline_bytes": 992844, "seconds": 2.2}
+METRICS asset-pipeline\defilade_buildings_metrics.json assets=5 tris=36096
+DONE buildings: ['SM_outpost', 'SM_field_outpost', 'SM_research', 'SM_helipad', 'SM_medical_tent']
+BlenderMCP addon unregistered
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

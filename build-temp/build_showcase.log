@@ -1,0 +1,508 @@
+BlenderMCP addon registered
+17:45:39 | INFO: Data are loaded, start creating Blender stuff
+17:45:39 | INFO: Blender create Mesh node Gear_ClothGear_mesh
+17:45:39 | INFO: Blender create Mesh node Gear_Helmet_mesh
+17:45:39 | INFO: Blender create Mesh node Gear_LeatherGear_mesh
+17:45:39 | INFO: Blender create Mesh node Gear_MetalGear_mesh
+17:45:39 | INFO: Blender create Mesh node Gear_NylonGear_mesh
+17:45:39 | INFO: Blender create Mesh node Gear_PatchGear_mesh
+17:45:39 | INFO: Blender create Mesh node Gear_Pouches_mesh
+17:45:39 | INFO: Blender create Mesh node Gear_Sleeves_mesh
+17:45:39 | INFO: Blender create Mesh node Gear_Vest_mesh
+17:45:39 | INFO: Blender create Mesh node base
+17:45:39 | INFO: Blender create Mesh node eyebrow001
+17:45:39 | INFO: Blender create Mesh node eyelashes01
+17:45:39 | INFO: Blender create Mesh node high-poly
+17:45:39 | INFO: Blender create Mesh node male_worksuit01
+17:45:39 | INFO: Blender create Mesh node shoes06
+17:45:39 | INFO: Blender create Mesh node short02
+17:45:40 | INFO: glTF import finished in 0.49s
+IMPORTED chars Worker 0.64 x 0.62 x 1.67 m
+17:45:40 | INFO: Data are loaded, start creating Blender stuff
+17:45:40 | INFO: Blender create Mesh node Gear_ClothGear_mesh
+17:45:40 | INFO: Blender create Mesh node Gear_Helmet_mesh
+17:45:40 | INFO: Blender create Mesh node Gear_LeatherGear_mesh
+17:45:40 | INFO: Blender create Mesh node Gear_MetalGear_mesh
+17:45:40 | INFO: Blender create Mesh node Gear_NylonGear_mesh
+17:45:40 | INFO: Blender create Mesh node Gear_PatchGear_mesh
+17:45:40 | INFO: Blender create Mesh node Gear_Pouches_mesh
+17:45:40 | INFO: Blender create Mesh node Gear_Sleeves_mesh
+17:45:40 | INFO: Blender create Mesh node Gear_Vest_mesh
+17:45:40 | INFO: Blender create Mesh node base
+17:45:40 | INFO: Blender create Mesh node eyebrow001
+17:45:40 | INFO: Blender create Mesh node eyelashes01
+17:45:40 | INFO: Blender create Mesh node high-poly
+17:45:40 | INFO: Blender create Mesh node male_worksuit01
+17:45:40 | INFO: Blender create Mesh node shoes06
+17:45:40 | INFO: Blender create Mesh node short02
+17:45:40 | INFO: glTF import finished in 0.53s
+IMPORTED chars Soldier 0.64 x 0.62 x 1.67 m
+17:45:40 | INFO: Data are loaded, start creating Blender stuff
+17:45:40 | INFO: Blender create Mesh node Gear_ClothGear_mesh
+17:45:40 | INFO: Blender create Mesh node Gear_Helmet_mesh
+17:45:40 | INFO: Blender create Mesh node Gear_LeatherGear_mesh
+17:45:40 | INFO: Blender create Mesh node Gear_MetalGear_mesh
+17:45:40 | INFO: Blender create Mesh node Gear_NylonGear_mesh
+17:45:40 | INFO: Blender create Mesh node Gear_PatchGear_mesh
+17:45:40 | INFO: Blender create Mesh node Gear_Pouches_mesh
+17:45:40 | INFO: Blender create Mesh node Gear_Sleeves_mesh
+17:45:40 | INFO: Blender create Mesh node Gear_Vest_mesh
+17:45:40 | INFO: Blender create Mesh node base
+17:45:40 | INFO: Blender create Mesh node eyebrow001
+17:45:40 | INFO: Blender create Mesh node eyelashes01
+17:45:40 | INFO: Blender create Mesh node high-poly
+17:45:40 | INFO: Blender create Mesh node male_worksuit01
+17:45:41 | INFO: Blender create Mesh node shoes06
+17:45:41 | INFO: Blender create Mesh node short02
+17:45:41 | INFO: glTF import finished in 0.54s
+IMPORTED chars Hero 0.64 x 0.62 x 1.67 m
+17:45:41 | INFO: Data are loaded, start creating Blender stuff
+17:45:41 | INFO: Blender create Mesh node Mesh
+17:45:41 | INFO: glTF import finished in 0.02s
+IMPORTED prop Barrel_01 0.56 x 0.56 x 0.88 m
+17:45:41 | INFO: Data are loaded, start creating Blender stuff
+17:45:41 | INFO: Blender create Mesh node Plane.005
+17:45:41 | INFO: Blender create Mesh node Cube.004
+17:45:41 | INFO: Blender create Mesh node Plane.004
+17:45:41 | INFO: Blender create Mesh node Plane.003
+17:45:41 | INFO: Blender create Mesh node Cube.001
+17:45:41 | INFO: glTF import finished in 0.02s
+IMPORTED prop ammo_box 0.09 x 0.26 x 0.18 m
+17:45:41 | INFO: Data are loaded, start creating Blender stuff
+17:45:41 | INFO: Blender create Mesh node rock_PROXY_5m.002
+17:45:41 | INFO: glTF import finished in 0.13s
+IMPORTED prop boulder_01 1.28 x 1.84 x 1.01 m
+17:45:41 | INFO: Data are loaded, start creating Blender stuff
+17:45:41 | INFO: Blender create Mesh node RetopoFlow.006
+17:45:41 | INFO: glTF import finished in 0.03s
+IMPORTED prop concrete_road_barrier 1.55 x 0.64 x 0.83 m
+17:45:41 | INFO: Data are loaded, start creating Blender stuff
+17:45:41 | INFO: Blender create Mesh node Concrete_Road_Barrier_02_LOD00
+17:45:41 | INFO: glTF import finished in 0.03s
+IMPORTED prop concrete_road_barrier_02 1.57 x 0.44 x 1.11 m
+17:45:41 | INFO: Data are loaded, start creating Blender stuff
+17:45:41 | INFO: Blender create Mesh node Cylinder.007
+17:45:41 | INFO: Blender create Mesh node Circle.005
+17:45:41 | INFO: Blender create Mesh node Plane.002
+17:45:41 | INFO: Blender create Mesh node Plane
+17:45:41 | INFO: Blender create Mesh node Plane.001
+17:45:41 | INFO: glTF import finished in 0.02s
+IMPORTED prop medical_box 0.53 x 0.35 x 0.10 m
+17:45:41 | INFO: Data are loaded, start creating Blender stuff
+17:45:41 | INFO: Blender create Mesh node Plane.038
+17:45:41 | INFO: Blender create Mesh node Circle.002
+17:45:41 | INFO: Blender create Mesh node Plane.044
+17:45:41 | INFO: Blender create Mesh node Plane.031
+17:45:41 | INFO: Blender create Mesh node Plane.001
+17:45:41 | INFO: glTF import finished in 0.04s
+IMPORTED prop metal_jerrycan_green 0.36 x 0.17 x 0.50 m
+17:45:41 | INFO: Data are loaded, start creating Blender stuff
+17:45:41 | INFO: Blender create Mesh node Mesh.002
+17:45:41 | INFO: Blender create Mesh node NurbsPath.001
+17:45:41 | INFO: Blender create Mesh node Cube.001
+17:45:41 | INFO: Blender create Mesh node Cloth_MFlat.001
+17:45:41 | INFO: Blender create Mesh node Mesh.001
+17:45:41 | INFO: Blender create Mesh node Mesh.005
+17:45:41 | INFO: Blender create Mesh node NurbsPath
+17:45:41 | INFO: Blender create Mesh node Cube.006
+17:45:41 | INFO: Blender create Mesh node Cloth_MFlat.002
+17:45:41 | INFO: Blender create Mesh node Mesh.015
+17:45:41 | INFO: glTF import finished in 0.06s
+IMPORTED prop old_military_crate 1.82 x 0.98 x 0.30 m
+17:45:42 | INFO: Data are loaded, start creating Blender stuff
+17:45:42 | INFO: Blender create Mesh node Cube.023
+17:45:42 | INFO: Blender create Mesh node Cylinder.061
+17:45:42 | INFO: Blender create Mesh node Cube.050
+17:45:42 | INFO: Blender create Mesh node Cube.057
+17:45:42 | INFO: glTF import finished in 0.06s
+IMPORTED prop portable_generator 0.82 x 0.56 x 0.58 m
+17:45:42 | INFO: Data are loaded, start creating Blender stuff
+17:45:42 | INFO: Blender create Mesh node realCap_Model_3
+17:45:42 | INFO: glTF import finished in 0.04s
+IMPORTED prop rock_07 0.17 x 0.32 x 0.14 m
+17:45:42 | INFO: Data are loaded, start creating Blender stuff
+17:45:42 | INFO: Blender create Mesh node realCap_Model_1
+17:45:42 | INFO: glTF import finished in 0.03s
+IMPORTED prop rock_09 0.07 x 0.14 x 0.03 m
+17:45:42 | INFO: Data are loaded, start creating Blender stuff
+17:45:42 | INFO: Blender create Mesh node Cube.026
+17:45:42 | INFO: Blender create Mesh node Cube.029
+17:45:42 | INFO: Blender create Mesh node Cube.001
+17:45:42 | INFO: glTF import finished in 0.05s
+IMPORTED prop wooden_military_crate 1.24 x 0.52 x 0.46 m
+17:45:42 | INFO: Data are loaded, start creating Blender stuff
+17:45:42 | INFO: Blender create Mesh node Prop_AmmoBox_mesh
+17:45:42 | INFO: glTF import finished in 0.02s
+IMPORTED legacy AmmoBox 0.61 x 0.43 x 0.40 m
+17:45:42 | INFO: Data are loaded, start creating Blender stuff
+17:45:42 | INFO: Blender create Mesh node Prop_Sandbag_0_0_mesh
+17:45:42 | INFO: glTF import finished in 0.01s
+IMPORTED legacy Sandbag_0_0 0.61 x 0.35 x 0.20 m
+17:45:42 | INFO: Data are loaded, start creating Blender stuff
+17:45:42 | INFO: Blender create Mesh node Prop_Sandbag_0_1_mesh
+17:45:42 | INFO: glTF import finished in 0.01s
+IMPORTED legacy Sandbag_0_1 1.21 x 0.37 x 0.20 m
+17:45:42 | INFO: Data are loaded, start creating Blender stuff
+17:45:42 | INFO: Blender create Mesh node Prop_Sandbag_1_0_mesh
+17:45:42 | INFO: glTF import finished in 0.02s
+IMPORTED legacy Sandbag_1_0 1.21 x 0.37 x 0.39 m
+17:45:42 | INFO: Data are loaded, start creating Blender stuff
+17:45:42 | INFO: Blender create Mesh node Prop_TankTrap_mesh
+17:45:42 | INFO: glTF import finished in 0.02s
+IMPORTED legacy TankTrap 1.70 x 1.70 x 1.29 m
+17:45:42 | INFO: Data are loaded, start creating Blender stuff
+17:45:42 | INFO: Blender create Mesh node Prop_WoodCrate_mesh
+17:45:42 | INFO: glTF import finished in 0.03s
+IMPORTED legacy WoodCrate 0.87 x 0.64 x 0.65 m
+17:45:42 | INFO: Data are loaded, start creating Blender stuff
+17:45:42 | INFO: Blender create Mesh node SM_SupplyCrate_Collision
+17:45:42 | INFO: Blender create Mesh node SM_SupplyCrate_LOD0_Mesh
+17:45:42 | INFO: Blender create Mesh node SM_SupplyCrate_LOD1_Mesh
+17:45:42 | INFO: Blender create Mesh node SM_SupplyCrate_LOD2_Mesh
+17:45:42 | INFO: glTF import finished in 0.05s
+IMPORTED crate SM_SupplyCrate 1.25 x 0.79 x 0.77 m
+17:45:42 | INFO: Data are loaded, start creating Blender stuff
+17:45:42 | INFO: Blender create Mesh node Cylinder
+17:45:42 | INFO: glTF import finished in 0.02s
+IMPORTED weap Rifle 5.56 0.72 x 0.06 x 0.27 m
+17:45:42 | INFO: Data are loaded, start creating Blender stuff
+17:45:42 | INFO: Blender create Mesh node Cylinder.003
+17:45:42 | INFO: glTF import finished in 0.02s
+IMPORTED weap Sniper 1.01 x 0.08 x 0.25 m
+17:45:42 | INFO: Data are loaded, start creating Blender stuff
+17:45:42 | INFO: Blender create Mesh node Cube.018
+17:45:42 | INFO: glTF import finished in 0.02s
+IMPORTED weap Pistol 0.22 x 0.03 x 0.19 m
+17:45:42 | INFO: Data are loaded, start creating Blender stuff
+17:45:42 | INFO: Blender create Mesh node Icosphere
+17:45:42 | INFO: glTF import finished in 0.01s
+IMPORTED fx Fireball 2.00 x 2.00 x 1.70 m
+17:45:42 | INFO: Data are loaded, start creating Blender stuff
+17:45:42 | INFO: Blender create Mesh node Icosphere.002
+17:45:42 | INFO: glTF import finished in 0.01s
+IMPORTED fx Smoke 1.39 x 1.32 x 1.10 m
+17:45:42 | INFO: Data are loaded, start creating Blender stuff
+17:45:42 | INFO: Blender create Mesh node Icosphere.007
+17:45:42 | INFO: glTF import finished in 0.01s
+IMPORTED fx Dust 1.37 x 1.59 x 0.32 m
+17:45:42 | INFO: Data are loaded, start creating Blender stuff
+17:45:42 | INFO: Blender create Mesh node Plane
+17:45:42 | INFO: glTF import finished in 0.01s
+IMPORTED fx MuzzleFlash 0.23 x 0.23 x 0.11 m
+17:45:42 | INFO: Data are loaded, start creating Blender stuff
+17:45:42 | INFO: Blender create Mesh node Cylinder.001
+17:45:42 | INFO: glTF import finished in 0.01s
+IMPORTED fx Tracer 0.02 x 0.02 x 0.50 m
+17:45:42 | INFO: Data are loaded, start creating Blender stuff
+17:45:42 | INFO: Blender create Mesh node Cylinder
+17:45:42 | INFO: glTF import finished in 0.01s
+IMPORTED fx Casing 0.01 x 0.01 x 0.06 m
+17:45:42 | INFO: Data are loaded, start creating Blender stuff
+17:45:42 | INFO: Blender create Mesh node Object_3
+17:45:42 | INFO: Blender create Mesh node Object_0
+17:45:42 | INFO: Blender create Mesh node Object_4
+17:45:42 | INFO: Blender create Mesh node Object_2
+17:45:42 | INFO: Blender create Mesh node Object_1
+17:45:42 | INFO: glTF import finished in 0.12s
+IMPORTED veh T-64 MBT 3.29 x 9.20 x 2.40 m
+17:45:42 | INFO: Data are loaded, start creating Blender stuff
+17:45:42 | INFO: Blender create Mesh node Object_0
+17:45:43 | INFO: Blender create Mesh node Object_1
+17:45:43 | INFO: Blender create Mesh node Object_2
+17:45:43 | INFO: Blender create Mesh node Object_3
+17:45:43 | INFO: Blender create Mesh node Object_4
+17:45:43 | INFO: Blender create Mesh node Object_5
+17:45:43 | INFO: Blender create Mesh node Object_6
+17:45:43 | INFO: Blender create Mesh node Object_7
+17:45:43 | INFO: Blender create Mesh node Object_8
+17:45:43 | INFO: Blender create Mesh node Object_9
+17:45:43 | INFO: Blender create Mesh node Object_10
+17:45:43 | INFO: Blender create Mesh node Object_11
+17:45:43 | INFO: Blender create Mesh node Object_12
+17:45:43 | INFO: Blender create Mesh node Object_13
+17:45:43 | INFO: Blender create Mesh node Object_14
+17:45:43 | INFO: Blender create Mesh node Object_15
+17:45:43 | INFO: Blender create Mesh node Object_16
+17:45:43 | INFO: Blender create Mesh node Object_17
+17:45:43 | INFO: Blender create Mesh node Object_18
+17:45:43 | INFO: Blender create Mesh node Object_19
+17:45:43 | INFO: Blender create Mesh node Object_20
+17:45:43 | INFO: Blender create Mesh node Object_21
+17:45:43 | INFO: Blender create Mesh node Object_22
+17:45:43 | INFO: Blender create Mesh node Object_23
+17:45:43 | INFO: Blender create Mesh node Object_24
+17:45:43 | INFO: Blender create Mesh node Object_25
+17:45:43 | INFO: Blender create Mesh node Object_26
+17:45:43 | INFO: Blender create Mesh node Object_27
+17:45:43 | INFO: Blender create Mesh node Object_28
+17:45:43 | INFO: Blender create Mesh node Object_29
+17:45:43 | INFO: Blender create Mesh node Object_30
+17:45:43 | INFO: Blender create Mesh node Object_31
+17:45:43 | INFO: glTF import finished in 0.22s
+IMPORTED veh BMPT Terminator 6.88 x 3.75 x 4.47 m
+17:45:43 | INFO: Data are loaded, start creating Blender stuff
+17:45:43 | INFO: Blender create Mesh node Cube
+17:45:43 | INFO: Blender create Mesh node Cube.005
+17:45:43 | INFO: Blender create Mesh node Cube.007
+17:45:43 | INFO: Blender create Mesh node Cube.013
+17:45:43 | INFO: Blender create Mesh node Sphere.001
+17:45:43 | INFO: Blender create Mesh node Cube.058
+17:45:43 | INFO: Blender create Mesh node Cube.087
+17:45:43 | INFO: glTF import finished in 0.09s
+IMPORTED bld HQ 12.32 x 11.85 x 9.49 m
+17:45:43 | INFO: Data are loaded, start creating Blender stuff
+17:45:43 | INFO: Blender create Mesh node Cube.121
+17:45:43 | INFO: Blender create Mesh node Cube.123
+17:45:43 | INFO: Blender create Mesh node Cube.127
+17:45:43 | INFO: Blender create Mesh node Cube.128
+17:45:43 | INFO: Blender create Mesh node Sphere.004
+17:45:43 | INFO: Blender create Mesh node Cylinder.034
+17:45:43 | INFO: Blender create Mesh node Torus.012
+17:45:43 | INFO: glTF import finished in 0.08s
+IMPORTED bld Barracks 7.43 x 11.86 x 6.38 m
+17:45:43 | INFO: Data are loaded, start creating Blender stuff
+17:45:43 | INFO: Blender create Mesh node Cube.197
+17:45:43 | INFO: Blender create Mesh node Cylinder.038
+17:45:43 | INFO: Blender create Mesh node Cube.224
+17:45:43 | INFO: Blender create Mesh node Cube.231
+17:45:43 | INFO: Blender create Mesh node Cube.273
+17:45:43 | INFO: Blender create Mesh node Cube.276
+17:45:43 | INFO: Blender create Mesh node Cube.316
+17:45:43 | INFO: glTF import finished in 0.08s
+IMPORTED bld War Factory 12.05 x 14.16 x 7.10 m
+17:45:43 | INFO: Data are loaded, start creating Blender stuff
+17:45:43 | INFO: Blender create Mesh node Gear_ClothGear_mesh
+17:45:43 | INFO: Blender create Mesh node Gear_Helmet_mesh
+17:45:43 | INFO: Blender create Mesh node Gear_LeatherGear_mesh
+17:45:43 | INFO: Blender create Mesh node Gear_MetalGear_mesh
+17:45:43 | INFO: Blender create Mesh node Gear_NylonGear_mesh
+17:45:43 | INFO: Blender create Mesh node Gear_PatchGear_mesh
+17:45:43 | INFO: Blender create Mesh node Gear_Pouches_mesh
+17:45:43 | INFO: Blender create Mesh node Gear_Sleeves_mesh
+17:45:43 | INFO: Blender create Mesh node Gear_Vest_mesh
+17:45:43 | INFO: Blender create Mesh node base
+17:45:43 | INFO: Blender create Mesh node eyebrow001
+17:45:43 | INFO: Blender create Mesh node eyelashes01
+17:45:43 | INFO: Blender create Mesh node high-poly
+17:45:44 | INFO: Blender create Mesh node male_worksuit01
+17:45:44 | INFO: Blender create Mesh node shoes06
+17:45:44 | INFO: Blender create Mesh node short02
+17:45:44 | INFO: glTF import finished in 0.61s
+IMPORTED cls Medic 0.64 x 0.62 x 1.67 m
+17:45:44 | INFO: Data are loaded, start creating Blender stuff
+17:45:44 | INFO: Blender create Mesh node Gear_ClothGear_mesh
+17:45:44 | INFO: Blender create Mesh node Gear_Helmet_mesh
+17:45:44 | INFO: Blender create Mesh node Gear_LeatherGear_mesh
+17:45:44 | INFO: Blender create Mesh node Gear_MetalGear_mesh
+17:45:44 | INFO: Blender create Mesh node Gear_NylonGear_mesh
+17:45:44 | INFO: Blender create Mesh node Gear_PatchGear_mesh
+17:45:44 | INFO: Blender create Mesh node Gear_Pouches_mesh
+17:45:44 | INFO: Blender create Mesh node Gear_Sleeves_mesh
+17:45:44 | INFO: Blender create Mesh node Gear_Vest_mesh
+17:45:44 | INFO: Blender create Mesh node base
+17:45:44 | INFO: Blender create Mesh node eyebrow001
+17:45:44 | INFO: Blender create Mesh node eyelashes01
+17:45:44 | INFO: Blender create Mesh node high-poly
+17:45:44 | INFO: Blender create Mesh node male_worksuit01
+17:45:44 | INFO: Blender create Mesh node shoes06
+17:45:44 | INFO: Blender create Mesh node short02
+17:45:45 | INFO: glTF import finished in 0.60s
+IMPORTED cls Recon 0.64 x 0.62 x 1.67 m
+17:45:45 | INFO: Data are loaded, start creating Blender stuff
+17:45:45 | INFO: Blender create Mesh node Gear_ClothGear_mesh
+17:45:45 | INFO: Blender create Mesh node Gear_Helmet_mesh
+17:45:45 | INFO: Blender create Mesh node Gear_LeatherGear_mesh
+17:45:45 | INFO: Blender create Mesh node Gear_MetalGear_mesh
+17:45:45 | INFO: Blender create Mesh node Gear_NylonGear_mesh
+17:45:45 | INFO: Blender create Mesh node Gear_PatchGear_mesh
+17:45:45 | INFO: Blender create Mesh node Gear_Pouches_mesh
+17:45:45 | INFO: Blender create Mesh node Gear_Sleeves_mesh
+17:45:45 | INFO: Blender create Mesh node Gear_Vest_mesh
+17:45:45 | INFO: Blender create Mesh node base
+17:45:45 | INFO: Blender create Mesh node eyebrow001
+17:45:45 | INFO: Blender create Mesh node eyelashes01
+17:45:45 | INFO: Blender create Mesh node high-poly
+17:45:45 | INFO: Blender create Mesh node male_worksuit01
+17:45:45 | INFO: Blender create Mesh node shoes06
+17:45:45 | INFO: Blender create Mesh node short02
+17:45:45 | INFO: glTF import finished in 0.63s
+IMPORTED cls Gunner 0.64 x 0.62 x 1.67 m
+17:45:46 | INFO: Data are loaded, start creating Blender stuff
+17:45:46 | INFO: Blender create Mesh node Gear_ClothGear_mesh
+17:45:46 | INFO: Blender create Mesh node Gear_Helmet_mesh
+17:45:46 | INFO: Blender create Mesh node Gear_LeatherGear_mesh
+17:45:46 | INFO: Blender create Mesh node Gear_MetalGear_mesh
+17:45:46 | INFO: Blender create Mesh node Gear_NylonGear_mesh
+17:45:46 | INFO: Blender create Mesh node Gear_PatchGear_mesh
+17:45:46 | INFO: Blender create Mesh node Gear_Pouches_mesh
+17:45:46 | INFO: Blender create Mesh node Gear_Sleeves_mesh
+17:45:46 | INFO: Blender create Mesh node Gear_Vest_mesh
+17:45:46 | INFO: Blender create Mesh node base
+17:45:46 | INFO: Blender create Mesh node eyebrow001
+17:45:46 | INFO: Blender create Mesh node eyelashes01
+17:45:46 | INFO: Blender create Mesh node high-poly
+17:45:46 | INFO: Blender create Mesh node male_worksuit01
+17:45:46 | INFO: Blender create Mesh node shoes06
+17:45:46 | INFO: Blender create Mesh node short02
+17:45:46 | INFO: glTF import finished in 0.63s
+IMPORTED cls Sniper 0.64 x 0.62 x 1.67 m
+17:45:46 | INFO: Data are loaded, start creating Blender stuff
+17:45:46 | INFO: Blender create Mesh node SM_Weapon_MG_LOD0_Mesh
+17:45:46 | INFO: glTF import finished in 0.05s
+IMPORTED wsp MG 7.62 0.61 x 1.77 x 0.43 m
+17:45:46 | INFO: Data are loaded, start creating Blender stuff
+17:45:46 | INFO: Blender create Mesh node SM_Weapon_ATGM_LOD0_Mesh
+17:45:46 | INFO: glTF import finished in 0.05s
+IMPORTED wsp ATGM Launcher 0.21 x 1.54 x 0.64 m
+17:45:46 | INFO: Data are loaded, start creating Blender stuff
+17:45:46 | INFO: Blender create Mesh node SM_Weapon_Mortar_LOD0_Mesh
+17:45:47 | INFO: glTF import finished in 0.06s
+IMPORTED wsp Mortar 81mm 1.21 x 0.90 x 1.44 m
+17:45:47 | INFO: Data are loaded, start creating Blender stuff
+17:45:47 | INFO: Blender create Mesh node SM_Weapon_RPG_LOD0_Mesh
+17:45:47 | INFO: glTF import finished in 0.05s
+IMPORTED wsp RPG 0.14 x 1.78 x 0.27 m
+17:45:47 | INFO: Data are loaded, start creating Blender stuff
+17:45:47 | INFO: Blender create Mesh node SM_Weapon_Grenade_LOD0_Mesh
+17:45:47 | INFO: glTF import finished in 0.04s
+IMPORTED wsp Grenade 0.09 x 0.11 x 0.16 m
+17:45:47 | INFO: Data are loaded, start creating Blender stuff
+17:45:47 | INFO: Blender create Mesh node SM_Fx_AirstrikeBeacon_LOD0_Mesh
+17:45:47 | INFO: glTF import finished in 0.05s
+IMPORTED fxs Airstrike Beacon 1.54 x 1.48 x 2.37 m
+17:45:47 | INFO: Data are loaded, start creating Blender stuff
+17:45:47 | INFO: Blender create Mesh node SM_Fx_SmokeScreen_LOD0_Mesh
+17:45:47 | INFO: glTF import finished in 0.04s
+IMPORTED fxs Smoke Screen 4.79 x 1.84 x 2.40 m
+17:45:47 | INFO: Data are loaded, start creating Blender stuff
+17:45:47 | INFO: Blender create Mesh node SM_Fx_ShockwaveRing_LOD0_Mesh
+17:45:47 | INFO: glTF import finished in 0.04s
+IMPORTED fxs Shockwave Ring 3.40 x 3.40 x 1.29 m
+17:45:47 | INFO: Data are loaded, start creating Blender stuff
+17:45:47 | INFO: Blender create Mesh node SM_Fx_ExplosionHD_LOD0_Mesh
+17:45:47 | INFO: glTF import finished in 0.04s
+IMPORTED fxs Explosion HD 3.62 x 3.74 x 3.17 m
+17:45:47 | INFO: Data are loaded, start creating Blender stuff
+17:45:47 | INFO: Blender create Mesh node SM_Vehicle_MLRS_HIMARS_LOD0_Mesh
+17:45:47 | INFO: glTF import finished in 0.12s
+IMPORTED veh M142 HIMARS MLRS 2.57 x 7.00 x 2.48 m
+17:45:47 | INFO: Data are loaded, start creating Blender stuff
+17:45:47 | INFO: Blender create Mesh node SM_Vehicle_Howitzer_D30_LOD0_Mesh
+17:45:47 | INFO: glTF import finished in 0.08s
+IMPORTED veh D-30 Howitzer 4.88 x 5.40 x 1.60 m
+17:45:47 | INFO: Data are loaded, start creating Blender stuff
+17:45:47 | INFO: Blender create Mesh node SM_Vehicle_SPAAG_Pantsir_LOD0_Mesh
+17:45:48 | INFO: glTF import finished in 0.19s
+IMPORTED veh Pantsir-S1 SPAAGM 2.43 x 8.00 x 4.20 m
+17:45:48 | INFO: Data are loaded, start creating Blender stuff
+17:45:48 | INFO: Blender create Mesh node SM_supply_truck_LOD0_Mesh
+17:45:48 | INFO: glTF import finished in 0.09s
+IMPORTED vehp Supply Truck 2.95 x 7.32 x 4.09 m
+17:45:48 | INFO: Data are loaded, start creating Blender stuff
+17:45:48 | INFO: Blender create Mesh node SM_ammo_truck_LOD0_Mesh
+17:45:48 | INFO: glTF import finished in 0.10s
+IMPORTED vehp Ammo Truck 2.95 x 8.17 x 3.99 m
+17:45:48 | INFO: Data are loaded, start creating Blender stuff
+17:45:48 | INFO: Blender create Mesh node SM_mbt_leopard_LOD0_Mesh
+17:45:48 | INFO: glTF import finished in 0.11s
+IMPORTED vehp MBT 3.81 x 10.11 x 4.25 m
+17:45:48 | INFO: Data are loaded, start creating Blender stuff
+17:45:48 | INFO: Blender create Mesh node SM_ifv_bradley_LOD0_Mesh
+17:45:48 | INFO: glTF import finished in 0.09s
+IMPORTED vehp IFV 3.47 x 6.68 x 4.10 m
+17:45:48 | INFO: Data are loaded, start creating Blender stuff
+17:45:48 | INFO: Blender create Mesh node SM_apc_stryker_LOD0_Mesh
+17:45:48 | INFO: glTF import finished in 0.08s
+IMPORTED vehp APC 8x8 3.06 x 7.17 x 3.89 m
+17:45:48 | INFO: Data are loaded, start creating Blender stuff
+17:45:48 | INFO: Blender create Mesh node SM_spaag_gepard_LOD0_Mesh
+17:45:49 | INFO: glTF import finished in 0.11s
+IMPORTED vehp SPAAG 3.68 x 7.29 x 3.90 m
+17:45:49 | INFO: Data are loaded, start creating Blender stuff
+17:45:49 | INFO: Blender create Mesh node SM_laser_aa_LOD0_Mesh
+17:45:49 | INFO: glTF import finished in 0.11s
+IMPORTED vehp Laser AA 3.00 x 7.57 x 3.59 m
+17:45:49 | INFO: Data are loaded, start creating Blender stuff
+17:45:49 | INFO: Blender create Mesh node SM_attack_heli_LOD0_Mesh
+17:45:49 | INFO: glTF import finished in 0.09s
+IMPORTED veph Attack Heli 13.65 x 16.64 x 4.89 m
+17:45:49 | INFO: Data are loaded, start creating Blender stuff
+17:45:49 | INFO: Blender create Mesh node SM_utility_heli_LOD0_Mesh
+17:45:49 | INFO: glTF import finished in 0.07s
+IMPORTED veph Utility Heli 13.90 x 15.36 x 4.92 m
+17:45:49 | INFO: Data are loaded, start creating Blender stuff
+17:45:49 | INFO: Blender create Mesh node SM_excavator_LOD0_Mesh
+17:45:49 | INFO: glTF import finished in 0.10s
+IMPORTED veph Excavator 2.60 x 8.14 x 4.05 m
+17:45:49 | INFO: Data are loaded, start creating Blender stuff
+17:45:49 | INFO: Blender create Mesh node SM_outpost_LOD0_Mesh
+17:45:49 | INFO: glTF import finished in 0.13s
+IMPORTED bldd Outpost 11.80 x 11.80 x 8.66 m
+17:45:49 | INFO: Data are loaded, start creating Blender stuff
+17:45:49 | INFO: Blender create Mesh node SM_field_outpost_LOD0_Mesh
+17:45:50 | INFO: glTF import finished in 0.08s
+IMPORTED bldd Field Outpost 4.60 x 3.50 x 5.05 m
+17:45:50 | INFO: Data are loaded, start creating Blender stuff
+17:45:50 | INFO: Blender create Mesh node SM_research_LOD0_Mesh
+17:45:50 | INFO: glTF import finished in 0.10s
+IMPORTED bldd Research Lab 11.52 x 9.19 x 10.65 m
+17:45:50 | INFO: Data are loaded, start creating Blender stuff
+17:45:50 | INFO: Blender create Mesh node SM_helipad_LOD0_Mesh
+17:45:50 | INFO: glTF import finished in 0.10s
+IMPORTED bldd Helipad 9.39 x 9.68 x 4.90 m
+17:45:50 | INFO: Data are loaded, start creating Blender stuff
+17:45:50 | INFO: Blender create Mesh node SM_medical_tent_LOD0_Mesh
+17:45:50 | INFO: glTF import finished in 0.08s
+IMPORTED bldd Medical Tent 8.74 x 6.35 x 3.92 m
+17:45:50 | INFO: Data are loaded, start creating Blender stuff
+17:45:50 | INFO: Blender create Mesh node SM_barbed_wire_LOD0_Mesh
+17:45:50 | INFO: glTF import finished in 0.07s
+IMPORTED fort Barbed Wire 3.16 x 0.74 x 1.46 m
+17:45:50 | INFO: Data are loaded, start creating Blender stuff
+17:45:50 | INFO: Blender create Mesh node SM_landmine_LOD0_Mesh
+17:45:50 | INFO: glTF import finished in 0.07s
+IMPORTED fort Landmine 1.11 x 0.38 x 0.35 m
+17:45:50 | INFO: Data are loaded, start creating Blender stuff
+17:45:50 | INFO: Blender create Mesh node SM_camo_net_LOD0_Mesh
+17:45:50 | INFO: glTF import finished in 0.06s
+IMPORTED fort Camo Net 5.05 x 3.66 x 2.11 m
+17:45:50 | INFO: Data are loaded, start creating Blender stuff
+17:45:50 | INFO: Blender create Mesh node SM_tank_trench_LOD0_Mesh
+17:45:50 | INFO: glTF import finished in 0.08s
+IMPORTED fort Tank Trench 6.52 x 3.80 x 1.92 m
+17:45:51 | INFO: Data are loaded, start creating Blender stuff
+17:45:51 | INFO: Blender create Mesh node SM_concrete_wall_LOD0_Mesh
+17:45:51 | INFO: glTF import finished in 0.06s
+IMPORTED fort Concrete Wall 4.28 x 0.64 x 2.66 m
+17:45:51 | INFO: Data are loaded, start creating Blender stuff
+17:45:51 | INFO: Blender create Mesh node SM_mg_nest_LOD0_Mesh
+17:45:51 | INFO: glTF import finished in 0.08s
+IMPORTED fort MG Nest 2.95 x 2.99 x 1.23 m
+17:45:51 | INFO: Data are loaded, start creating Blender stuff
+17:45:51 | INFO: Blender create Mesh node SM_bunker_LOD0_Mesh
+17:45:51 | INFO: glTF import finished in 0.08s
+IMPORTED fort Bunker 4.91 x 3.93 x 3.91 m
+17:45:51 | INFO: Data are loaded, start creating Blender stuff
+17:45:51 | INFO: Blender create Mesh node SM_concrete_bunker_LOD0_Mesh
+17:45:51 | INFO: glTF import finished in 0.08s
+C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\tools\blender\build_showcase.py:268: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  label_mat.use_nodes = True
+C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\tools\blender\build_showcase.py:275: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  title_mat.use_nodes = True
+C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\tools\blender\build_showcase.py:381: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  gm.use_nodes = True
+C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\tools\blender\build_showcase.py:501: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+00:42.015  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\showcase\asset_showcase.png'
+IMPORTED fort Concrete Bunker 5.29 x 5.27 x 4.63 m
+SPAN x=121.9 y=43.9 h=10.7
+FIT_POINTS 1320  min=(-63.0, -1.0, -0.1) max=(61.0, 44.9, 10.7)
+CAMERA loc=(47.2, -88.1, 81.9) target=(4.1, 18.6, -1.7) dist=142.2
+Info: Saved as "AssetShowcase.blend"
+SHOWCASE_SAVED C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\asset-pipeline\blend\AssetShowcase.blend items=75 meshes=259 tris~868687
+SHOWCASE_ROWS [('chars', 1.1, 0.6, 5.3), ('cls', 4.3, 0.6, 6.8), ('prop', 7.5, 1.8, 17.7), ('crate', 11.9, 0.8, 1.2), ('legacy', 15.3, 1.7, 10.2), ('weap', 20.2, 0.1, 3.0), ('wsp', 23.1, 1.8, 6.3), ('fx', 27.5, 2.0, 7.8), ('fxs', 32.8, 3.7, 18.2), ('veh', 1.1, 9.2, 28.9), ('vehp', 14.5, 10.1, 34.9), ('veph', 28.3, 16.6, 34.5), ('bld', 1.1, 14.2, 38.2), ('bldd', 17.3, 11.8, 54.9), ('fort', 31.3, 5.3, 44.5)]
+SHOWCASE_RENDERED C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\showcase\asset_showcase.png 2327237
+BlenderMCP addon unregistered
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

@@ -1,0 +1,30 @@
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+17:21:53 | INFO: Data are loaded, start creating Blender stuff
+17:21:53 | INFO: Blender create Mesh node SM_Fx_AirstrikeBeacon_LOD0_Mesh
+17:21:53 | INFO: glTF import finished in 0.01s
+C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\tools\blender\render_asset_preview.py:168: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\tools\blender\render_asset_preview.py:199: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  gm.use_nodes = True
+00:07.062  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\airstrike_beacon_threeq.png'
+RENDERED screenshots/defilade_review/airstrike_beacon_threeq.png 405162
+17:21:58 | INFO: Data are loaded, start creating Blender stuff
+17:21:58 | INFO: Blender create Mesh node SM_Fx_SmokeScreen_LOD0_Mesh
+17:21:58 | INFO: glTF import finished in 0.01s
+00:12.047  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\smoke_screen_threeq.png'
+RENDERED screenshots/defilade_review/smoke_screen_threeq.png 389241
+17:22:03 | INFO: Data are loaded, start creating Blender stuff
+17:22:03 | INFO: Blender create Mesh node SM_Fx_ShockwaveRing_LOD0_Mesh
+17:22:03 | INFO: glTF import finished in 0.01s
+00:16.656  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\shockwave_ring_threeq.png'
+RENDERED screenshots/defilade_review/shockwave_ring_threeq.png 392829
+17:22:08 | INFO: Data are loaded, start creating Blender stuff
+17:22:08 | INFO: Blender create Mesh node SM_Fx_ExplosionHD_LOD0_Mesh
+17:22:08 | INFO: glTF import finished in 0.01s
+00:22.781  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\explosion_hd_threeq.png'
+RENDERED screenshots/defilade_review/explosion_hd_threeq.png 407274
+DONE 4
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

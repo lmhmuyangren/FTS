@@ -1,0 +1,50 @@
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+16:52:03 | INFO: Data are loaded, start creating Blender stuff
+16:52:03 | INFO: Blender create Mesh node SM_barbed_wire_LOD0_Mesh
+16:52:03 | INFO: glTF import finished in 0.02s
+C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\tools\blender\render_asset_preview.py:168: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\tools\blender\render_asset_preview.py:199: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  gm.use_nodes = True
+00:05.250  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\barbed_wire_threeq.png'
+RENDERED screenshots/defilade_review/barbed_wire_threeq.png 390169
+16:52:06 | INFO: Data are loaded, start creating Blender stuff
+16:52:06 | INFO: Blender create Mesh node SM_landmine_LOD0_Mesh
+16:52:06 | INFO: glTF import finished in 0.02s
+00:07.875  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\landmine_threeq.png'
+RENDERED screenshots/defilade_review/landmine_threeq.png 318349
+16:52:09 | INFO: Data are loaded, start creating Blender stuff
+16:52:09 | INFO: Blender create Mesh node SM_camo_net_LOD0_Mesh
+16:52:09 | INFO: glTF import finished in 0.01s
+00:10.828  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\camo_net_threeq.png'
+RENDERED screenshots/defilade_review/camo_net_threeq.png 350178
+16:52:12 | INFO: Data are loaded, start creating Blender stuff
+16:52:12 | INFO: Blender create Mesh node SM_tank_trench_LOD0_Mesh
+16:52:12 | INFO: glTF import finished in 0.03s
+00:13.625  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\tank_trench_threeq.png'
+RENDERED screenshots/defilade_review/tank_trench_threeq.png 336789
+16:52:14 | INFO: Data are loaded, start creating Blender stuff
+16:52:14 | INFO: Blender create Mesh node SM_concrete_wall_LOD0_Mesh
+16:52:14 | INFO: glTF import finished in 0.01s
+00:16.515  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\concrete_wall_threeq.png'
+RENDERED screenshots/defilade_review/concrete_wall_threeq.png 343853
+16:52:17 | INFO: Data are loaded, start creating Blender stuff
+16:52:17 | INFO: Blender create Mesh node SM_mg_nest_LOD0_Mesh
+16:52:17 | INFO: glTF import finished in 0.03s
+00:19.343  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\mg_nest_threeq.png'
+RENDERED screenshots/defilade_review/mg_nest_threeq.png 345903
+16:52:20 | INFO: Data are loaded, start creating Blender stuff
+16:52:20 | INFO: Blender create Mesh node SM_bunker_LOD0_Mesh
+16:52:20 | INFO: glTF import finished in 0.02s
+00:22.171  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\bunker_threeq.png'
+RENDERED screenshots/defilade_review/bunker_threeq.png 356665
+16:52:23 | INFO: Data are loaded, start creating Blender stuff
+16:52:23 | INFO: Blender create Mesh node SM_concrete_bunker_LOD0_Mesh
+16:52:23 | INFO: glTF import finished in 0.02s
+00:24.953  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\concrete_bunker_threeq.png'
+RENDERED screenshots/defilade_review/concrete_bunker_threeq.png 333826
+DONE 8
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

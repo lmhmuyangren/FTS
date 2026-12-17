@@ -1,0 +1,35 @@
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+17:06:26 | INFO: Data are loaded, start creating Blender stuff
+17:06:26 | INFO: Blender create Mesh node SM_Weapon_MG_LOD0_Mesh
+17:06:26 | INFO: glTF import finished in 0.02s
+C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\tools\blender\render_asset_preview.py:168: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\tools\blender\render_asset_preview.py:199: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  gm.use_nodes = True
+00:06.031  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\mg_threeq.png'
+RENDERED screenshots/defilade_review/mg_threeq.png 410800
+17:06:30 | INFO: Data are loaded, start creating Blender stuff
+17:06:30 | INFO: Blender create Mesh node SM_Weapon_ATGM_LOD0_Mesh
+17:06:30 | INFO: glTF import finished in 0.02s
+00:09.719  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\atgm_launcher_threeq.png'
+RENDERED screenshots/defilade_review/atgm_launcher_threeq.png 418047
+17:06:33 | INFO: Data are loaded, start creating Blender stuff
+17:06:33 | INFO: Blender create Mesh node SM_Weapon_Mortar_LOD0_Mesh
+17:06:33 | INFO: glTF import finished in 0.03s
+00:13.453  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\mortar_threeq.png'
+RENDERED screenshots/defilade_review/mortar_threeq.png 430650
+17:06:37 | INFO: Data are loaded, start creating Blender stuff
+17:06:37 | INFO: Blender create Mesh node SM_Weapon_RPG_LOD0_Mesh
+17:06:37 | INFO: glTF import finished in 0.02s
+00:17.094  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\rpg_threeq.png'
+RENDERED screenshots/defilade_review/rpg_threeq.png 413702
+17:06:41 | INFO: Data are loaded, start creating Blender stuff
+17:06:41 | INFO: Blender create Mesh node SM_Weapon_Grenade_LOD0_Mesh
+17:06:41 | INFO: glTF import finished in 0.01s
+00:20.531  render           | Saved: 'C:\Users\lmh12\Desktop\DeepSeek Harness\dsh\rts-game\screenshots\defilade_review\grenade_threeq.png'
+RENDERED screenshots/defilade_review/grenade_threeq.png 404909
+DONE 5
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

@@ -1,0 +1,34 @@
+import { _electron as electron } from 'playwright';
+import { resolve } from 'node:path';
+const env = { ...process.env, NODE_ENV: 'probe-g2' };
+delete env['ELECTRON_RUN_AS_NODE'];
+env['RTS_USER_DATA'] = resolve('test-results', 'probe-g-user-data');
+const app = await electron.launch({ args: ['--no-sandbox', resolve('out/main/index.js')], env });
+const page = await app.firstWindow();
+page.setDefaultTimeout(10000);
+await page.waitForLoadState('domcontentloaded');
+await page.setViewportSize({ width: 1600, height: 900 });
+await page.getByText('开始游戏', { exact: true }).click();
+await page.locator('.loading-screen').waitFor({ state: 'detached', timeout: 60000 });
+await page.waitForTimeout(1000);
+await page.keyboard.press('Tab');
+await page.waitForTimeout(1200);
+await page.evaluate(() => {
+  const g = window.__game; const w = g.world;
+  window.__log = [];
+  const ce = w.createEntity.bind(w);
+  w.createEntity = () => { const id = ce(); window.__log.push(['create', id, new Error().stack.split('\n')[2].slice(0, 80)]); return id; };
+  const de = w.destroyEntity.bind(w);
+  const st = () => new Error().stack || ''; w.destroyEntity = (id) => { window.__log.push(['destroy', id, w.unit.kind[id], st().split(String.fromCharCode(10)).slice(1,5).join(' | ').slice(0,400)]); return de(id); };
+  const cs = g.combatSystem;
+  void cs;
+});
+await page.keyboard.press('KeyG');
+await page.waitForTimeout(300);
+console.log('LOG', JSON.stringify(await page.evaluate(() => window.__log)));
+console.log('STATE', JSON.stringify(await page.evaluate(() => {
+  const g = window.__game; const w = g.world;
+  const p = w.projectile;
+  const ents = []; for (let i = 0; i < 4096; i++) if (w.entities.isAlive(i)) ents.push([i, w.unit.kind[i], w.unit.team[i], Math.round(w.transform.px[i]), Math.round(w.transform.pz[i])]); const hx = []; return { ents, alive: w.entities.countAlive, ttl0: Array.from(p.ttl.slice(0, 40)), x: Array.from(w.transform.px.slice(0, 40)).map((v) => Math.round(v)) };
+})));
+await app.close();
